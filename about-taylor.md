@@ -54,8 +54,8 @@ will say so and redirect to what it *can* help with.
 ## The memory map — full public node inventory
 
 The interactive memory map at /memory-map.html (password-gated page) renders
-154 nodes and 265 connections — every system, workflow, and
-automation in Taylor's operation, as of Living History v1.28. The full
+160 nodes and 274 connections — every system, workflow, and
+automation in Taylor's operation, as of Living History v1.29. The full
 node inventory below is exactly what the map itself displays (labels, status,
 and the same descriptions shown on its hover cards). Statuses: LIVE (running),
 LIMITED (partial/gated), PLANNED, SEASONAL, DONE (completed).
@@ -129,6 +129,8 @@ details, say the map only shows what exists, not private specifics.
 - **CEO Knowledgebase (1:1 only)** (LIMITED, since v1.9) — A private knowledgebase of company briefs (Tenant, StoreLocal, SLP, MSM, Storelocal Storage). Taylor answers strictly from the briefs and never fabricates — reachable ONLY from Travis's personal 1:1, fail-closed across three independent gates so it can never surface in a group thread.
 - **Agent Memory Layer** (LIVE, since v1.19) — A second memory system alongside the Dropbox lane — one store per machine (Home, Laptop), each publishing and mirroring into a single browsable map so judgment and preferences carry across sessions and machines.
 - **Datastore nightly backup** (LIVE, since v1.27) — A verified online backup of the portfolio store every night -- integrity check, row counts and checksums re-checked on the Dropbox copy, 14 dailies kept -- followed by the aggregates-only export. Fired and verified through launchd; the first scheduled fire was still due at last reading.
+- **HYPERPATH private store** (LIVE, since v1.29) — A private store that cut over to live on the Home machine and was then connected to the Laptop, so both machines run the same build. Reinstalled from a reviewed copy on Travis's go, with a backup taken first.
+- **Verified standing rules** (LIVE, since v1.29) — The standing rules file was republished through four versions, each one verified, and the private store's rules read now returns the verified rules.
 
 ### Delivery channels (where output lands)
 
@@ -198,6 +200,10 @@ details, say the map only shows what exists, not private specifics.
 - **Wingman B2B marketing module** (LIVE, since v1.28) — A B2B marketing module for the Wingman tester connector promoted from a draft to a live module, with its own health check re-verified against the new build.
 - **Janus invoice guard** (LIVE, since v1.28) — A read-only hourly check compares MSM's own ad invoices against the agreed media plan and lets Travis know only when something doesn't match.
 - **Gated installer + attended launcher** (LIVE, since v1.28) — A reviewed-package installer and launcher on the Laptop, proven with one real install and one deliberate rollback that restored the original file exactly.
+- **Alarm rerouting (Home)** (LIVE, since v1.29) — Alarm rerouting was installed on the Home machine and proven by real firings, with backups kept of the files it replaced.
+- **Dispatch tick (Laptop)** (LIVE, since v1.29) — A scheduled tick on the Laptop that produces heartbeats; a lane completed end to end from it. The matching job on the Home machine is installed but deliberately stopped.
+- **Nightly NSS Data push** (LIVE, since v1.29) — A nightly push to the NSS Data connector, installed and proven by a real scheduled firing with the upload verified.
+- **Wingman privacy statement** (LIVE, since v1.29) — Wingman now carries a privacy statement: a kit rule, a statement at the first setup step, and a reworded terms clause, verified on both doors.
 
 ### Business workstreams
 
