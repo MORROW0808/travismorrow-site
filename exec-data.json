@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-02T19:06:30-07:00",
- "as_of_date": "2026-12-02",
+ "generated_at": "2026-12-03T12:07:21-07:00",
+ "as_of_date": "2026-12-03",
  "auction_watch": {
   "portfolio": {
    "tail_units": 7,
-   "tail_amount": 5183.76,
+   "tail_amount": 5345.76,
    "min_days": 90,
    "buckets": [
     {
      "bucket": "120",
      "label": "91–120",
      "units": 3,
-     "amount": 1776.3
+     "amount": 1938.3
     },
     {
      "bucket": "180",
@@ -32,8 +32,8 @@
      "amount": 0.0
     }
    ],
-   "gt30_units": 157,
-   "gt30_amount": 64640.08,
+   "gt30_units": 175,
+   "gt30_amount": 70829.24,
    "goal_tail_units": 2,
    "gap_units": 5
   },
@@ -727,19 +727,24 @@
     "date": "2026-12-02",
     "tail_units": 7,
     "tail_amount": 5183.76
+   },
+   {
+    "date": "2026-12-03",
+    "tail_units": 7,
+    "tail_amount": 5345.76
    }
   ],
   "facilities": [
    {
     "tail_units": 1,
-    "tail_amount": 360.0,
+    "tail_amount": 522.0,
     "min_days": 90,
     "buckets": [
      {
       "bucket": "120",
       "label": "91–120",
       "units": 1,
-      "amount": 360.0
+      "amount": 522.0
      },
      {
       "bucket": "180",
@@ -760,12 +765,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 2,
-    "gt30_amount": 776.0,
+    "gt30_units": 6,
+    "gt30_amount": 2042.0,
     "facility_code": "DEM1",
     "facility_name": "Little Vineyard Self Storage (Deming)",
     "brand": "NSS",
-    "delinquency_pct": 15.95,
+    "delinquency_pct": 16.38,
     "trend": [
      {
       "date": "2026-07-18",
@@ -1456,6 +1461,11 @@
       "date": "2026-12-02",
       "units": 1,
       "amount": 360.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 1,
+      "amount": 522.0
      }
     ]
    },
@@ -1489,12 +1499,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 2,
-    "gt30_amount": 1701.36,
+    "gt30_units": 3,
+    "gt30_amount": 1952.02,
     "facility_code": "DOV1",
     "facility_name": "National Self Storage - Dove Mountain",
     "brand": "NSS",
-    "delinquency_pct": 3.79,
+    "delinquency_pct": 3.62,
     "trend": [
      {
       "date": "2026-07-18",
@@ -2185,6 +2195,11 @@
       "date": "2026-12-02",
       "units": 1,
       "amount": 1250.96
+     },
+     {
+      "date": "2026-12-03",
+      "units": 1,
+      "amount": 1250.96
      }
     ]
    },
@@ -2223,7 +2238,7 @@
     "facility_code": "ELP5",
     "facility_name": "National Self Storage - Kenazo (Horizon City)",
     "brand": "NSS",
-    "delinquency_pct": 12.09,
+    "delinquency_pct": 12.67,
     "trend": [
      {
       "date": "2026-07-18",
@@ -2912,6 +2927,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 1,
+      "amount": 1246.5
+     },
+     {
+      "date": "2026-12-03",
       "units": 1,
       "amount": 1246.5
      }
@@ -2948,11 +2968,11 @@
      }
     ],
     "gt30_units": 15,
-    "gt30_amount": 6051.5,
+    "gt30_amount": 6081.5,
     "facility_code": "ELP6",
     "facility_name": "National Self Storage - Joe Battle",
     "brand": "NSS",
-    "delinquency_pct": 15.85,
+    "delinquency_pct": 15.2,
     "trend": [
      {
       "date": "2026-07-18",
@@ -3643,6 +3663,11 @@
       "date": "2026-12-02",
       "units": 1,
       "amount": 705.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 1,
+      "amount": 705.0
      }
     ]
    },
@@ -3676,12 +3701,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 10,
-    "gt30_amount": 4593.3,
+    "gt30_units": 11,
+    "gt30_amount": 4887.3,
     "facility_code": "ELP7",
     "facility_name": "National Self Storage - Trevino Drive",
     "brand": "NSS",
-    "delinquency_pct": 22.86,
+    "delinquency_pct": 20.0,
     "trend": [
      {
       "date": "2026-07-18",
@@ -4372,6 +4397,11 @@
       "date": "2026-12-02",
       "units": 3,
       "amount": 1621.3
+     },
+     {
+      "date": "2026-12-03",
+      "units": 3,
+      "amount": 1621.3
      }
     ]
    },
@@ -4406,11 +4436,11 @@
      }
     ],
     "gt30_units": 15,
-    "gt30_amount": 5067.0,
+    "gt30_amount": 5184.0,
     "facility_code": "ELP8",
     "facility_name": "National Self Storage - 7620 N Loop",
     "brand": "NSS",
-    "delinquency_pct": 23.59,
+    "delinquency_pct": 25.31,
     "trend": [
      {
       "date": "2026-07-18",
@@ -5099,6 +5129,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -5134,12 +5169,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 11,
-    "gt30_amount": 4103.4,
+    "gt30_units": 12,
+    "gt30_amount": 4335.4,
     "facility_code": "ELP9",
     "facility_name": "National Self Storage - 10560 N Loop",
     "brand": "NSS",
-    "delinquency_pct": 15.02,
+    "delinquency_pct": 15.24,
     "trend": [
      {
       "date": "2026-07-18",
@@ -5828,6 +5863,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -5864,11 +5904,11 @@
      }
     ],
     "gt30_units": 1,
-    "gt30_amount": 370.8,
+    "gt30_amount": 385.8,
     "facility_code": "GRN1",
     "facility_name": "National Self Storage - Green Valley",
     "brand": "NSS",
-    "delinquency_pct": 4.87,
+    "delinquency_pct": 5.62,
     "trend": [
      {
       "date": "2026-07-18",
@@ -6557,6 +6597,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -6597,7 +6642,7 @@
     "facility_code": "SIL1",
     "facility_name": "National Self Storage - SIL1 (Continental Reserve)",
     "brand": "NSS",
-    "delinquency_pct": 4.3,
+    "delinquency_pct": 5.33,
     "trend": [
      {
       "date": "2026-07-18",
@@ -7288,6 +7333,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -7326,7 +7376,7 @@
     "facility_code": "RNO1",
     "facility_name": "Storelocal Reno",
     "brand": "SL Reno",
-    "delinquency_pct": 19.12,
+    "delinquency_pct": 17.56,
     "trend": [
      {
       "date": "2026-07-18",
@@ -8017,6 +8067,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -8055,7 +8110,7 @@
     "facility_code": "301",
     "facility_name": "A Family Storage - I-10",
     "brand": "AFAM",
-    "delinquency_pct": 7.05,
+    "delinquency_pct": 8.39,
     "trend": [
      {
       "date": "2026-07-18",
@@ -8746,6 +8801,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -8779,12 +8839,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 8,
-    "gt30_amount": 2344.23,
+    "gt30_units": 10,
+    "gt30_amount": 2872.31,
     "facility_code": "304",
     "facility_name": "A Family Storage - Romero",
     "brand": "AFAM",
-    "delinquency_pct": 14.52,
+    "delinquency_pct": 15.51,
     "trend": [
      {
       "date": "2026-07-18",
@@ -9475,6 +9535,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -9508,12 +9573,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 7,
-    "gt30_amount": 2914.92,
+    "gt30_units": 10,
+    "gt30_amount": 3923.08,
     "facility_code": "305",
     "facility_name": "A Family Storage - Speedway (305)",
     "brand": "AFAM",
-    "delinquency_pct": 7.36,
+    "delinquency_pct": 8.14,
     "trend": [
      {
       "date": "2026-07-18",
@@ -10202,6 +10267,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -10242,7 +10312,7 @@
     "facility_code": "306",
     "facility_name": "A Family Storage - 22nd",
     "brand": "AFAM",
-    "delinquency_pct": 9.24,
+    "delinquency_pct": 8.68,
     "trend": [
      {
       "date": "2026-07-18",
@@ -10931,6 +11001,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -10971,7 +11046,7 @@
     "facility_code": "309",
     "facility_name": "A Family Storage - New Magee",
     "brand": "AFAM",
-    "delinquency_pct": 4.91,
+    "delinquency_pct": 5.58,
     "trend": [
      {
       "date": "2026-07-18",
@@ -11660,6 +11735,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -11696,11 +11776,11 @@
      }
     ],
     "gt30_units": 4,
-    "gt30_amount": 1106.28,
+    "gt30_amount": 1186.28,
     "facility_code": "311",
     "facility_name": "A Family Storage - Golf Links",
     "brand": "AFAM",
-    "delinquency_pct": 11.6,
+    "delinquency_pct": 11.62,
     "trend": [
      {
       "date": "2026-07-18",
@@ -12389,6 +12469,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -13120,6 +13205,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -13154,11 +13244,11 @@
      }
     ],
     "gt30_units": 5,
-    "gt30_amount": 2160.46,
+    "gt30_amount": 2180.46,
     "facility_code": "316",
     "facility_name": "A Family Storage - Ina",
     "brand": "AFAM",
-    "delinquency_pct": 12.02,
+    "delinquency_pct": 12.32,
     "trend": [
      {
       "date": "2026-07-18",
@@ -13847,6 +13937,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -13887,7 +13982,7 @@
     "facility_code": "319",
     "facility_name": "A Family Storage - Green Valley",
     "brand": "AFAM",
-    "delinquency_pct": 9.09,
+    "delinquency_pct": 9.6,
     "trend": [
      {
       "date": "2026-07-18",
@@ -14578,6 +14673,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -14611,12 +14711,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 15,
-    "gt30_amount": 7819.14,
+    "gt30_units": 16,
+    "gt30_amount": 8275.29,
     "facility_code": "323",
     "facility_name": "A Family Storage - Oracle",
     "brand": "AFAM",
-    "delinquency_pct": 12.1,
+    "delinquency_pct": 13.07,
     "trend": [
      {
       "date": "2026-07-18",
@@ -15307,6 +15407,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -15345,7 +15450,7 @@
     "facility_code": "325",
     "facility_name": "A Family Storage - Old Magee",
     "brand": "AFAM",
-    "delinquency_pct": 5.02,
+    "delinquency_pct": 5.98,
     "trend": [
      {
       "date": "2026-07-18",
@@ -16036,6 +16141,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -16069,12 +16179,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 7,
-    "gt30_amount": 3412.69,
+    "gt30_units": 9,
+    "gt30_amount": 4072.08,
     "facility_code": "326",
     "facility_name": "A Family Storage - Kolb",
     "brand": "AFAM",
-    "delinquency_pct": 12.39,
+    "delinquency_pct": 13.5,
     "trend": [
      {
       "date": "2026-07-18",
@@ -16765,6 +16875,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -16799,11 +16914,11 @@
      }
     ],
     "gt30_units": 4,
-    "gt30_amount": 1451.18,
+    "gt30_amount": 1516.18,
     "facility_code": "328",
     "facility_name": "A Family Storage - Rita Ranch",
     "brand": "AFAM",
-    "delinquency_pct": 7.9,
+    "delinquency_pct": 6.95,
     "trend": [
      {
       "date": "2026-07-18",
@@ -17492,6 +17607,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -17532,7 +17652,7 @@
     "facility_code": "329",
     "facility_name": "A Family Storage - Tanque Verde",
     "brand": "AFAM",
-    "delinquency_pct": 5.0,
+    "delinquency_pct": 4.99,
     "trend": [
      {
       "date": "2026-07-18",
@@ -18221,6 +18341,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -18256,12 +18381,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 6,
-    "gt30_amount": 2222.23,
+    "gt30_units": 8,
+    "gt30_amount": 2903.41,
     "facility_code": "333",
     "facility_name": "A Family Storage - Country Club",
     "brand": "AFAM",
-    "delinquency_pct": 14.29,
+    "delinquency_pct": 13.71,
     "trend": [
      {
       "date": "2026-07-18",
@@ -18950,6 +19075,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -18986,11 +19116,11 @@
      }
     ],
     "gt30_units": 1,
-    "gt30_amount": 295.35,
+    "gt30_amount": 360.35,
     "facility_code": "338",
     "facility_name": "A Family Storage - Swan",
     "brand": "AFAM",
-    "delinquency_pct": 12.2,
+    "delinquency_pct": 10.8,
     "trend": [
      {
       "date": "2026-07-18",
@@ -19679,6 +19809,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -19714,12 +19849,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 5,
-    "gt30_amount": 3078.02,
+    "gt30_units": 6,
+    "gt30_amount": 3434.56,
     "facility_code": "339",
     "facility_name": "A Family Storage - Broadway",
     "brand": "AFAM",
-    "delinquency_pct": 6.04,
+    "delinquency_pct": 6.42,
     "trend": [
      {
       "date": "2026-07-18",
@@ -20408,6 +20543,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -20444,11 +20584,11 @@
      }
     ],
     "gt30_units": 2,
-    "gt30_amount": 554.66,
+    "gt30_amount": 619.66,
     "facility_code": "341",
     "facility_name": "A Family Storage - Valencia",
     "brand": "AFAM",
-    "delinquency_pct": 5.76,
+    "delinquency_pct": 5.6,
     "trend": [
      {
       "date": "2026-07-18",
@@ -21137,6 +21277,11 @@
      },
      {
       "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
       "units": 0,
       "amount": 0.0
      }
@@ -21177,7 +21322,7 @@
     "facility_code": "343",
     "facility_name": "A Family Storage - Speedway (343)",
     "brand": "AFAM",
-    "delinquency_pct": 9.89,
+    "delinquency_pct": 10.36,
     "trend": [
      {
       "date": "2026-07-18",
@@ -21868,6 +22013,11 @@
       "date": "2026-12-02",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    }
@@ -21875,218 +22025,218 @@
  },
  "protection": {
   "portfolio": {
-   "insured_units": 9229,
-   "units_occupied": 12643,
+   "insured_units": 9221,
+   "units_occupied": 12635,
    "units_total": 17203,
-   "penetration_occ_pct": 73.0,
-   "penetration_total_pct": 53.65,
-   "collected_mtd": 20558.36,
-   "coverage_in_force_est": 23072500,
+   "penetration_occ_pct": 72.98,
+   "penetration_total_pct": 53.6,
+   "collected_mtd": 24117.0,
+   "coverage_in_force_est": 23052500,
    "base_tier": 2500
   },
   "facilities": [
    {
     "facility_code": "DEM1",
-    "insured_units": 181,
+    "insured_units": 180,
     "units_occupied": 232,
-    "penetration_occ_pct": 78.02,
-    "collected_mtd": 168.0
+    "penetration_occ_pct": 77.59,
+    "collected_mtd": 228.0
    },
    {
     "facility_code": "DOV1",
     "insured_units": 365,
-    "units_occupied": 528,
-    "penetration_occ_pct": 69.13,
-    "collected_mtd": 738.0
+    "units_occupied": 525,
+    "penetration_occ_pct": 69.52,
+    "collected_mtd": 936.0
    },
    {
     "facility_code": "ELP5",
-    "insured_units": 298,
-    "units_occupied": 364,
-    "penetration_occ_pct": 81.87,
-    "collected_mtd": 690.0
+    "insured_units": 297,
+    "units_occupied": 363,
+    "penetration_occ_pct": 81.82,
+    "collected_mtd": 798.0
    },
    {
     "facility_code": "ELP6",
-    "insured_units": 364,
+    "insured_units": 363,
     "units_occupied": 467,
-    "penetration_occ_pct": 77.94,
-    "collected_mtd": 1578.0
+    "penetration_occ_pct": 77.73,
+    "collected_mtd": 1704.0
    },
    {
     "facility_code": "ELP7",
     "insured_units": 258,
     "units_occupied": 315,
     "penetration_occ_pct": 81.9,
-    "collected_mtd": 1004.74
+    "collected_mtd": 1132.74
    },
    {
     "facility_code": "ELP8",
     "insured_units": 377,
     "units_occupied": 407,
     "penetration_occ_pct": 92.63,
-    "collected_mtd": 1275.0
+    "collected_mtd": 1323.0
    },
    {
     "facility_code": "ELP9",
-    "insured_units": 430,
+    "insured_units": 429,
     "units_occupied": 466,
-    "penetration_occ_pct": 92.27,
-    "collected_mtd": 510.0
+    "penetration_occ_pct": 92.06,
+    "collected_mtd": 594.0
    },
    {
     "facility_code": "GRN1",
     "insured_units": 180,
     "units_occupied": 267,
     "penetration_occ_pct": 67.42,
-    "collected_mtd": 276.0
+    "collected_mtd": 366.0
    },
    {
     "facility_code": "SIL1",
-    "insured_units": 334,
+    "insured_units": 333,
     "units_occupied": 488,
-    "penetration_occ_pct": 68.44,
-    "collected_mtd": 424.2
+    "penetration_occ_pct": 68.24,
+    "collected_mtd": 532.2
    },
    {
     "facility_code": "RNO1",
-    "insured_units": 588,
+    "insured_units": 587,
     "units_occupied": 769,
-    "penetration_occ_pct": 76.46,
-    "collected_mtd": 5685.77
+    "penetration_occ_pct": 76.33,
+    "collected_mtd": 5786.41
    },
    {
     "facility_code": "301",
     "insured_units": 212,
     "units_occupied": 298,
     "penetration_occ_pct": 71.14,
-    "collected_mtd": 384.0
+    "collected_mtd": 486.0
    },
    {
     "facility_code": "304",
     "insured_units": 256,
     "units_occupied": 303,
     "penetration_occ_pct": 84.49,
-    "collected_mtd": 466.0
+    "collected_mtd": 574.0
    },
    {
     "facility_code": "305",
     "insured_units": 439,
     "units_occupied": 639,
     "penetration_occ_pct": 68.7,
-    "collected_mtd": 648.0
+    "collected_mtd": 828.0
    },
    {
     "facility_code": "306",
     "insured_units": 239,
     "units_occupied": 357,
     "penetration_occ_pct": 66.95,
-    "collected_mtd": 384.0
+    "collected_mtd": 492.0
    },
    {
     "facility_code": "309",
     "insured_units": 309,
     "units_occupied": 448,
     "penetration_occ_pct": 68.97,
-    "collected_mtd": 264.0
+    "collected_mtd": 432.0
    },
    {
     "facility_code": "311",
     "insured_units": 386,
-    "units_occupied": 543,
-    "penetration_occ_pct": 71.09,
-    "collected_mtd": 468.0
+    "units_occupied": 542,
+    "penetration_occ_pct": 71.22,
+    "collected_mtd": 624.0
    },
    {
     "facility_code": "314",
     "insured_units": 298,
     "units_occupied": 417,
     "penetration_occ_pct": 71.46,
-    "collected_mtd": 387.0
+    "collected_mtd": 495.0
    },
    {
     "facility_code": "316",
     "insured_units": 273,
     "units_occupied": 341,
     "penetration_occ_pct": 80.06,
-    "collected_mtd": 351.0
+    "collected_mtd": 507.0
    },
    {
     "facility_code": "319",
     "insured_units": 105,
     "units_occupied": 198,
     "penetration_occ_pct": 53.03,
-    "collected_mtd": 96.0
+    "collected_mtd": 156.0
    },
    {
     "facility_code": "323",
     "insured_units": 439,
-    "units_occupied": 529,
-    "penetration_occ_pct": 82.99,
-    "collected_mtd": 684.0
+    "units_occupied": 528,
+    "penetration_occ_pct": 83.14,
+    "collected_mtd": 852.0
    },
    {
     "facility_code": "325",
-    "insured_units": 291,
+    "insured_units": 290,
     "units_occupied": 418,
-    "penetration_occ_pct": 69.62,
-    "collected_mtd": 435.0
+    "penetration_occ_pct": 69.38,
+    "collected_mtd": 507.0
    },
    {
     "facility_code": "326",
-    "insured_units": 358,
+    "insured_units": 356,
     "units_occupied": 452,
-    "penetration_occ_pct": 79.2,
-    "collected_mtd": 519.0
+    "penetration_occ_pct": 78.76,
+    "collected_mtd": 714.0
    },
    {
     "facility_code": "328",
     "insured_units": 365,
-    "units_occupied": 620,
-    "penetration_occ_pct": 58.87,
-    "collected_mtd": 642.0
+    "units_occupied": 619,
+    "penetration_occ_pct": 58.97,
+    "collected_mtd": 762.0
    },
    {
     "facility_code": "329",
     "insured_units": 227,
-    "units_occupied": 400,
-    "penetration_occ_pct": 56.75,
-    "collected_mtd": 252.0
+    "units_occupied": 401,
+    "penetration_occ_pct": 56.61,
+    "collected_mtd": 288.0
    },
    {
     "facility_code": "333",
     "insured_units": 437,
     "units_occupied": 525,
     "penetration_occ_pct": 83.24,
-    "collected_mtd": 616.65
+    "collected_mtd": 883.65
    },
    {
     "facility_code": "338",
     "insured_units": 221,
     "units_occupied": 287,
     "penetration_occ_pct": 77.0,
-    "collected_mtd": 264.0
+    "collected_mtd": 336.0
    },
    {
     "facility_code": "339",
-    "insured_units": 393,
+    "insured_units": 394,
     "units_occupied": 530,
-    "penetration_occ_pct": 74.15,
-    "collected_mtd": 534.0
+    "penetration_occ_pct": 74.34,
+    "collected_mtd": 762.0
    },
    {
     "facility_code": "341",
     "insured_units": 330,
-    "units_occupied": 590,
-    "penetration_occ_pct": 55.93,
-    "collected_mtd": 454.0
+    "units_occupied": 589,
+    "penetration_occ_pct": 56.03,
+    "collected_mtd": 538.0
    },
    {
     "facility_code": "343",
     "insured_units": 276,
-    "units_occupied": 445,
-    "penetration_occ_pct": 62.02,
-    "collected_mtd": 360.0
+    "units_occupied": 444,
+    "penetration_occ_pct": 62.16,
+    "collected_mtd": 480.0
    }
   ]
  },
@@ -22550,16 +22700,16 @@
    {
     "month": "2026-12",
     "partial": true,
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "has_data": true,
-    "occupancy_units_pct": 73.49,
-    "occupancy_sqft_pct": 78.81,
-    "move_ins": 16,
-    "move_outs": 31,
-    "net_move_ins": -15,
-    "delinquency_pct": 10.64,
-    "protection_penetration_occ_pct": 73.0,
-    "revenue_mtd": 407092.51,
+    "occupancy_units_pct": 73.45,
+    "occupancy_sqft_pct": 78.79,
+    "move_ins": 28,
+    "move_outs": 45,
+    "net_move_ins": -17,
+    "delinquency_pct": 10.74,
+    "protection_penetration_occ_pct": 72.98,
+    "revenue_mtd": 472451.8,
     "facilities": 29
    }
   ],
@@ -22792,16 +22942,16 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 87.07,
-     "occupancy_sqft_pct": 91.27,
-     "move_ins": 7,
-     "move_outs": 13,
-     "net_move_ins": -6,
-     "delinquency_pct": 12.65,
-     "protection_penetration_occ_pct": 78.86,
-     "revenue_mtd": 111332.95,
+     "occupancy_units_pct": 86.97,
+     "occupancy_sqft_pct": 91.22,
+     "move_ins": 8,
+     "move_outs": 18,
+     "net_move_ins": -10,
+     "delinquency_pct": 12.8,
+     "protection_penetration_occ_pct": 78.81,
+     "revenue_mtd": 125943.39,
      "facilities": 9
     }
    ],
@@ -23033,16 +23183,16 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 68.64,
-     "occupancy_sqft_pct": 74.06,
-     "move_ins": 9,
-     "move_outs": 15,
-     "net_move_ins": -6,
-     "delinquency_pct": 9.0,
-     "protection_penetration_occ_pct": 70.19,
-     "revenue_mtd": 162822.18,
+     "occupancy_units_pct": 68.6,
+     "occupancy_sqft_pct": 74.05,
+     "move_ins": 20,
+     "move_outs": 24,
+     "net_move_ins": -4,
+     "delinquency_pct": 9.24,
+     "protection_penetration_occ_pct": 70.2,
+     "revenue_mtd": 211242.71,
      "facilities": 19
     }
    ],
@@ -23274,16 +23424,16 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 77.44,
      "occupancy_sqft_pct": 87.91,
      "move_ins": 0,
      "move_outs": 3,
      "net_move_ins": -3,
-     "delinquency_pct": 19.12,
-     "protection_penetration_occ_pct": 76.46,
-     "revenue_mtd": 132937.38,
+     "delinquency_pct": 17.56,
+     "protection_penetration_occ_pct": 76.33,
+     "revenue_mtd": 135265.7,
      "facilities": 1
     }
    ]
@@ -23418,11 +23568,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 73.42,
-     "net_move_ins": 0,
-     "delinquency_pct": 15.95,
+     "net_move_ins": -1,
+     "delinquency_pct": 16.38,
      "partial": true
     }
    ],
@@ -23555,11 +23705,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 83.02,
+     "occupancy_units_pct": 82.55,
      "net_move_ins": 0,
-     "delinquency_pct": 3.79,
+     "delinquency_pct": 3.62,
      "partial": true
     }
    ],
@@ -23692,11 +23842,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 97.07,
-     "net_move_ins": -1,
-     "delinquency_pct": 12.09,
+     "occupancy_units_pct": 96.8,
+     "net_move_ins": -2,
+     "delinquency_pct": 12.67,
      "partial": true
     }
    ],
@@ -23829,11 +23979,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 88.95,
-     "net_move_ins": 0,
-     "delinquency_pct": 15.85,
+     "net_move_ins": -1,
+     "delinquency_pct": 15.2,
      "partial": true
     }
    ],
@@ -23966,11 +24116,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 91.84,
      "net_move_ins": 0,
-     "delinquency_pct": 22.86,
+     "delinquency_pct": 20.0,
      "partial": true
     }
    ],
@@ -24103,11 +24253,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 89.06,
-     "net_move_ins": -1,
-     "delinquency_pct": 23.59,
+     "net_move_ins": 0,
+     "delinquency_pct": 25.31,
      "partial": true
     }
    ],
@@ -24240,11 +24390,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 91.19,
-     "net_move_ins": -4,
-     "delinquency_pct": 15.02,
+     "net_move_ins": -5,
+     "delinquency_pct": 15.24,
      "partial": true
     }
    ],
@@ -24377,11 +24527,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 86.69,
      "net_move_ins": 0,
-     "delinquency_pct": 4.87,
+     "delinquency_pct": 5.62,
      "partial": true
     }
    ],
@@ -24514,11 +24664,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 82.99,
-     "net_move_ins": 0,
-     "delinquency_pct": 4.3,
+     "net_move_ins": -1,
+     "delinquency_pct": 5.33,
      "partial": true
     }
    ],
@@ -24651,11 +24801,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 77.44,
      "net_move_ins": -3,
-     "delinquency_pct": 19.12,
+     "delinquency_pct": 17.56,
      "partial": true
     }
    ],
@@ -24788,11 +24938,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 92.55,
      "net_move_ins": 0,
-     "delinquency_pct": 7.05,
+     "delinquency_pct": 8.39,
      "partial": true
     }
    ],
@@ -24925,11 +25075,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 56.74,
-     "net_move_ins": 0,
-     "delinquency_pct": 14.52,
+     "net_move_ins": 1,
+     "delinquency_pct": 15.51,
      "partial": true
     }
    ],
@@ -25062,11 +25212,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 71.48,
      "net_move_ins": -6,
-     "delinquency_pct": 7.36,
+     "delinquency_pct": 8.14,
      "partial": true
     }
    ],
@@ -25199,11 +25349,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 80.77,
      "net_move_ins": 0,
-     "delinquency_pct": 9.24,
+     "delinquency_pct": 8.68,
      "partial": true
     }
    ],
@@ -25336,11 +25486,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 81.31,
      "net_move_ins": -1,
-     "delinquency_pct": 4.91,
+     "delinquency_pct": 5.58,
      "partial": true
     }
    ],
@@ -25473,11 +25623,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 82.65,
-     "net_move_ins": 1,
-     "delinquency_pct": 11.6,
+     "occupancy_units_pct": 82.5,
+     "net_move_ins": 2,
+     "delinquency_pct": 11.62,
      "partial": true
     }
    ],
@@ -25610,7 +25760,7 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 80.04,
      "net_move_ins": 0,
@@ -25747,11 +25897,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 64.46,
      "net_move_ins": 0,
-     "delinquency_pct": 12.02,
+     "delinquency_pct": 12.32,
      "partial": true
     }
    ],
@@ -25884,11 +26034,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 41.25,
-     "net_move_ins": 1,
-     "delinquency_pct": 9.09,
+     "net_move_ins": 2,
+     "delinquency_pct": 9.6,
      "partial": true
     }
    ],
@@ -26021,11 +26171,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 69.42,
+     "occupancy_units_pct": 69.29,
      "net_move_ins": 1,
-     "delinquency_pct": 12.1,
+     "delinquency_pct": 13.07,
      "partial": true
     }
    ],
@@ -26158,11 +26308,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 65.21,
-     "net_move_ins": 1,
-     "delinquency_pct": 5.02,
+     "net_move_ins": 0,
+     "delinquency_pct": 5.98,
      "partial": true
     }
    ],
@@ -26295,11 +26445,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 71.07,
-     "net_move_ins": 0,
-     "delinquency_pct": 12.39,
+     "net_move_ins": -3,
+     "delinquency_pct": 13.5,
      "partial": true
     }
    ],
@@ -26432,11 +26582,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 56.06,
-     "net_move_ins": 2,
-     "delinquency_pct": 7.9,
+     "occupancy_units_pct": 55.97,
+     "net_move_ins": 0,
+     "delinquency_pct": 6.95,
      "partial": true
     }
    ],
@@ -26569,11 +26719,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 80.16,
-     "net_move_ins": -1,
-     "delinquency_pct": 5.0,
+     "occupancy_units_pct": 80.36,
+     "net_move_ins": 1,
+     "delinquency_pct": 4.99,
      "partial": true
     }
    ],
@@ -26706,11 +26856,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 77.78,
      "net_move_ins": -1,
-     "delinquency_pct": 14.29,
+     "delinquency_pct": 13.71,
      "partial": true
     }
    ],
@@ -26843,11 +26993,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 77.15,
      "net_move_ins": 0,
-     "delinquency_pct": 12.2,
+     "delinquency_pct": 10.8,
      "partial": true
     }
    ],
@@ -26980,11 +27130,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
      "occupancy_units_pct": 76.92,
      "net_move_ins": -3,
-     "delinquency_pct": 6.04,
+     "delinquency_pct": 6.42,
      "partial": true
     }
    ],
@@ -27117,11 +27267,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 44.9,
-     "net_move_ins": -1,
-     "delinquency_pct": 5.76,
+     "occupancy_units_pct": 44.82,
+     "net_move_ins": 1,
+     "delinquency_pct": 5.6,
      "partial": true
     }
    ],
@@ -27254,11 +27404,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "has_data": true,
-     "occupancy_units_pct": 84.44,
-     "net_move_ins": 1,
-     "delinquency_pct": 9.89,
+     "occupancy_units_pct": 84.25,
+     "net_move_ins": 2,
+     "delinquency_pct": 10.36,
      "partial": true
     }
    ]
@@ -27272,11 +27422,11 @@
    "units_total": 316,
    "occupancy_units_pct": 73.42,
    "occupancy_sqft_pct": 85.65,
-   "net_move_ins_mtd": 0,
+   "net_move_ins_mtd": -1,
    "tail_units": 1,
-   "tail_amount": 360.0,
-   "delinquency_pct": 15.95,
-   "penetration_occ_pct": 78.02,
+   "tail_amount": 522.0,
+   "delinquency_pct": 16.38,
+   "penetration_occ_pct": 77.59,
    "roas_standard": null
   },
   {
@@ -27284,13 +27434,13 @@
    "facility_name": "National Self Storage - Dove Mountain",
    "brand": "NSS",
    "units_total": 636,
-   "occupancy_units_pct": 83.02,
-   "occupancy_sqft_pct": 88.0,
+   "occupancy_units_pct": 82.55,
+   "occupancy_sqft_pct": 87.7,
    "net_move_ins_mtd": 0,
    "tail_units": 1,
    "tail_amount": 1250.96,
-   "delinquency_pct": 3.79,
-   "penetration_occ_pct": 69.13,
+   "delinquency_pct": 3.62,
+   "penetration_occ_pct": 69.52,
    "roas_standard": null
   },
   {
@@ -27298,13 +27448,13 @@
    "facility_name": "National Self Storage - Kenazo (Horizon City)",
    "brand": "NSS",
    "units_total": 375,
-   "occupancy_units_pct": 97.07,
-   "occupancy_sqft_pct": 97.6,
-   "net_move_ins_mtd": -1,
+   "occupancy_units_pct": 96.8,
+   "occupancy_sqft_pct": 97.51,
+   "net_move_ins_mtd": -2,
    "tail_units": 1,
    "tail_amount": 1246.5,
-   "delinquency_pct": 12.09,
-   "penetration_occ_pct": 81.87,
+   "delinquency_pct": 12.67,
+   "penetration_occ_pct": 81.82,
    "roas_standard": null
   },
   {
@@ -27314,11 +27464,11 @@
    "units_total": 525,
    "occupancy_units_pct": 88.95,
    "occupancy_sqft_pct": 90.51,
-   "net_move_ins_mtd": 0,
+   "net_move_ins_mtd": -1,
    "tail_units": 1,
    "tail_amount": 705.0,
-   "delinquency_pct": 15.85,
-   "penetration_occ_pct": 77.94,
+   "delinquency_pct": 15.2,
+   "penetration_occ_pct": 77.73,
    "roas_standard": 5.21
   },
   {
@@ -27331,7 +27481,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 3,
    "tail_amount": 1621.3,
-   "delinquency_pct": 22.86,
+   "delinquency_pct": 20.0,
    "penetration_occ_pct": 81.9,
    "roas_standard": null
   },
@@ -27342,10 +27492,10 @@
    "units_total": 457,
    "occupancy_units_pct": 89.06,
    "occupancy_sqft_pct": 93.28,
-   "net_move_ins_mtd": -1,
+   "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 23.59,
+   "delinquency_pct": 25.31,
    "penetration_occ_pct": 92.63,
    "roas_standard": null
   },
@@ -27356,11 +27506,11 @@
    "units_total": 511,
    "occupancy_units_pct": 91.19,
    "occupancy_sqft_pct": 96.65,
-   "net_move_ins_mtd": -4,
+   "net_move_ins_mtd": -5,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 15.02,
-   "penetration_occ_pct": 92.27,
+   "delinquency_pct": 15.24,
+   "penetration_occ_pct": 92.06,
    "roas_standard": null
   },
   {
@@ -27373,7 +27523,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.87,
+   "delinquency_pct": 5.62,
    "penetration_occ_pct": 67.42,
    "roas_standard": 5.14
   },
@@ -27384,11 +27534,11 @@
    "units_total": 588,
    "occupancy_units_pct": 82.99,
    "occupancy_sqft_pct": 90.82,
-   "net_move_ins_mtd": 0,
+   "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.3,
-   "penetration_occ_pct": 68.44,
+   "delinquency_pct": 5.33,
+   "penetration_occ_pct": 68.24,
    "roas_standard": 5.27
   },
   {
@@ -27401,8 +27551,8 @@
    "net_move_ins_mtd": -3,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 19.12,
-   "penetration_occ_pct": 76.46,
+   "delinquency_pct": 17.56,
+   "penetration_occ_pct": 76.33,
    "roas_standard": 7.03
   },
   {
@@ -27415,7 +27565,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.05,
+   "delinquency_pct": 8.39,
    "penetration_occ_pct": 71.14,
    "roas_standard": 16.12
   },
@@ -27426,10 +27576,10 @@
    "units_total": 534,
    "occupancy_units_pct": 56.74,
    "occupancy_sqft_pct": 65.57,
-   "net_move_ins_mtd": 0,
+   "net_move_ins_mtd": 1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 14.52,
+   "delinquency_pct": 15.51,
    "penetration_occ_pct": 84.49,
    "roas_standard": 14.01
   },
@@ -27443,7 +27593,7 @@
    "net_move_ins_mtd": -6,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.36,
+   "delinquency_pct": 8.14,
    "penetration_occ_pct": 68.7,
    "roas_standard": 6.9
   },
@@ -27457,7 +27607,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.24,
+   "delinquency_pct": 8.68,
    "penetration_occ_pct": 66.95,
    "roas_standard": 8.2
   },
@@ -27471,7 +27621,7 @@
    "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.91,
+   "delinquency_pct": 5.58,
    "penetration_occ_pct": 68.97,
    "roas_standard": 19.43
   },
@@ -27480,13 +27630,13 @@
    "facility_name": "A Family Storage - Golf Links",
    "brand": "AFAM",
    "units_total": 657,
-   "occupancy_units_pct": 82.65,
-   "occupancy_sqft_pct": 83.51,
-   "net_move_ins_mtd": 1,
+   "occupancy_units_pct": 82.5,
+   "occupancy_sqft_pct": 83.49,
+   "net_move_ins_mtd": 2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 11.6,
-   "penetration_occ_pct": 71.09,
+   "delinquency_pct": 11.62,
+   "penetration_occ_pct": 71.22,
    "roas_standard": 19.41
   },
   {
@@ -27513,7 +27663,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 12.02,
+   "delinquency_pct": 12.32,
    "penetration_occ_pct": 80.06,
    "roas_standard": 24.58
   },
@@ -27524,10 +27674,10 @@
    "units_total": 480,
    "occupancy_units_pct": 41.25,
    "occupancy_sqft_pct": 57.52,
-   "net_move_ins_mtd": 1,
+   "net_move_ins_mtd": 2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.09,
+   "delinquency_pct": 9.6,
    "penetration_occ_pct": 53.03,
    "roas_standard": 2.19
   },
@@ -27536,13 +27686,13 @@
    "facility_name": "A Family Storage - Oracle",
    "brand": "AFAM",
    "units_total": 762,
-   "occupancy_units_pct": 69.42,
-   "occupancy_sqft_pct": 76.08,
+   "occupancy_units_pct": 69.29,
+   "occupancy_sqft_pct": 76.06,
    "net_move_ins_mtd": 1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 12.1,
-   "penetration_occ_pct": 82.99,
+   "delinquency_pct": 13.07,
+   "penetration_occ_pct": 83.14,
    "roas_standard": 13.93
   },
   {
@@ -27552,11 +27702,11 @@
    "units_total": 641,
    "occupancy_units_pct": 65.21,
    "occupancy_sqft_pct": 70.27,
-   "net_move_ins_mtd": 1,
+   "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 5.02,
-   "penetration_occ_pct": 69.62,
+   "delinquency_pct": 5.98,
+   "penetration_occ_pct": 69.38,
    "roas_standard": 43.38
   },
   {
@@ -27566,11 +27716,11 @@
    "units_total": 636,
    "occupancy_units_pct": 71.07,
    "occupancy_sqft_pct": 73.4,
-   "net_move_ins_mtd": 0,
+   "net_move_ins_mtd": -3,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 12.39,
-   "penetration_occ_pct": 79.2,
+   "delinquency_pct": 13.5,
+   "penetration_occ_pct": 78.76,
    "roas_standard": 20.08
   },
   {
@@ -27578,13 +27728,13 @@
    "facility_name": "A Family Storage - Rita Ranch",
    "brand": "AFAM",
    "units_total": 1106,
-   "occupancy_units_pct": 56.06,
+   "occupancy_units_pct": 55.97,
    "occupancy_sqft_pct": 60.55,
-   "net_move_ins_mtd": 2,
+   "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.9,
-   "penetration_occ_pct": 58.87,
+   "delinquency_pct": 6.95,
+   "penetration_occ_pct": 58.97,
    "roas_standard": 32.07
   },
   {
@@ -27592,13 +27742,13 @@
    "facility_name": "A Family Storage - Tanque Verde",
    "brand": "AFAM",
    "units_total": 499,
-   "occupancy_units_pct": 80.16,
-   "occupancy_sqft_pct": 83.5,
-   "net_move_ins_mtd": -1,
+   "occupancy_units_pct": 80.36,
+   "occupancy_sqft_pct": 83.6,
+   "net_move_ins_mtd": 1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 5.0,
-   "penetration_occ_pct": 56.75,
+   "delinquency_pct": 4.99,
+   "penetration_occ_pct": 56.61,
    "roas_standard": 23.21
   },
   {
@@ -27611,7 +27761,7 @@
    "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 14.29,
+   "delinquency_pct": 13.71,
    "penetration_occ_pct": 83.24,
    "roas_standard": 7.9
   },
@@ -27625,7 +27775,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 12.2,
+   "delinquency_pct": 10.8,
    "penetration_occ_pct": 77.0,
    "roas_standard": 11.74
   },
@@ -27635,12 +27785,12 @@
    "brand": "AFAM",
    "units_total": 689,
    "occupancy_units_pct": 76.92,
-   "occupancy_sqft_pct": 80.33,
+   "occupancy_sqft_pct": 80.51,
    "net_move_ins_mtd": -3,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 6.04,
-   "penetration_occ_pct": 74.15,
+   "delinquency_pct": 6.42,
+   "penetration_occ_pct": 74.34,
    "roas_standard": 40.83
   },
   {
@@ -27648,13 +27798,13 @@
    "facility_name": "A Family Storage - Valencia",
    "brand": "AFAM",
    "units_total": 1314,
-   "occupancy_units_pct": 44.9,
-   "occupancy_sqft_pct": 50.78,
-   "net_move_ins_mtd": -1,
+   "occupancy_units_pct": 44.82,
+   "occupancy_sqft_pct": 50.66,
+   "net_move_ins_mtd": 1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 5.76,
-   "penetration_occ_pct": 55.93,
+   "delinquency_pct": 5.6,
+   "penetration_occ_pct": 56.03,
    "roas_standard": 9.99
   },
   {
@@ -27662,13 +27812,13 @@
    "facility_name": "A Family Storage - Speedway (343)",
    "brand": "AFAM",
    "units_total": 527,
-   "occupancy_units_pct": 84.44,
-   "occupancy_sqft_pct": 89.46,
-   "net_move_ins_mtd": 1,
+   "occupancy_units_pct": 84.25,
+   "occupancy_sqft_pct": 89.23,
+   "net_move_ins_mtd": 2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.89,
-   "penetration_occ_pct": 62.02,
+   "delinquency_pct": 10.36,
+   "penetration_occ_pct": 62.16,
    "roas_standard": 11.71
   }
  ],

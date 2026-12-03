@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-02T19:06:29-07:00",
+  "generated_at": "2026-12-03T12:07:20-07:00",
   "portfolio": {
     "occupancy": {
       "units_total": 17203,
-      "units_occupied": 12643,
-      "occupancy_units_pct": 73.49,
+      "units_occupied": 12635,
+      "occupancy_units_pct": 73.45,
       "sqft_total": 2299067,
-      "sqft_occupied": 1811948,
-      "occupancy_sqft_pct": 78.81
+      "sqft_occupied": 1811525,
+      "occupancy_sqft_pct": 78.79
     },
     "move_activity_mtd": {
-      "move_ins": 16,
-      "move_outs": 31,
-      "net_move_ins": -15
+      "move_ins": 28,
+      "move_outs": 45,
+      "net_move_ins": -17
     },
     "revenue_mtd": {
-      "revenue_authoritative": 407092.51
+      "revenue_authoritative": 472451.8
     },
     "revenue_yoy": {
-      "current": 311386.02,
-      "prior": 332627.43,
-      "delta": -21241.41,
-      "as_of": "2026-12-01",
-      "prior_as_of": "2025-12-01",
+      "current": 407092.51,
+      "prior": 417027.1,
+      "delta": -9934.59,
+      "as_of": "2026-12-02",
+      "prior_as_of": "2025-12-02",
       "facilities_included": 29,
       "facilities_excluded": []
     },
     "leads_mtd": {
-      "leads_total": 37,
-      "leads_converted": 26,
-      "conversion_pct": 70.27
+      "leads_total": 41,
+      "leads_converted": 28,
+      "conversion_pct": 68.29
     },
     "ad_spend_month": {
       "spend": 18993.38,
@@ -72,8 +72,8 @@
           "label": "31\u201360",
           "days_min": 31,
           "days_max": 60,
-          "units": 127,
-          "amount": 46899.2
+          "units": 145,
+          "amount": 52624.03
         },
         {
           "bucket": "90",
@@ -81,7 +81,7 @@
           "days_min": 61,
           "days_max": 90,
           "units": 23,
-          "amount": 12557.12
+          "amount": 12859.45
         },
         {
           "bucket": "120",
@@ -89,7 +89,7 @@
           "days_min": 91,
           "days_max": 120,
           "units": 3,
-          "amount": 1776.3
+          "amount": 1938.3
         },
         {
           "bucket": "180",
@@ -116,27 +116,27 @@
           "amount": 0.0
         }
       ],
-      "gt30_units": 157,
-      "gt30_amount": 64640.08,
+      "gt30_units": 175,
+      "gt30_amount": 70829.24,
       "beyond_90_units": 7,
-      "beyond_90_amount": 5183.76,
-      "delinquent_units_all": 1175,
-      "delinquent_amount_all": 241512.85,
-      "rent_roll": 1915946.22,
-      "occupied_units": 12643,
-      "delinquency_pct_dollars": 12.61,
-      "delinquency_pct_units": 9.29
+      "beyond_90_amount": 5345.76,
+      "delinquent_units_all": 1246,
+      "delinquent_amount_all": 257638.92,
+      "rent_roll": 1915173.22,
+      "occupied_units": 12635,
+      "delinquency_pct_dollars": 13.45,
+      "delinquency_pct_units": 9.86
     },
     "protection": {
-      "insured_units": 9229,
-      "occupied_units": 12643,
-      "penetration_occ_pct": 73.0,
-      "collected_premiums_mtd": 20558.36,
+      "insured_units": 9221,
+      "occupied_units": 12635,
+      "penetration_occ_pct": 72.98,
+      "collected_premiums_mtd": 24117.0,
       "total_units": 17203,
-      "penetration_total_pct": 53.65,
-      "insurance_revenue_mtd": 26392.61,
-      "avg_premium_per_insured_unit": 2.23,
-      "coverage_in_force_est": 23072500,
+      "penetration_total_pct": 53.6,
+      "insurance_revenue_mtd": 30346.74,
+      "avg_premium_per_insured_unit": 2.62,
+      "coverage_in_force_est": 23052500,
       "base_tier": 2500,
       "split_mtd": {
         "storelocal": 0.0,
@@ -145,43 +145,244 @@
       }
     },
     "leads_by_channel_mtd": {
-      "web_leads": 11,
+      "web_leads": 15,
       "phone_leads": 6,
       "walk_in_leads": 14,
       "other_leads": 6,
       "channel_share_pct": {
-        "web_leads": 29.73,
-        "phone_leads": 16.22,
-        "walk_in_leads": 37.84,
-        "other_leads": 16.22
+        "web_leads": 36.59,
+        "phone_leads": 14.63,
+        "walk_in_leads": 34.15,
+        "other_leads": 14.63
       }
     },
-    "campaign_efficiency_month": []
+    "campaign_efficiency_month": [
+      {
+        "campaign_name": "NSS - 3070 Joe Battle Blvd, El Paso, TX $900 #2",
+        "cost": 912.0,
+        "conversions": 26.0,
+        "conversion_value": 1985.0,
+        "cost_per_conversion": 35.08,
+        "value_per_cost": 2.18
+      },
+      {
+        "campaign_name": "Performance Max- All Locations - $750",
+        "cost": 766.27,
+        "conversions": 20.0,
+        "conversion_value": 28400.06,
+        "cost_per_conversion": 38.31,
+        "value_per_cost": 37.06
+      },
+      {
+        "campaign_name": "AFS - 8325 E. Golf Links Rd., Tucson, AZ - $500",
+        "cost": 470.86,
+        "conversions": 8.14,
+        "conversion_value": 12285.71,
+        "cost_per_conversion": 57.85,
+        "value_per_cost": 26.09
+      },
+      {
+        "campaign_name": "NSS - 1640 W Duval Commerce Point Pl, Green Valley, AZ $500",
+        "cost": 482.53,
+        "conversions": 8.0,
+        "conversion_value": 600.0,
+        "cost_per_conversion": 60.32,
+        "value_per_cost": 1.24
+      },
+      {
+        "campaign_name": "AFS - 5450 S Country Club Rd. Tucson, AZ- $750",
+        "cost": 760.03,
+        "conversions": 12.14,
+        "conversion_value": 15485.71,
+        "cost_per_conversion": 62.61,
+        "value_per_cost": 20.38
+      },
+      {
+        "campaign_name": "AFS - 3131 W. Orange Grove Rd., Tucson, AZ - $750",
+        "cost": 759.77,
+        "conversions": 12.0,
+        "conversion_value": 17733.33,
+        "cost_per_conversion": 63.31,
+        "value_per_cost": 23.34
+      },
+      {
+        "campaign_name": "AFS - 4320 W. Ina Rd., Tucson, AZ - $750",
+        "cost": 760.08,
+        "conversions": 11.33,
+        "conversion_value": 15333.33,
+        "cost_per_conversion": 67.09,
+        "value_per_cost": 20.17
+      },
+      {
+        "campaign_name": "AFS -  8600 E. Speedway Blvd., Tucson, AZ - $750",
+        "cost": 774.68,
+        "conversions": 11.5,
+        "conversion_value": 16000.0,
+        "cost_per_conversion": 67.36,
+        "value_per_cost": 20.65
+      },
+      {
+        "campaign_name": "AFS - 3939 N. Romero Rd., Tucson, AZ - $750",
+        "cost": 782.71,
+        "conversions": 11.49,
+        "conversion_value": 14188.34,
+        "cost_per_conversion": 68.12,
+        "value_per_cost": 18.13
+      },
+      {
+        "campaign_name": "AFS - 1901 N. Oracle Rd., Tucson, AZ - $750",
+        "cost": 765.09,
+        "conversions": 11.2,
+        "conversion_value": 14320.0,
+        "cost_per_conversion": 68.31,
+        "value_per_cost": 18.72
+      },
+      {
+        "campaign_name": "AFS - 3905 W. Magee Rd., Tucson, AZ - $750",
+        "cost": 759.84,
+        "conversions": 10.92,
+        "conversion_value": 16635.14,
+        "cost_per_conversion": 69.58,
+        "value_per_cost": 21.89
+      },
+      {
+        "campaign_name": "AFS - 1747 S. Swan Rd., Tucson, AZ - $750",
+        "cost": 760.04,
+        "conversions": 9.21,
+        "conversion_value": 14392.38,
+        "cost_per_conversion": 82.52,
+        "value_per_cost": 18.94
+      },
+      {
+        "campaign_name": "AFS -  8300 E. Valencia., Tucson, AZ - $750",
+        "cost": 795.02,
+        "conversions": 8.34,
+        "conversion_value": 11401.47,
+        "cost_per_conversion": 95.33,
+        "value_per_cost": 14.34
+      },
+      {
+        "campaign_name": "AFS - 9685 E. Broadway Blvd., Tucson, AZ - $750",
+        "cost": 785.35,
+        "conversions": 8.0,
+        "conversion_value": 12000.0,
+        "cost_per_conversion": 98.17,
+        "value_per_cost": 15.28
+      },
+      {
+        "campaign_name": "NSS - 8611 N. Continental Reserve Loop, Tucson, AZ $2,250 -2",
+        "cost": 2230.92,
+        "conversions": 20.0,
+        "conversion_value": 1534.76,
+        "cost_per_conversion": 111.55,
+        "value_per_cost": 0.69
+      },
+      {
+        "campaign_name": "AFS - 8801 E. Tanque Verde Rd, Tucson, AZ - $500",
+        "cost": 506.21,
+        "conversions": 4.5,
+        "conversion_value": 7200.0,
+        "cost_per_conversion": 112.49,
+        "value_per_cost": 14.22
+      },
+      {
+        "campaign_name": "AFS -  7185 EB I-10 Frontage Rd., Tucson, AZ - $500",
+        "cost": 506.51,
+        "conversions": 4.5,
+        "conversion_value": 5596.1,
+        "cost_per_conversion": 112.56,
+        "value_per_cost": 11.05
+      },
+      {
+        "campaign_name": "AFS - 9025 E. Camino Abril, Tucson, AZ - $750",
+        "cost": 759.22,
+        "conversions": 6.64,
+        "conversion_value": 10481.4,
+        "cost_per_conversion": 114.34,
+        "value_per_cost": 13.81
+      },
+      {
+        "campaign_name": "AFS - 8125 E. 22nd St., Tucson, AZ - $500",
+        "cost": 523.62,
+        "conversions": 4.0,
+        "conversion_value": 4796.09,
+        "cost_per_conversion": 130.91,
+        "value_per_cost": 9.16
+      },
+      {
+        "campaign_name": "SL - 1515 Sky Mountain Dr, Reno, NV $2000",
+        "cost": 2036.7,
+        "conversions": 14.0,
+        "conversion_value": 1084.76,
+        "cost_per_conversion": 145.48,
+        "value_per_cost": 0.53
+      },
+      {
+        "campaign_name": "AFS - 8950 E. Speedway Blvd., Tucson, AZ - $500",
+        "cost": 512.03,
+        "conversions": 3.5,
+        "conversion_value": 4800.0,
+        "cost_per_conversion": 146.29,
+        "value_per_cost": 9.37
+      },
+      {
+        "campaign_name": "AFS -  3745 S. Kolb Rd., Tucson, AZ - $500",
+        "cost": 512.22,
+        "conversions": 2.66,
+        "conversion_value": 3195.82,
+        "cost_per_conversion": 192.56,
+        "value_per_cost": 6.24
+      },
+      {
+        "campaign_name": "A Family 800 W. Ward, Green Valley, AZ - $500",
+        "cost": 504.37,
+        "conversions": 2.0,
+        "conversion_value": 2400.0,
+        "cost_per_conversion": 252.19,
+        "value_per_cost": 4.76
+      },
+      {
+        "campaign_name": "AFS -  3535 W. Magee Rd., Tucson, AZ ($500)",
+        "cost": 509.67,
+        "conversions": 1.81,
+        "conversion_value": 3619.05,
+        "cost_per_conversion": 281.59,
+        "value_per_cost": 7.1
+      },
+      {
+        "campaign_name": "AFS - 8325 E. Golf Links Rd., Tucson, AZ - $500 Phrase Match Test",
+        "cost": 57.52,
+        "conversions": 0.0,
+        "conversion_value": 0.0,
+        "cost_per_conversion": null,
+        "value_per_cost": 0.0
+      }
+    ]
   },
   "brands": {
     "NSS": {
       "occupancy": {
         "units_total": 4059,
-        "units_occupied": 3534,
-        "occupancy_units_pct": 87.07,
+        "units_occupied": 3530,
+        "occupancy_units_pct": 86.97,
         "sqft_total": 531065,
-        "sqft_occupied": 484685,
-        "occupancy_sqft_pct": 91.27
+        "sqft_occupied": 484447,
+        "occupancy_sqft_pct": 91.22
       },
       "move_activity_mtd": {
-        "move_ins": 7,
-        "move_outs": 13,
-        "net_move_ins": -6
+        "move_ins": 8,
+        "move_outs": 18,
+        "net_move_ins": -10
       },
       "revenue_mtd": {
-        "revenue_authoritative": 111332.95
+        "revenue_authoritative": 125943.39
       },
       "revenue_yoy": {
-        "current": 84502.83,
-        "prior": 89340.33,
-        "delta": -4837.5,
-        "as_of": "2026-12-01",
-        "prior_as_of": "2025-12-01",
+        "current": 111332.95,
+        "prior": 118022.46,
+        "delta": -6689.51,
+        "as_of": "2026-12-02",
+        "prior_as_of": "2025-12-02",
         "facilities_included": 9,
         "facilities_excluded": []
       },
@@ -211,8 +412,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 42,
-            "amount": 13461.84
+            "units": 49,
+            "amount": 15387.5
           },
           {
             "bucket": "90",
@@ -220,7 +421,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 13,
-            "amount": 7434.5
+            "amount": 7551.5
           },
           {
             "bucket": "120",
@@ -228,7 +429,7 @@
             "days_min": 91,
             "days_max": 120,
             "units": 3,
-            "amount": 1776.3
+            "amount": 1938.3
           },
           {
             "bucket": "180",
@@ -255,27 +456,27 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 62,
-        "gt30_amount": 26080.1,
+        "gt30_units": 69,
+        "gt30_amount": 28284.76,
         "beyond_90_units": 7,
-        "beyond_90_amount": 5183.76,
-        "delinquent_units_all": 393,
-        "delinquent_amount_all": 79118.52,
-        "rent_roll": 506474.07,
-        "occupied_units": 3534,
-        "delinquency_pct_dollars": 15.62,
-        "delinquency_pct_units": 11.12
+        "beyond_90_amount": 5345.76,
+        "delinquent_units_all": 417,
+        "delinquent_amount_all": 83121.38,
+        "rent_roll": 505978.07,
+        "occupied_units": 3530,
+        "delinquency_pct_dollars": 16.43,
+        "delinquency_pct_units": 11.81
       },
       "protection": {
-        "insured_units": 2787,
-        "occupied_units": 3534,
-        "penetration_occ_pct": 78.86,
-        "collected_premiums_mtd": 6663.94,
+        "insured_units": 2782,
+        "occupied_units": 3530,
+        "penetration_occ_pct": 78.81,
+        "collected_premiums_mtd": 7613.94,
         "total_units": 4059,
-        "penetration_total_pct": 68.66,
-        "insurance_revenue_mtd": 9401.81,
-        "avg_premium_per_insured_unit": 2.39,
-        "coverage_in_force_est": 6967500,
+        "penetration_total_pct": 68.54,
+        "insurance_revenue_mtd": 10555.94,
+        "avg_premium_per_insured_unit": 2.74,
+        "coverage_in_force_est": 6955000,
         "base_tier": 2500,
         "split_mtd": {
           "storelocal": 0.0,
@@ -295,38 +496,63 @@
           "other_leads": 7.69
         }
       },
-      "campaign_efficiency_month": []
+      "campaign_efficiency_month": [
+        {
+          "campaign_name": "NSS - 3070 Joe Battle Blvd, El Paso, TX $900 #2",
+          "cost": 912.0,
+          "conversions": 26.0,
+          "conversion_value": 1985.0,
+          "cost_per_conversion": 35.08,
+          "value_per_cost": 2.18
+        },
+        {
+          "campaign_name": "NSS - 1640 W Duval Commerce Point Pl, Green Valley, AZ $500",
+          "cost": 482.53,
+          "conversions": 8.0,
+          "conversion_value": 600.0,
+          "cost_per_conversion": 60.32,
+          "value_per_cost": 1.24
+        },
+        {
+          "campaign_name": "NSS - 8611 N. Continental Reserve Loop, Tucson, AZ $2,250 -2",
+          "cost": 2230.92,
+          "conversions": 20.0,
+          "conversion_value": 1534.76,
+          "cost_per_conversion": 111.55,
+          "value_per_cost": 0.69
+        }
+      ]
     },
     "AFAM": {
       "occupancy": {
         "units_total": 12151,
-        "units_occupied": 8340,
-        "occupancy_units_pct": 68.64,
+        "units_occupied": 8336,
+        "occupancy_units_pct": 68.6,
         "sqft_total": 1639267,
-        "sqft_occupied": 1214093,
-        "occupancy_sqft_pct": 74.06
+        "sqft_occupied": 1213908,
+        "occupancy_sqft_pct": 74.05
       },
       "move_activity_mtd": {
-        "move_ins": 9,
-        "move_outs": 15,
-        "net_move_ins": -6
+        "move_ins": 20,
+        "move_outs": 24,
+        "net_move_ins": -4
       },
       "revenue_mtd": {
-        "revenue_authoritative": 162822.18
+        "revenue_authoritative": 211242.71
       },
       "revenue_yoy": {
-        "current": 107741.5,
-        "prior": 123283.8,
-        "delta": -15542.3,
-        "as_of": "2026-12-01",
-        "prior_as_of": "2025-12-01",
+        "current": 162822.18,
+        "prior": 174613.54,
+        "delta": -11791.36,
+        "as_of": "2026-12-02",
+        "prior_as_of": "2025-12-02",
         "facilities_included": 19,
         "facilities_excluded": []
       },
       "leads_mtd": {
-        "leads_total": 22,
-        "leads_converted": 18,
-        "conversion_pct": 81.82
+        "leads_total": 26,
+        "leads_converted": 20,
+        "conversion_pct": 76.92
       },
       "ad_spend_month": {
         "spend": 13331.23,
@@ -365,8 +591,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 70,
-            "amount": 28871.89
+            "units": 81,
+            "amount": 32671.06
           },
           {
             "bucket": "90",
@@ -374,7 +600,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 8,
-            "amount": 3679.08
+            "amount": 3864.41
           },
           {
             "bucket": "120",
@@ -409,27 +635,27 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 78,
-        "gt30_amount": 32550.97,
+        "gt30_units": 89,
+        "gt30_amount": 36535.47,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 634,
-        "delinquent_amount_all": 127274.58,
-        "rent_roll": 1246936.55,
-        "occupied_units": 8340,
-        "delinquency_pct_dollars": 10.21,
-        "delinquency_pct_units": 7.6
+        "delinquent_units_all": 691,
+        "delinquent_amount_all": 141326.12,
+        "rent_roll": 1246659.55,
+        "occupied_units": 8336,
+        "delinquency_pct_dollars": 11.34,
+        "delinquency_pct_units": 8.29
       },
       "protection": {
-        "insured_units": 5854,
-        "occupied_units": 8340,
-        "penetration_occ_pct": 70.19,
-        "collected_premiums_mtd": 8208.65,
+        "insured_units": 5852,
+        "occupied_units": 8336,
+        "penetration_occ_pct": 70.2,
+        "collected_premiums_mtd": 10716.65,
         "total_units": 12151,
-        "penetration_total_pct": 48.18,
-        "insurance_revenue_mtd": 9573.8,
-        "avg_premium_per_insured_unit": 1.4,
-        "coverage_in_force_est": 14635000,
+        "penetration_total_pct": 48.16,
+        "insurance_revenue_mtd": 12373.8,
+        "avg_premium_per_insured_unit": 1.83,
+        "coverage_in_force_est": 14630000,
         "base_tier": 2500,
         "split_mtd": {
           "storelocal": 0.0,
@@ -438,18 +664,187 @@
         }
       },
       "leads_by_channel_mtd": {
-        "web_leads": 7,
+        "web_leads": 11,
         "phone_leads": 6,
         "walk_in_leads": 6,
         "other_leads": 3,
         "channel_share_pct": {
-          "web_leads": 31.82,
-          "phone_leads": 27.27,
-          "walk_in_leads": 27.27,
-          "other_leads": 13.64
+          "web_leads": 42.31,
+          "phone_leads": 23.08,
+          "walk_in_leads": 23.08,
+          "other_leads": 11.54
         }
       },
-      "campaign_efficiency_month": []
+      "campaign_efficiency_month": [
+        {
+          "campaign_name": "Performance Max- All Locations - $750",
+          "cost": 766.27,
+          "conversions": 20.0,
+          "conversion_value": 28400.06,
+          "cost_per_conversion": 38.31,
+          "value_per_cost": 37.06
+        },
+        {
+          "campaign_name": "AFS - 8325 E. Golf Links Rd., Tucson, AZ - $500",
+          "cost": 470.86,
+          "conversions": 8.14,
+          "conversion_value": 12285.71,
+          "cost_per_conversion": 57.85,
+          "value_per_cost": 26.09
+        },
+        {
+          "campaign_name": "AFS - 5450 S Country Club Rd. Tucson, AZ- $750",
+          "cost": 760.03,
+          "conversions": 12.14,
+          "conversion_value": 15485.71,
+          "cost_per_conversion": 62.61,
+          "value_per_cost": 20.38
+        },
+        {
+          "campaign_name": "AFS - 3131 W. Orange Grove Rd., Tucson, AZ - $750",
+          "cost": 759.77,
+          "conversions": 12.0,
+          "conversion_value": 17733.33,
+          "cost_per_conversion": 63.31,
+          "value_per_cost": 23.34
+        },
+        {
+          "campaign_name": "AFS - 4320 W. Ina Rd., Tucson, AZ - $750",
+          "cost": 760.08,
+          "conversions": 11.33,
+          "conversion_value": 15333.33,
+          "cost_per_conversion": 67.09,
+          "value_per_cost": 20.17
+        },
+        {
+          "campaign_name": "AFS -  8600 E. Speedway Blvd., Tucson, AZ - $750",
+          "cost": 774.68,
+          "conversions": 11.5,
+          "conversion_value": 16000.0,
+          "cost_per_conversion": 67.36,
+          "value_per_cost": 20.65
+        },
+        {
+          "campaign_name": "AFS - 3939 N. Romero Rd., Tucson, AZ - $750",
+          "cost": 782.71,
+          "conversions": 11.49,
+          "conversion_value": 14188.34,
+          "cost_per_conversion": 68.12,
+          "value_per_cost": 18.13
+        },
+        {
+          "campaign_name": "AFS - 1901 N. Oracle Rd., Tucson, AZ - $750",
+          "cost": 765.09,
+          "conversions": 11.2,
+          "conversion_value": 14320.0,
+          "cost_per_conversion": 68.31,
+          "value_per_cost": 18.72
+        },
+        {
+          "campaign_name": "AFS - 3905 W. Magee Rd., Tucson, AZ - $750",
+          "cost": 759.84,
+          "conversions": 10.92,
+          "conversion_value": 16635.14,
+          "cost_per_conversion": 69.58,
+          "value_per_cost": 21.89
+        },
+        {
+          "campaign_name": "AFS - 1747 S. Swan Rd., Tucson, AZ - $750",
+          "cost": 760.04,
+          "conversions": 9.21,
+          "conversion_value": 14392.38,
+          "cost_per_conversion": 82.52,
+          "value_per_cost": 18.94
+        },
+        {
+          "campaign_name": "AFS -  8300 E. Valencia., Tucson, AZ - $750",
+          "cost": 795.02,
+          "conversions": 8.34,
+          "conversion_value": 11401.47,
+          "cost_per_conversion": 95.33,
+          "value_per_cost": 14.34
+        },
+        {
+          "campaign_name": "AFS - 9685 E. Broadway Blvd., Tucson, AZ - $750",
+          "cost": 785.35,
+          "conversions": 8.0,
+          "conversion_value": 12000.0,
+          "cost_per_conversion": 98.17,
+          "value_per_cost": 15.28
+        },
+        {
+          "campaign_name": "AFS - 8801 E. Tanque Verde Rd, Tucson, AZ - $500",
+          "cost": 506.21,
+          "conversions": 4.5,
+          "conversion_value": 7200.0,
+          "cost_per_conversion": 112.49,
+          "value_per_cost": 14.22
+        },
+        {
+          "campaign_name": "AFS -  7185 EB I-10 Frontage Rd., Tucson, AZ - $500",
+          "cost": 506.51,
+          "conversions": 4.5,
+          "conversion_value": 5596.1,
+          "cost_per_conversion": 112.56,
+          "value_per_cost": 11.05
+        },
+        {
+          "campaign_name": "AFS - 9025 E. Camino Abril, Tucson, AZ - $750",
+          "cost": 759.22,
+          "conversions": 6.64,
+          "conversion_value": 10481.4,
+          "cost_per_conversion": 114.34,
+          "value_per_cost": 13.81
+        },
+        {
+          "campaign_name": "AFS - 8125 E. 22nd St., Tucson, AZ - $500",
+          "cost": 523.62,
+          "conversions": 4.0,
+          "conversion_value": 4796.09,
+          "cost_per_conversion": 130.91,
+          "value_per_cost": 9.16
+        },
+        {
+          "campaign_name": "AFS - 8950 E. Speedway Blvd., Tucson, AZ - $500",
+          "cost": 512.03,
+          "conversions": 3.5,
+          "conversion_value": 4800.0,
+          "cost_per_conversion": 146.29,
+          "value_per_cost": 9.37
+        },
+        {
+          "campaign_name": "AFS -  3745 S. Kolb Rd., Tucson, AZ - $500",
+          "cost": 512.22,
+          "conversions": 2.66,
+          "conversion_value": 3195.82,
+          "cost_per_conversion": 192.56,
+          "value_per_cost": 6.24
+        },
+        {
+          "campaign_name": "A Family 800 W. Ward, Green Valley, AZ - $500",
+          "cost": 504.37,
+          "conversions": 2.0,
+          "conversion_value": 2400.0,
+          "cost_per_conversion": 252.19,
+          "value_per_cost": 4.76
+        },
+        {
+          "campaign_name": "AFS -  3535 W. Magee Rd., Tucson, AZ ($500)",
+          "cost": 509.67,
+          "conversions": 1.81,
+          "conversion_value": 3619.05,
+          "cost_per_conversion": 281.59,
+          "value_per_cost": 7.1
+        },
+        {
+          "campaign_name": "AFS - 8325 E. Golf Links Rd., Tucson, AZ - $500 Phrase Match Test",
+          "cost": 57.52,
+          "conversions": 0.0,
+          "conversion_value": 0.0,
+          "cost_per_conversion": null,
+          "value_per_cost": 0.0
+        }
+      ]
     },
     "SL Reno": {
       "occupancy": {
@@ -466,14 +861,14 @@
         "net_move_ins": -3
       },
       "revenue_mtd": {
-        "revenue_authoritative": 132937.38
+        "revenue_authoritative": 135265.7
       },
       "revenue_yoy": {
-        "current": 119141.69,
-        "prior": 120003.3,
-        "delta": -861.61,
-        "as_of": "2026-12-01",
-        "prior_as_of": "2025-12-01",
+        "current": 132937.38,
+        "prior": 124391.1,
+        "delta": 8546.28,
+        "as_of": "2026-12-02",
+        "prior_as_of": "2025-12-02",
         "facilities_included": 1,
         "facilities_excluded": []
       },
@@ -549,23 +944,23 @@
         "gt30_amount": 6009.01,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 148,
-        "delinquent_amount_all": 35119.75,
+        "delinquent_units_all": 138,
+        "delinquent_amount_all": 33191.42,
         "rent_roll": 162535.6,
         "occupied_units": 769,
-        "delinquency_pct_dollars": 21.61,
-        "delinquency_pct_units": 19.25
+        "delinquency_pct_dollars": 20.42,
+        "delinquency_pct_units": 17.95
       },
       "protection": {
-        "insured_units": 588,
+        "insured_units": 587,
         "occupied_units": 769,
-        "penetration_occ_pct": 76.46,
-        "collected_premiums_mtd": 5685.77,
+        "penetration_occ_pct": 76.33,
+        "collected_premiums_mtd": 5786.41,
         "total_units": 993,
-        "penetration_total_pct": 59.21,
+        "penetration_total_pct": 59.11,
         "insurance_revenue_mtd": 7417.0,
-        "avg_premium_per_insured_unit": 9.67,
-        "coverage_in_force_est": 1470000,
+        "avg_premium_per_insured_unit": 9.86,
+        "coverage_in_force_est": 1467500,
         "base_tier": 2500,
         "split_mtd": {
           "storelocal": 0.0,
@@ -585,7 +980,16 @@
           "other_leads": 100.0
         }
       },
-      "campaign_efficiency_month": []
+      "campaign_efficiency_month": [
+        {
+          "campaign_name": "SL - 1515 Sky Mountain Dr, Reno, NV $2000",
+          "cost": 2036.7,
+          "conversions": 14.0,
+          "conversion_value": 1084.76,
+          "cost_per_conversion": 145.48,
+          "value_per_cost": 0.53
+        }
+      ]
     }
   },
   "facilities": [
@@ -600,10 +1004,10 @@
       "leads_mtd": 0,
       "conversion_pct": 0.0,
       "move_ins_mtd": 0,
-      "move_outs_mtd": 0,
-      "net_move_ins_mtd": 0,
+      "move_outs_mtd": 1,
+      "net_move_ins_mtd": -1,
       "net_move_ins_ytd": 9.0,
-      "delinquency_pct": 16.67,
+      "delinquency_pct": 19.63,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -612,8 +1016,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 1,
-            "amount": 416.0
+            "units": 5,
+            "amount": 1520.0
           },
           {
             "bucket": "90",
@@ -629,7 +1033,7 @@
             "days_min": 91,
             "days_max": 120,
             "units": 1,
-            "amount": 360.0
+            "amount": 522.0
           },
           {
             "bucket": "180",
@@ -656,20 +1060,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 2,
-        "gt30_amount": 776.0,
+        "gt30_units": 6,
+        "gt30_amount": 2042.0,
         "beyond_90_units": 1,
-        "beyond_90_amount": 360.0,
-        "delinquent_units_all": 29,
-        "delinquent_amount_all": 5026.5
+        "beyond_90_amount": 522.0,
+        "delinquent_units_all": 30,
+        "delinquent_amount_all": 5919.5
       },
       "protection": {
-        "insured_units": 181,
+        "insured_units": 180,
         "occupied_units": 232,
-        "penetration_occ_pct": 78.02,
-        "collected_premiums_mtd": 168.0
+        "penetration_occ_pct": 77.59,
+        "collected_premiums_mtd": 228.0
       },
-      "revenue_net_mtd": 3312.5,
+      "revenue_net_mtd": 4079.6,
       "roas_standard": null
     },
     {
@@ -677,16 +1081,16 @@
       "facility_name": "National Self Storage - Dove Mountain",
       "brand": "NSS",
       "units_total": 636,
-      "occupancy_sqft_pct": 88.0,
-      "occupancy_units_pct": 83.02,
+      "occupancy_sqft_pct": 87.7,
+      "occupancy_units_pct": 82.55,
       "rent_per_sqft": 1.84,
       "leads_mtd": 1,
       "conversion_pct": 0.0,
       "move_ins_mtd": 0,
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 0,
-      "net_move_ins_ytd": -7.0,
-      "delinquency_pct": 4.48,
+      "net_move_ins_ytd": -10.0,
+      "delinquency_pct": 4.69,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -695,8 +1099,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 1,
-            "amount": 450.4
+            "units": 2,
+            "amount": 701.06
           },
           {
             "bucket": "90",
@@ -739,20 +1143,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 2,
-        "gt30_amount": 1701.36,
+        "gt30_units": 3,
+        "gt30_amount": 1952.02,
         "beyond_90_units": 1,
         "beyond_90_amount": 1250.96,
-        "delinquent_units_all": 19,
-        "delinquent_amount_all": 4566.39
+        "delinquent_units_all": 20,
+        "delinquent_amount_all": 4767.4
       },
       "protection": {
         "insured_units": 365,
-        "occupied_units": 528,
-        "penetration_occ_pct": 69.13,
-        "collected_premiums_mtd": 738.0
+        "occupied_units": 525,
+        "penetration_occ_pct": 69.52,
+        "collected_premiums_mtd": 936.0
       },
-      "revenue_net_mtd": 14838.55,
+      "revenue_net_mtd": 19071.78,
       "roas_standard": null
     },
     {
@@ -760,16 +1164,16 @@
       "facility_name": "National Self Storage - Kenazo (Horizon City)",
       "brand": "NSS",
       "units_total": 375,
-      "occupancy_sqft_pct": 97.6,
-      "occupancy_units_pct": 97.07,
+      "occupancy_sqft_pct": 97.51,
+      "occupancy_units_pct": 96.8,
       "rent_per_sqft": 1.1,
       "leads_mtd": 1,
       "conversion_pct": 100.0,
       "move_ins_mtd": 1,
-      "move_outs_mtd": 2,
-      "net_move_ins_mtd": -1,
-      "net_move_ins_ytd": 29.0,
-      "delinquency_pct": 16.84,
+      "move_outs_mtd": 3,
+      "net_move_ins_mtd": -2,
+      "net_move_ins_ytd": 28.0,
+      "delinquency_pct": 17.67,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -826,16 +1230,16 @@
         "gt30_amount": 3187.5,
         "beyond_90_units": 1,
         "beyond_90_amount": 1246.5,
-        "delinquent_units_all": 41,
-        "delinquent_amount_all": 9682.1
+        "delinquent_units_all": 43,
+        "delinquent_amount_all": 10146.1
       },
       "protection": {
-        "insured_units": 298,
-        "occupied_units": 364,
-        "penetration_occ_pct": 81.87,
-        "collected_premiums_mtd": 690.0
+        "insured_units": 297,
+        "occupied_units": 363,
+        "penetration_occ_pct": 81.82,
+        "collected_premiums_mtd": 798.0
       },
-      "revenue_net_mtd": 12631.53,
+      "revenue_net_mtd": 14078.53,
       "roas_standard": null
     },
     {
@@ -849,10 +1253,10 @@
       "leads_mtd": 1,
       "conversion_pct": 0.0,
       "move_ins_mtd": 0,
-      "move_outs_mtd": 0,
-      "net_move_ins_mtd": 0,
+      "move_outs_mtd": 1,
+      "net_move_ins_mtd": -1,
       "net_move_ins_ytd": -9.0,
-      "delinquency_pct": 21.78,
+      "delinquency_pct": 21.98,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -862,7 +1266,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 9,
-            "amount": 2276.0
+            "amount": 2306.0
           },
           {
             "bucket": "90",
@@ -906,19 +1310,19 @@
           }
         ],
         "gt30_units": 15,
-        "gt30_amount": 6051.5,
+        "gt30_amount": 6081.5,
         "beyond_90_units": 1,
         "beyond_90_amount": 705.0,
-        "delinquent_units_all": 65,
-        "delinquent_amount_all": 14560.2
+        "delinquent_units_all": 66,
+        "delinquent_amount_all": 14693.2
       },
       "protection": {
-        "insured_units": 364,
+        "insured_units": 363,
         "occupied_units": 467,
-        "penetration_occ_pct": 77.94,
-        "collected_premiums_mtd": 1578.0
+        "penetration_occ_pct": 77.73,
+        "collected_premiums_mtd": 1704.0
       },
-      "revenue_net_mtd": 28855.18,
+      "revenue_net_mtd": 30411.03,
       "roas_standard": 5.21
     },
     {
@@ -935,7 +1339,7 @@
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 26.0,
-      "delinquency_pct": 33.87,
+      "delinquency_pct": 34.84,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -944,8 +1348,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 4,
-            "amount": 1083.0
+            "units": 5,
+            "amount": 1377.0
           },
           {
             "bucket": "90",
@@ -988,20 +1392,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 10,
-        "gt30_amount": 4593.3,
+        "gt30_units": 11,
+        "gt30_amount": 4887.3,
         "beyond_90_units": 3,
         "beyond_90_amount": 1621.3,
-        "delinquent_units_all": 63,
-        "delinquent_amount_all": 12145.2
+        "delinquent_units_all": 67,
+        "delinquent_amount_all": 12493.32
       },
       "protection": {
         "insured_units": 258,
         "occupied_units": 315,
         "penetration_occ_pct": 81.9,
-        "collected_premiums_mtd": 1004.74
+        "collected_premiums_mtd": 1132.74
       },
-      "revenue_net_mtd": 13882.72,
+      "revenue_net_mtd": 15275.84,
       "roas_standard": null
     },
     {
@@ -1014,11 +1418,11 @@
       "rent_per_sqft": 1.23,
       "leads_mtd": 3,
       "conversion_pct": 66.67,
-      "move_ins_mtd": 1,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 2,
-      "net_move_ins_mtd": -1,
+      "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 5.0,
-      "delinquency_pct": 28.05,
+      "delinquency_pct": 29.77,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1036,7 +1440,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 3,
-            "amount": 1179.0
+            "amount": 1296.0
           },
           {
             "bucket": "120",
@@ -1072,19 +1476,19 @@
           }
         ],
         "gt30_units": 15,
-        "gt30_amount": 5067.0,
+        "gt30_amount": 5184.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 83,
-        "delinquent_amount_all": 15185.1
+        "delinquent_units_all": 90,
+        "delinquent_amount_all": 16116.1
       },
       "protection": {
         "insured_units": 377,
         "occupied_units": 407,
         "penetration_occ_pct": 92.63,
-        "collected_premiums_mtd": 1275.0
+        "collected_premiums_mtd": 1323.0
       },
-      "revenue_net_mtd": 17701.53,
+      "revenue_net_mtd": 18316.7,
       "roas_standard": null
     },
     {
@@ -1098,10 +1502,10 @@
       "leads_mtd": 2,
       "conversion_pct": 50.0,
       "move_ins_mtd": 1,
-      "move_outs_mtd": 5,
-      "net_move_ins_mtd": -4,
+      "move_outs_mtd": 6,
+      "net_move_ins_mtd": -5,
       "net_move_ins_ytd": 48.0,
-      "delinquency_pct": 20.93,
+      "delinquency_pct": 21.71,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1110,8 +1514,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 10,
-            "amount": 3191.4
+            "units": 11,
+            "amount": 3423.4
           },
           {
             "bucket": "90",
@@ -1154,20 +1558,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 11,
-        "gt30_amount": 4103.4,
+        "gt30_units": 12,
+        "gt30_amount": 4335.4,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 66,
-        "delinquent_amount_all": 13647.25
+        "delinquent_units_all": 68,
+        "delinquent_amount_all": 14158.75
       },
       "protection": {
-        "insured_units": 430,
+        "insured_units": 429,
         "occupied_units": 466,
-        "penetration_occ_pct": 92.27,
-        "collected_premiums_mtd": 510.0
+        "penetration_occ_pct": 92.06,
+        "collected_premiums_mtd": 594.0
       },
-      "revenue_net_mtd": 8509.25,
+      "revenue_net_mtd": 9672.45,
       "roas_standard": null
     },
     {
@@ -1184,7 +1588,7 @@
       "move_outs_mtd": 1,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 4.0,
-      "delinquency_pct": 5.66,
+      "delinquency_pct": 6.11,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1194,7 +1598,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 1,
-            "amount": 370.8
+            "amount": 385.8
           },
           {
             "bucket": "90",
@@ -1238,19 +1642,19 @@
           }
         ],
         "gt30_units": 1,
-        "gt30_amount": 370.8,
+        "gt30_amount": 385.8,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 12,
-        "delinquent_amount_all": 2187.65
+        "delinquent_units_all": 13,
+        "delinquent_amount_all": 2359.94
       },
       "protection": {
         "insured_units": 180,
         "occupied_units": 267,
         "penetration_occ_pct": 67.42,
-        "collected_premiums_mtd": 276.0
+        "collected_premiums_mtd": 366.0
       },
-      "revenue_net_mtd": 5817.24,
+      "revenue_net_mtd": 7669.02,
       "roas_standard": 5.14
     },
     {
@@ -1264,10 +1668,10 @@
       "leads_mtd": 3,
       "conversion_pct": 100.0,
       "move_ins_mtd": 3,
-      "move_outs_mtd": 3,
-      "net_move_ins_mtd": 0,
+      "move_outs_mtd": 4,
+      "net_move_ins_mtd": -1,
       "net_move_ins_ytd": 124.0,
-      "delinquency_pct": 3.78,
+      "delinquency_pct": 4.4,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1324,16 +1728,16 @@
         "gt30_amount": 229.24,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 15,
-        "delinquent_amount_all": 2118.13
+        "delinquent_units_all": 20,
+        "delinquent_amount_all": 2467.07
       },
       "protection": {
-        "insured_units": 334,
+        "insured_units": 333,
         "occupied_units": 488,
-        "penetration_occ_pct": 68.44,
-        "collected_premiums_mtd": 424.2
+        "penetration_occ_pct": 68.24,
+        "collected_premiums_mtd": 532.2
       },
-      "revenue_net_mtd": 5784.45,
+      "revenue_net_mtd": 7368.44,
       "roas_standard": 5.27
     },
     {
@@ -1350,7 +1754,7 @@
       "move_outs_mtd": 3,
       "net_move_ins_mtd": -3,
       "net_move_ins_ytd": 17.0,
-      "delinquency_pct": 21.61,
+      "delinquency_pct": 20.42,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1407,16 +1811,16 @@
         "gt30_amount": 6009.01,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 148,
-        "delinquent_amount_all": 35119.75
+        "delinquent_units_all": 138,
+        "delinquent_amount_all": 33191.42
       },
       "protection": {
-        "insured_units": 588,
+        "insured_units": 587,
         "occupied_units": 769,
-        "penetration_occ_pct": 76.46,
-        "collected_premiums_mtd": 5685.77
+        "penetration_occ_pct": 76.33,
+        "collected_premiums_mtd": 5786.41
       },
-      "revenue_net_mtd": 132937.38,
+      "revenue_net_mtd": 135265.7,
       "roas_standard": 7.03
     },
     {
@@ -1433,7 +1837,7 @@
       "move_outs_mtd": 1,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 50.0,
-      "delinquency_pct": 6.87,
+      "delinquency_pct": 7.98,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1490,16 +1894,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 17,
-        "delinquent_amount_all": 2726.88
+        "delinquent_units_all": 20,
+        "delinquent_amount_all": 3167.97
       },
       "protection": {
         "insured_units": 212,
         "occupied_units": 298,
         "penetration_occ_pct": 71.14,
-        "collected_premiums_mtd": 384.0
+        "collected_premiums_mtd": 486.0
       },
-      "revenue_net_mtd": 4776.85,
+      "revenue_net_mtd": 6121.19,
       "roas_standard": 16.12
     },
     {
@@ -1512,11 +1916,11 @@
       "rent_per_sqft": 0.87,
       "leads_mtd": 1,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 0,
+      "move_ins_mtd": 1,
       "move_outs_mtd": 0,
-      "net_move_ins_mtd": 0,
+      "net_move_ins_mtd": 1,
       "net_move_ins_ytd": 42.0,
-      "delinquency_pct": 15.11,
+      "delinquency_pct": 16.93,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1525,8 +1929,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 8,
-            "amount": 2344.23
+            "units": 10,
+            "amount": 2872.31
           },
           {
             "bucket": "90",
@@ -1569,20 +1973,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 8,
-        "gt30_amount": 2344.23,
+        "gt30_units": 10,
+        "gt30_amount": 2872.31,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 39,
-        "delinquent_amount_all": 6123.6
+        "delinquent_units_all": 41,
+        "delinquent_amount_all": 6858.54
       },
       "protection": {
         "insured_units": 256,
         "occupied_units": 303,
         "penetration_occ_pct": 84.49,
-        "collected_premiums_mtd": 466.0
+        "collected_premiums_mtd": 574.0
       },
-      "revenue_net_mtd": 6681.21,
+      "revenue_net_mtd": 8163.91,
       "roas_standard": 14.01
     },
     {
@@ -1593,13 +1997,13 @@
       "occupancy_sqft_pct": 77.31,
       "occupancy_units_pct": 71.48,
       "rent_per_sqft": 1.07,
-      "leads_mtd": 1,
+      "leads_mtd": 2,
       "conversion_pct": 0.0,
       "move_ins_mtd": 0,
       "move_outs_mtd": 6,
       "net_move_ins_mtd": -6,
       "net_move_ins_ytd": -24.0,
-      "delinquency_pct": 9.07,
+      "delinquency_pct": 10.14,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1608,8 +2012,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 5,
-            "amount": 1643.02
+            "units": 8,
+            "amount": 2651.18
           },
           {
             "bucket": "90",
@@ -1652,20 +2056,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 7,
-        "gt30_amount": 2914.92,
+        "gt30_units": 10,
+        "gt30_amount": 3923.08,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 39,
-        "delinquent_amount_all": 8096.1
+        "delinquent_units_all": 43,
+        "delinquent_amount_all": 9049.64
       },
       "protection": {
         "insured_units": 439,
         "occupied_units": 639,
         "penetration_occ_pct": 68.7,
-        "collected_premiums_mtd": 648.0
+        "collected_premiums_mtd": 828.0
       },
-      "revenue_net_mtd": 12492.3,
+      "revenue_net_mtd": 15573.51,
       "roas_standard": 6.9
     },
     {
@@ -1682,7 +2086,7 @@
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -1.0,
-      "delinquency_pct": 10.21,
+      "delinquency_pct": 10.52,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1739,16 +2143,16 @@
         "gt30_amount": 620.98,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 28,
-        "delinquent_amount_all": 4873.34
+        "delinquent_units_all": 30,
+        "delinquent_amount_all": 5023.53
       },
       "protection": {
         "insured_units": 239,
         "occupied_units": 357,
         "penetration_occ_pct": 66.95,
-        "collected_premiums_mtd": 384.0
+        "collected_premiums_mtd": 492.0
       },
-      "revenue_net_mtd": 8234.73,
+      "revenue_net_mtd": 10074.14,
       "roas_standard": 8.2
     },
     {
@@ -1765,7 +2169,7 @@
       "move_outs_mtd": 1,
       "net_move_ins_mtd": -1,
       "net_move_ins_ytd": 27.0,
-      "delinquency_pct": 5.65,
+      "delinquency_pct": 5.88,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1822,16 +2226,16 @@
         "gt30_amount": 547.06,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 20,
-        "delinquent_amount_all": 3918.69
+        "delinquent_units_all": 21,
+        "delinquent_amount_all": 4079.21
       },
       "protection": {
         "insured_units": 309,
         "occupied_units": 448,
         "penetration_occ_pct": 68.97,
-        "collected_premiums_mtd": 264.0
+        "collected_premiums_mtd": 432.0
       },
-      "revenue_net_mtd": 7187.54,
+      "revenue_net_mtd": 10077.05,
       "roas_standard": 19.43
     },
     {
@@ -1839,16 +2243,16 @@
       "facility_name": "A Family Storage - Golf Links",
       "brand": "AFAM",
       "units_total": 657,
-      "occupancy_sqft_pct": 83.51,
-      "occupancy_units_pct": 82.65,
+      "occupancy_sqft_pct": 83.49,
+      "occupancy_units_pct": 82.5,
       "rent_per_sqft": 1.06,
       "leads_mtd": 2,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 1,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 0,
-      "net_move_ins_mtd": 1,
-      "net_move_ins_ytd": -60.0,
-      "delinquency_pct": 10.88,
+      "net_move_ins_mtd": 2,
+      "net_move_ins_ytd": -61.0,
+      "delinquency_pct": 13.03,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1858,7 +2262,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 4,
-            "amount": 1106.28
+            "amount": 1186.28
           },
           {
             "bucket": "90",
@@ -1902,19 +2306,19 @@
           }
         ],
         "gt30_units": 4,
-        "gt30_amount": 1106.28,
+        "gt30_amount": 1186.28,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 52,
-        "delinquent_amount_all": 10037.91
+        "delinquent_units_all": 59,
+        "delinquent_amount_all": 12011.64
       },
       "protection": {
         "insured_units": 386,
-        "occupied_units": 543,
-        "penetration_occ_pct": 71.09,
-        "collected_premiums_mtd": 468.0
+        "occupied_units": 542,
+        "penetration_occ_pct": 71.22,
+        "collected_premiums_mtd": 624.0
       },
-      "revenue_net_mtd": 10011.41,
+      "revenue_net_mtd": 13284.43,
       "roas_standard": 19.41
     },
     {
@@ -1931,7 +2335,7 @@
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 9.0,
-      "delinquency_pct": 8.23,
+      "delinquency_pct": 9.14,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1988,16 +2392,16 @@
         "gt30_amount": 1159.35,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 26,
-        "delinquent_amount_all": 5630.54
+        "delinquent_units_all": 29,
+        "delinquent_amount_all": 6248.94
       },
       "protection": {
         "insured_units": 298,
         "occupied_units": 417,
         "penetration_occ_pct": 71.46,
-        "collected_premiums_mtd": 387.0
+        "collected_premiums_mtd": 495.0
       },
-      "revenue_net_mtd": 9626.51,
+      "revenue_net_mtd": 11529.94,
       "roas_standard": 35.26
     },
     {
@@ -2014,7 +2418,7 @@
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -2.0,
-      "delinquency_pct": 12.77,
+      "delinquency_pct": 14.39,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2024,7 +2428,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 5,
-            "amount": 2160.46
+            "amount": 2180.46
           },
           {
             "bucket": "90",
@@ -2068,19 +2472,19 @@
           }
         ],
         "gt30_units": 5,
-        "gt30_amount": 2160.46,
+        "gt30_amount": 2180.46,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 36,
-        "delinquent_amount_all": 7352.53
+        "delinquent_units_all": 39,
+        "delinquent_amount_all": 8285.99
       },
       "protection": {
         "insured_units": 273,
         "occupied_units": 341,
         "penetration_occ_pct": 80.06,
-        "collected_premiums_mtd": 351.0
+        "collected_premiums_mtd": 507.0
       },
-      "revenue_net_mtd": 7226.89,
+      "revenue_net_mtd": 9277.02,
       "roas_standard": 24.58
     },
     {
@@ -2093,11 +2497,11 @@
       "rent_per_sqft": 1.06,
       "leads_mtd": 2,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 1,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 0,
-      "net_move_ins_mtd": 1,
+      "net_move_ins_mtd": 2,
       "net_move_ins_ytd": 22.0,
-      "delinquency_pct": 7.46,
+      "delinquency_pct": 9.78,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2154,16 +2558,16 @@
         "gt30_amount": 602.48,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 12,
-        "delinquent_amount_all": 2335.0
+        "delinquent_units_all": 14,
+        "delinquent_amount_all": 3064.44
       },
       "protection": {
         "insured_units": 105,
         "occupied_units": 198,
         "penetration_occ_pct": 53.03,
-        "collected_premiums_mtd": 96.0
+        "collected_premiums_mtd": 156.0
       },
-      "revenue_net_mtd": 2796.05,
+      "revenue_net_mtd": 3585.99,
       "roas_standard": 2.19
     },
     {
@@ -2171,16 +2575,16 @@
       "facility_name": "A Family Storage - Oracle",
       "brand": "AFAM",
       "units_total": 762,
-      "occupancy_sqft_pct": 76.08,
-      "occupancy_units_pct": 69.42,
+      "occupancy_sqft_pct": 76.06,
+      "occupancy_units_pct": 69.29,
       "rent_per_sqft": 0.96,
       "leads_mtd": 1,
       "conversion_pct": 100.0,
       "move_ins_mtd": 1,
       "move_outs_mtd": 0,
       "net_move_ins_mtd": 1,
-      "net_move_ins_ytd": 15.0,
-      "delinquency_pct": 19.45,
+      "net_move_ins_ytd": 14.0,
+      "delinquency_pct": 20.84,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2189,8 +2593,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 11,
-            "amount": 6465.9
+            "units": 12,
+            "amount": 6751.72
           },
           {
             "bucket": "90",
@@ -2198,7 +2602,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 4,
-            "amount": 1353.24
+            "amount": 1523.57
           },
           {
             "bucket": "120",
@@ -2233,20 +2637,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 15,
-        "gt30_amount": 7819.14,
+        "gt30_units": 16,
+        "gt30_amount": 8275.29,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 58,
-        "delinquent_amount_all": 14712.02
+        "delinquent_units_all": 63,
+        "delinquent_amount_all": 15765.01
       },
       "protection": {
         "insured_units": 439,
-        "occupied_units": 529,
-        "penetration_occ_pct": 82.99,
-        "collected_premiums_mtd": 684.0
+        "occupied_units": 528,
+        "penetration_occ_pct": 83.14,
+        "collected_premiums_mtd": 852.0
       },
-      "revenue_net_mtd": 10685.64,
+      "revenue_net_mtd": 16023.72,
       "roas_standard": 13.93
     },
     {
@@ -2257,13 +2661,13 @@
       "occupancy_sqft_pct": 70.27,
       "occupancy_units_pct": 65.21,
       "rent_per_sqft": 1.18,
-      "leads_mtd": 2,
-      "conversion_pct": 100.0,
-      "move_ins_mtd": 1,
-      "move_outs_mtd": 0,
-      "net_move_ins_mtd": 1,
+      "leads_mtd": 3,
+      "conversion_pct": 66.67,
+      "move_ins_mtd": 2,
+      "move_outs_mtd": 2,
+      "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -15.0,
-      "delinquency_pct": 4.86,
+      "delinquency_pct": 5.09,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2320,16 +2724,16 @@
         "gt30_amount": 982.8,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 17,
-        "delinquent_amount_all": 2990.62
+        "delinquent_units_all": 19,
+        "delinquent_amount_all": 3128.04
       },
       "protection": {
-        "insured_units": 291,
+        "insured_units": 290,
         "occupied_units": 418,
-        "penetration_occ_pct": 69.62,
-        "collected_premiums_mtd": 435.0
+        "penetration_occ_pct": 69.38,
+        "collected_premiums_mtd": 507.0
       },
-      "revenue_net_mtd": 8498.63,
+      "revenue_net_mtd": 9901.7,
       "roas_standard": 43.38
     },
     {
@@ -2343,10 +2747,10 @@
       "leads_mtd": 0,
       "conversion_pct": 0.0,
       "move_ins_mtd": 0,
-      "move_outs_mtd": 0,
-      "net_move_ins_mtd": 0,
+      "move_outs_mtd": 3,
+      "net_move_ins_mtd": -3,
       "net_move_ins_ytd": -16.0,
-      "delinquency_pct": 16.72,
+      "delinquency_pct": 16.46,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2355,8 +2759,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 5,
-            "amount": 2358.75
+            "units": 7,
+            "amount": 3003.14
           },
           {
             "bucket": "90",
@@ -2364,7 +2768,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 2,
-            "amount": 1053.94
+            "amount": 1068.94
           },
           {
             "bucket": "120",
@@ -2399,20 +2803,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 7,
-        "gt30_amount": 3412.69,
+        "gt30_units": 9,
+        "gt30_amount": 4072.08,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 52,
-        "delinquent_amount_all": 10816.29
+        "delinquent_units_all": 48,
+        "delinquent_amount_all": 10646.92
       },
       "protection": {
-        "insured_units": 358,
+        "insured_units": 356,
         "occupied_units": 452,
-        "penetration_occ_pct": 79.2,
-        "collected_premiums_mtd": 519.0
+        "penetration_occ_pct": 78.76,
+        "collected_premiums_mtd": 714.0
       },
-      "revenue_net_mtd": 8159.41,
+      "revenue_net_mtd": 10689.58,
       "roas_standard": 20.08
     },
     {
@@ -2421,15 +2825,15 @@
       "brand": "AFAM",
       "units_total": 1106,
       "occupancy_sqft_pct": 60.55,
-      "occupancy_units_pct": 56.06,
+      "occupancy_units_pct": 55.97,
       "rent_per_sqft": 1.02,
       "leads_mtd": 0,
       "conversion_pct": 0.0,
       "move_ins_mtd": 2,
-      "move_outs_mtd": 0,
-      "net_move_ins_mtd": 2,
-      "net_move_ins_ytd": -13.0,
-      "delinquency_pct": 10.06,
+      "move_outs_mtd": 2,
+      "net_move_ins_mtd": 0,
+      "net_move_ins_ytd": -14.0,
+      "delinquency_pct": 12.43,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2439,7 +2843,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 4,
-            "amount": 1451.18
+            "amount": 1516.18
           },
           {
             "bucket": "90",
@@ -2483,19 +2887,19 @@
           }
         ],
         "gt30_units": 4,
-        "gt30_amount": 1451.18,
+        "gt30_amount": 1516.18,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 39,
-        "delinquent_amount_all": 9801.29
+        "delinquent_units_all": 47,
+        "delinquent_amount_all": 12091.1
       },
       "protection": {
         "insured_units": 365,
-        "occupied_units": 620,
-        "penetration_occ_pct": 58.87,
-        "collected_premiums_mtd": 642.0
+        "occupied_units": 619,
+        "penetration_occ_pct": 58.97,
+        "collected_premiums_mtd": 762.0
       },
-      "revenue_net_mtd": 15522.55,
+      "revenue_net_mtd": 21046.05,
       "roas_standard": 32.07
     },
     {
@@ -2503,16 +2907,16 @@
       "facility_name": "A Family Storage - Tanque Verde",
       "brand": "AFAM",
       "units_total": 499,
-      "occupancy_sqft_pct": 83.5,
-      "occupancy_units_pct": 80.16,
+      "occupancy_sqft_pct": 83.6,
+      "occupancy_units_pct": 80.36,
       "rent_per_sqft": 1.07,
-      "leads_mtd": 2,
-      "conversion_pct": 50.0,
-      "move_ins_mtd": 0,
+      "leads_mtd": 3,
+      "conversion_pct": 66.67,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 1,
-      "net_move_ins_mtd": -1,
-      "net_move_ins_ytd": 6.0,
-      "delinquency_pct": 4.26,
+      "net_move_ins_mtd": 1,
+      "net_move_ins_ytd": 7.0,
+      "delinquency_pct": 5.46,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2569,16 +2973,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 15,
-        "delinquent_amount_all": 2670.18
+        "delinquent_units_all": 19,
+        "delinquent_amount_all": 3425.69
       },
       "protection": {
         "insured_units": 227,
-        "occupied_units": 400,
-        "penetration_occ_pct": 56.75,
-        "collected_premiums_mtd": 252.0
+        "occupied_units": 401,
+        "penetration_occ_pct": 56.61,
+        "collected_premiums_mtd": 288.0
       },
-      "revenue_net_mtd": 5867.65,
+      "revenue_net_mtd": 7244.31,
       "roas_standard": 23.21
     },
     {
@@ -2591,11 +2995,11 @@
       "rent_per_sqft": 0.96,
       "leads_mtd": 1,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 0,
-      "move_outs_mtd": 1,
+      "move_ins_mtd": 1,
+      "move_outs_mtd": 2,
       "net_move_ins_mtd": -1,
       "net_move_ins_ytd": 21.0,
-      "delinquency_pct": 17.29,
+      "delinquency_pct": 18.36,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2604,8 +3008,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 6,
-            "amount": 2222.23
+            "units": 8,
+            "amount": 2903.41
           },
           {
             "bucket": "90",
@@ -2648,20 +3052,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 6,
-        "gt30_amount": 2222.23,
+        "gt30_units": 8,
+        "gt30_amount": 2903.41,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 67,
-        "delinquent_amount_all": 10765.46
+        "delinquent_units_all": 70,
+        "delinquent_amount_all": 11430.99
       },
       "protection": {
         "insured_units": 437,
         "occupied_units": 525,
         "penetration_occ_pct": 83.24,
-        "collected_premiums_mtd": 616.65
+        "collected_premiums_mtd": 883.65
       },
-      "revenue_net_mtd": 7697.8,
+      "revenue_net_mtd": 11123.75,
       "roas_standard": 7.9
     },
     {
@@ -2674,11 +3078,11 @@
       "rent_per_sqft": 1.0,
       "leads_mtd": 2,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 1,
-      "move_outs_mtd": 1,
+      "move_ins_mtd": 2,
+      "move_outs_mtd": 2,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 17.0,
-      "delinquency_pct": 11.58,
+      "delinquency_pct": 13.09,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2688,7 +3092,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 1,
-            "amount": 295.35
+            "amount": 360.35
           },
           {
             "bucket": "90",
@@ -2732,19 +3136,19 @@
           }
         ],
         "gt30_units": 1,
-        "gt30_amount": 295.35,
+        "gt30_amount": 360.35,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 29,
-        "delinquent_amount_all": 4735.25
+        "delinquent_units_all": 31,
+        "delinquent_amount_all": 5350.9
       },
       "protection": {
         "insured_units": 221,
         "occupied_units": 287,
         "penetration_occ_pct": 77.0,
-        "collected_premiums_mtd": 264.0
+        "collected_premiums_mtd": 336.0
       },
-      "revenue_net_mtd": 5731.74,
+      "revenue_net_mtd": 7260.09,
       "roas_standard": 11.74
     },
     {
@@ -2752,16 +3156,16 @@
       "facility_name": "A Family Storage - Broadway",
       "brand": "AFAM",
       "units_total": 689,
-      "occupancy_sqft_pct": 80.33,
+      "occupancy_sqft_pct": 80.51,
       "occupancy_units_pct": 76.92,
-      "rent_per_sqft": 0.95,
-      "leads_mtd": 0,
-      "conversion_pct": 0.0,
+      "rent_per_sqft": 0.96,
+      "leads_mtd": 1,
+      "conversion_pct": 100.0,
       "move_ins_mtd": 0,
       "move_outs_mtd": 3,
       "net_move_ins_mtd": -3,
       "net_move_ins_ytd": 1.0,
-      "delinquency_pct": 7.69,
+      "delinquency_pct": 8.61,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2770,8 +3174,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 5,
-            "amount": 3078.02
+            "units": 6,
+            "amount": 3434.56
           },
           {
             "bucket": "90",
@@ -2814,20 +3218,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 5,
-        "gt30_amount": 3078.02,
+        "gt30_units": 6,
+        "gt30_amount": 3434.56,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 26,
-        "delinquent_amount_all": 6324.64
+        "delinquent_units_all": 29,
+        "delinquent_amount_all": 7101.84
       },
       "protection": {
-        "insured_units": 393,
+        "insured_units": 394,
         "occupied_units": 530,
-        "penetration_occ_pct": 74.15,
-        "collected_premiums_mtd": 534.0
+        "penetration_occ_pct": 74.34,
+        "collected_premiums_mtd": 762.0
       },
-      "revenue_net_mtd": 11332.56,
+      "revenue_net_mtd": 14662.21,
       "roas_standard": 40.83
     },
     {
@@ -2835,16 +3239,16 @@
       "facility_name": "A Family Storage - Valencia",
       "brand": "AFAM",
       "units_total": 1314,
-      "occupancy_sqft_pct": 50.78,
-      "occupancy_units_pct": 44.9,
+      "occupancy_sqft_pct": 50.66,
+      "occupancy_units_pct": 44.82,
       "rent_per_sqft": 1.11,
       "leads_mtd": 0,
       "conversion_pct": 0.0,
-      "move_ins_mtd": 0,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 1,
-      "net_move_ins_mtd": -1,
-      "net_move_ins_ytd": -24.0,
-      "delinquency_pct": 7.15,
+      "net_move_ins_mtd": 1,
+      "net_move_ins_ytd": -25.0,
+      "delinquency_pct": 7.61,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2854,7 +3258,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 2,
-            "amount": 554.66
+            "amount": 619.66
           },
           {
             "bucket": "90",
@@ -2898,19 +3302,19 @@
           }
         ],
         "gt30_units": 2,
-        "gt30_amount": 554.66,
+        "gt30_amount": 619.66,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 29,
-        "delinquent_amount_all": 6384.93
+        "delinquent_units_all": 31,
+        "delinquent_amount_all": 6777.88
       },
       "protection": {
         "insured_units": 330,
-        "occupied_units": 590,
-        "penetration_occ_pct": 55.93,
-        "collected_premiums_mtd": 454.0
+        "occupied_units": 589,
+        "penetration_occ_pct": 56.03,
+        "collected_premiums_mtd": 538.0
       },
-      "revenue_net_mtd": 11817.78,
+      "revenue_net_mtd": 14010.03,
       "roas_standard": 9.99
     },
     {
@@ -2918,16 +3322,16 @@
       "facility_name": "A Family Storage - Speedway (343)",
       "brand": "AFAM",
       "units_total": 527,
-      "occupancy_sqft_pct": 89.46,
-      "occupancy_units_pct": 84.44,
+      "occupancy_sqft_pct": 89.23,
+      "occupancy_units_pct": 84.25,
       "rent_per_sqft": 0.97,
       "leads_mtd": 3,
       "conversion_pct": 66.67,
-      "move_ins_mtd": 1,
+      "move_ins_mtd": 2,
       "move_outs_mtd": 0,
-      "net_move_ins_mtd": 1,
-      "net_move_ins_ytd": -16.0,
-      "delinquency_pct": 9.42,
+      "net_move_ins_mtd": 2,
+      "net_move_ins_ytd": -17.0,
+      "delinquency_pct": 10.57,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2984,25 +3388,25 @@
         "gt30_amount": 1279.14,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 33,
-        "delinquent_amount_all": 6979.31
+        "delinquent_units_all": 38,
+        "delinquent_amount_all": 7817.85
       },
       "protection": {
         "insured_units": 276,
-        "occupied_units": 445,
-        "penetration_occ_pct": 62.02,
-        "collected_premiums_mtd": 360.0
+        "occupied_units": 444,
+        "penetration_occ_pct": 62.16,
+        "collected_premiums_mtd": 480.0
       },
-      "revenue_net_mtd": 8474.93,
+      "revenue_net_mtd": 11594.09,
       "roas_standard": 11.71
     }
   ],
   "data_notes": {
     "roas": "REAL as of 2026-07-11 (previously null \u2014 store had no LTV data). roas_standard/roas_conservative computed from facility_day's MSR-native LTV/leads/conversion columns + real ad_spend, same formula as nectar/roas.py (validated: matches the already-confirmed live-pull June ROAS figures exactly). Reflects 2026-11 (the latest month with real ad_spend) for 23 ad-running facilities; the other 6 run no ads and correctly show roas_standard=null, not a fabricated 0.",
-    "revenue_yoy": "FIXED 2026-07-18 (inflated-YoY bug): current vs. the SAME CALENDAR DATE last year, SAME-STORE ONLY, EXACT-DATE match on both sides (portfolio_query.revenue_yoy() \u2014 no 'nearest prior snapshot' fallback). Previously the 2026-07-11 one-time backfill froze AFAM/NSS/SL Reno's prior-year side at 2025-07-11 while the current side kept growing daily, silently comparing an 11-day MTD to a 17+-day MTD and inflating YoY (AFAM read +39.5% vs a true roughly-flat figure). Every export now self-heals: it live-pulls the exact prior-year same-date MSR (nectar_ingest.ingest_date) for any facility missing it before computing YoY, so the comparison can no longer silently drift out of alignment. FIXED 2026-07-19 (flat-KPI bug + partial-day pin): the current side is taken at mtd_as_of = the freshest COMPLETE MTD snapshot on/before the export date (latest facility_day date with revenue_mtd_msr, EXCLUDING the in-progress current day), not the raw export date \u2014 so (a) when the export runs ahead of / without today's ingest the exact-date match no longer finds an empty current side and collapses every scope's delta to null (which the site rendered as a misleading 'flat vs / $0' Revenue-vs-LY KPI), and (b) an intraday snapshot never pits a partial current day against a complete prior-year day. prior_date is that same effective date's own same-date-prior-year, so current and prior stay calendar-aligned. Same source and same-store method as the MTD PDF's KPI strip (net_revenue.revenue_mtd), so the values match. This export's mtd_as_of = 2026-12-01, prior = 2025-12-01. All 29 facilities had an exact same-date match on both sides \u2014 none excluded.",
+    "revenue_yoy": "FIXED 2026-07-18 (inflated-YoY bug): current vs. the SAME CALENDAR DATE last year, SAME-STORE ONLY, EXACT-DATE match on both sides (portfolio_query.revenue_yoy() \u2014 no 'nearest prior snapshot' fallback). Previously the 2026-07-11 one-time backfill froze AFAM/NSS/SL Reno's prior-year side at 2025-07-11 while the current side kept growing daily, silently comparing an 11-day MTD to a 17+-day MTD and inflating YoY (AFAM read +39.5% vs a true roughly-flat figure). Every export now self-heals: it live-pulls the exact prior-year same-date MSR (nectar_ingest.ingest_date) for any facility missing it before computing YoY, so the comparison can no longer silently drift out of alignment. FIXED 2026-07-19 (flat-KPI bug + partial-day pin): the current side is taken at mtd_as_of = the freshest COMPLETE MTD snapshot on/before the export date (latest facility_day date with revenue_mtd_msr, EXCLUDING the in-progress current day), not the raw export date \u2014 so (a) when the export runs ahead of / without today's ingest the exact-date match no longer finds an empty current side and collapses every scope's delta to null (which the site rendered as a misleading 'flat vs / $0' Revenue-vs-LY KPI), and (b) an intraday snapshot never pits a partial current day against a complete prior-year day. prior_date is that same effective date's own same-date-prior-year, so current and prior stay calendar-aligned. Same source and same-store method as the MTD PDF's KPI strip (net_revenue.revenue_mtd), so the values match. This export's mtd_as_of = 2026-12-02, prior = 2025-12-02. All 29 facilities had an exact same-date match on both sides \u2014 none excluded.",
     "revenue_mtd_accuracy": "FIXED 2026-07-11: revenue_authoritative now reads net_revenue.revenue_mtd verbatim off each facility's latest MSR snapshot (facility_day.revenue_mtd_msr), replacing the SUM(revenue_net)-over-days proxy that overstated MTD by ~15-27% (see README.md).",
     "net_move_ins_mtd": "RECONCILED 2026-07-19 (Travis-approved): move_activity_mtd.{move_ins,move_outs,net_move_ins} and facilities[].{move_ins_mtd,move_outs_mtd,net_move_ins_mtd} now read Nectar's OWN MTD counters (facility_day.move_ins_mtd_msr / move_outs_mtd_msr, written verbatim off rental_metrics.*.mtd by nectar_ingest) via portfolio_query.move_activity_mtd_msr() \u2014 the SAME source the weekly MTD PDF's KPI strip uses \u2014 instead of the daily-sum of the move_ins/move_outs columns, which ran a few units low (portfolio 16 vs the PDF's 20). Any facility whose MSR-native column isn't populated yet falls back to its daily sum, so the total is never silently undercounted.",
-    "leads_by_channel_mtd": "real per-channel counts, but facility_day_leadsource only started 2026-07-09 \u2014 as of 2026-12-02 it covers a partial window, not the full MTD leads_total figure; fills out day by day. (Unrelated to this pass's fixes \u2014 still gapped.)",
+    "leads_by_channel_mtd": "real per-channel counts, but facility_day_leadsource only started 2026-07-09 \u2014 as of 2026-12-03 it covers a partial window, not the full MTD leads_total figure; fills out day by day. (Unrelated to this pass's fixes \u2014 still gapped.)",
     "ad_spend_month": "reflects 2026-11, the latest CLOSED month \u2014 ad spend refreshes monthly at month-close, not on this twice-daily cadence. roas above uses the SAME month so spend and leads/LTV are period-coherent.",
     "rent_per_sqft": "FIXED 2026-07-11: now reads space_metrics.average_rent_area.occupied verbatim (Travis's \"economic occupancy $/sqft\") off each facility's latest MSR snapshot \u2014 captured on every ingest, no derived/summed proxy.",
     "units_total_and_net_move_ins_ytd": "ADDED 2026-07-11 for the facility map hover cards. facilities[].units_total is the latest facility_day snapshot (store-native, no extra API call). facilities[].net_move_ins_ytd is read verbatim from a live MSR pull's own rental_metrics.net_count_movein_moveout.ytd field (same reasoning as nectar/sil1_daily_card.py) because facility_day's daily move_ins/move_outs only cover 2026-07-01 onward, too short a window to sum a full-year YTD locally. All 29 facilities returned a real YTD figure.",
