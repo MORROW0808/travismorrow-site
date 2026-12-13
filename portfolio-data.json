@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-12T19:06:22-07:00",
+  "generated_at": "2026-12-13T12:07:30-07:00",
   "portfolio": {
     "occupancy": {
       "units_total": 17203,
-      "units_occupied": 12625,
+      "units_occupied": 12626,
       "occupancy_units_pct": 73.39,
       "sqft_total": 2299067,
-      "sqft_occupied": 1807615,
-      "occupancy_sqft_pct": 78.62
+      "sqft_occupied": 1807765,
+      "occupancy_sqft_pct": 78.63
     },
     "move_activity_mtd": {
-      "move_ins": 129,
-      "move_outs": 175,
-      "net_move_ins": -46
+      "move_ins": 155,
+      "move_outs": 190,
+      "net_move_ins": -35
     },
     "revenue_mtd": {
-      "revenue_authoritative": 1061126.1
+      "revenue_authoritative": 1098227.26
     },
     "revenue_yoy": {
-      "current": 1008659.19,
-      "prior": 1002307.46,
-      "delta": 6351.73,
-      "as_of": "2026-12-11",
-      "prior_as_of": "2025-12-11",
+      "current": 1061126.1,
+      "prior": 1057080.81,
+      "delta": 4045.29,
+      "as_of": "2026-12-12",
+      "prior_as_of": "2025-12-12",
       "facilities_included": 29,
       "facilities_excluded": []
     },
     "leads_mtd": {
-      "leads_total": 207,
-      "leads_converted": 146,
-      "conversion_pct": 70.53
+      "leads_total": 212,
+      "leads_converted": 147,
+      "conversion_pct": 69.34
     },
     "ad_spend_month": {
       "spend": 18993.38,
@@ -72,8 +72,8 @@
           "label": "31\u201360",
           "days_min": 31,
           "days_max": 60,
-          "units": 90,
-          "amount": 31108.55
+          "units": 102,
+          "amount": 35848.95
         },
         {
           "bucket": "90",
@@ -81,7 +81,7 @@
           "days_min": 61,
           "days_max": 90,
           "units": 16,
-          "amount": 8879.17
+          "amount": 8981.17
         },
         {
           "bucket": "120",
@@ -116,27 +116,27 @@
           "amount": 0.0
         }
       ],
-      "gt30_units": 110,
-      "gt30_amount": 44060.18,
+      "gt30_units": 122,
+      "gt30_amount": 48902.58,
       "beyond_90_units": 4,
       "beyond_90_amount": 4072.46,
-      "delinquent_units_all": 774,
-      "delinquent_amount_all": 155710.39,
-      "rent_roll": 1912509.83,
-      "occupied_units": 12625,
-      "delinquency_pct_dollars": 8.14,
-      "delinquency_pct_units": 6.13
+      "delinquent_units_all": 842,
+      "delinquent_amount_all": 169578.28,
+      "rent_roll": 1912579.83,
+      "occupied_units": 12626,
+      "delinquency_pct_dollars": 8.87,
+      "delinquency_pct_units": 6.67
     },
     "protection": {
-      "insured_units": 9187,
-      "occupied_units": 12625,
-      "penetration_occ_pct": 72.77,
-      "collected_premiums_mtd": 55147.5,
+      "insured_units": 9177,
+      "occupied_units": 12626,
+      "penetration_occ_pct": 72.68,
+      "collected_premiums_mtd": 57037.5,
       "total_units": 17203,
-      "penetration_total_pct": 53.4,
-      "insurance_revenue_mtd": 56888.79,
-      "avg_premium_per_insured_unit": 6.0,
-      "coverage_in_force_est": 22967500,
+      "penetration_total_pct": 53.35,
+      "insurance_revenue_mtd": 59943.79,
+      "avg_premium_per_insured_unit": 6.22,
+      "coverage_in_force_est": 22942500,
       "base_tier": 2500,
       "split_mtd": {
         "storelocal": 0.0,
@@ -145,15 +145,15 @@
       }
     },
     "leads_by_channel_mtd": {
-      "web_leads": 66,
+      "web_leads": 71,
       "phone_leads": 32,
       "walk_in_leads": 74,
       "other_leads": 35,
       "channel_share_pct": {
-        "web_leads": 31.88,
-        "phone_leads": 15.46,
-        "walk_in_leads": 35.75,
-        "other_leads": 16.91
+        "web_leads": 33.49,
+        "phone_leads": 15.09,
+        "walk_in_leads": 34.91,
+        "other_leads": 16.51
       }
     },
     "campaign_efficiency_month": [
@@ -370,26 +370,26 @@
         "occupancy_sqft_pct": 91.04
       },
       "move_activity_mtd": {
-        "move_ins": 37,
-        "move_outs": 64,
-        "net_move_ins": -27
+        "move_ins": 50,
+        "move_outs": 68,
+        "net_move_ins": -18
       },
       "revenue_mtd": {
-        "revenue_authoritative": 279046.8
+        "revenue_authoritative": 285512.78
       },
       "revenue_yoy": {
-        "current": 267098.63,
-        "prior": 267928.29,
-        "delta": -829.66,
-        "as_of": "2026-12-11",
-        "prior_as_of": "2025-12-11",
+        "current": 279046.8,
+        "prior": 280824.74,
+        "delta": -1777.94,
+        "as_of": "2026-12-12",
+        "prior_as_of": "2025-12-12",
         "facilities_included": 9,
         "facilities_excluded": []
       },
       "leads_mtd": {
-        "leads_total": 58,
+        "leads_total": 60,
         "leads_converted": 46,
-        "conversion_pct": 79.31
+        "conversion_pct": 76.67
       },
       "ad_spend_month": {
         "spend": 3625.45,
@@ -412,8 +412,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 43,
-            "amount": 14020.76
+            "units": 50,
+            "amount": 16155.94
           },
           {
             "bucket": "90",
@@ -421,7 +421,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 13,
-            "amount": 6884.9
+            "amount": 6986.9
           },
           {
             "bucket": "120",
@@ -456,27 +456,27 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 60,
-        "gt30_amount": 24978.12,
+        "gt30_units": 67,
+        "gt30_amount": 27215.3,
         "beyond_90_units": 4,
         "beyond_90_amount": 4072.46,
-        "delinquent_units_all": 256,
-        "delinquent_amount_all": 55472.02,
+        "delinquent_units_all": 274,
+        "delinquent_amount_all": 59681.28,
         "rent_roll": 506754.46,
         "occupied_units": 3526,
-        "delinquency_pct_dollars": 10.95,
-        "delinquency_pct_units": 7.26
+        "delinquency_pct_dollars": 11.78,
+        "delinquency_pct_units": 7.77
       },
       "protection": {
-        "insured_units": 2762,
+        "insured_units": 2759,
         "occupied_units": 3526,
-        "penetration_occ_pct": 78.33,
-        "collected_premiums_mtd": 16339.78,
+        "penetration_occ_pct": 78.25,
+        "collected_premiums_mtd": 16699.78,
         "total_units": 4059,
-        "penetration_total_pct": 68.05,
-        "insurance_revenue_mtd": 17824.36,
-        "avg_premium_per_insured_unit": 5.92,
-        "coverage_in_force_est": 6905000,
+        "penetration_total_pct": 67.97,
+        "insurance_revenue_mtd": 18610.36,
+        "avg_premium_per_insured_unit": 6.05,
+        "coverage_in_force_est": 6897500,
         "base_tier": 2500,
         "split_mtd": {
           "storelocal": 0.0,
@@ -485,15 +485,15 @@
         }
       },
       "leads_by_channel_mtd": {
-        "web_leads": 15,
+        "web_leads": 17,
         "phone_leads": 7,
         "walk_in_leads": 31,
         "other_leads": 5,
         "channel_share_pct": {
-          "web_leads": 25.86,
-          "phone_leads": 12.07,
-          "walk_in_leads": 53.45,
-          "other_leads": 8.62
+          "web_leads": 28.33,
+          "phone_leads": 11.67,
+          "walk_in_leads": 51.67,
+          "other_leads": 8.33
         }
       },
       "campaign_efficiency_month": [
@@ -526,33 +526,33 @@
     "AFAM": {
       "occupancy": {
         "units_total": 12151,
-        "units_occupied": 8336,
-        "occupancy_units_pct": 68.6,
+        "units_occupied": 8337,
+        "occupancy_units_pct": 68.61,
         "sqft_total": 1639267,
-        "sqft_occupied": 1211730,
-        "occupancy_sqft_pct": 73.92
+        "sqft_occupied": 1211880,
+        "occupancy_sqft_pct": 73.93
       },
       "move_activity_mtd": {
-        "move_ins": 91,
-        "move_outs": 102,
-        "net_move_ins": -11
+        "move_ins": 104,
+        "move_outs": 112,
+        "net_move_ins": -8
       },
       "revenue_mtd": {
-        "revenue_authoritative": 627725.55
+        "revenue_authoritative": 658360.73
       },
       "revenue_yoy": {
-        "current": 587206.81,
-        "prior": 590213.4,
-        "delta": -3006.59,
-        "as_of": "2026-12-11",
-        "prior_as_of": "2025-12-11",
+        "current": 627725.55,
+        "prior": 629659.5,
+        "delta": -1933.95,
+        "as_of": "2026-12-12",
+        "prior_as_of": "2025-12-12",
         "facilities_included": 19,
         "facilities_excluded": []
       },
       "leads_mtd": {
-        "leads_total": 141,
-        "leads_converted": 99,
-        "conversion_pct": 70.21
+        "leads_total": 144,
+        "leads_converted": 100,
+        "conversion_pct": 69.44
       },
       "ad_spend_month": {
         "spend": 13331.23,
@@ -591,8 +591,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 37,
-            "amount": 14369.89
+            "units": 42,
+            "amount": 15775.11
           },
           {
             "bucket": "90",
@@ -635,27 +635,27 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 38,
-        "gt30_amount": 14890.62,
+        "gt30_units": 43,
+        "gt30_amount": 16295.84,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 458,
-        "delinquent_amount_all": 85944.35,
-        "rent_roll": 1243936.9,
-        "occupied_units": 8336,
-        "delinquency_pct_dollars": 6.91,
-        "delinquency_pct_units": 5.49
+        "delinquent_units_all": 508,
+        "delinquent_amount_all": 93952.98,
+        "rent_roll": 1244006.9,
+        "occupied_units": 8337,
+        "delinquency_pct_dollars": 7.55,
+        "delinquency_pct_units": 6.09
       },
       "protection": {
-        "insured_units": 5844,
-        "occupied_units": 8336,
-        "penetration_occ_pct": 70.11,
-        "collected_premiums_mtd": 32254.08,
+        "insured_units": 5837,
+        "occupied_units": 8337,
+        "penetration_occ_pct": 70.01,
+        "collected_premiums_mtd": 33784.08,
         "total_units": 12151,
-        "penetration_total_pct": 48.09,
-        "insurance_revenue_mtd": 31636.2,
-        "avg_premium_per_insured_unit": 5.52,
-        "coverage_in_force_est": 14610000,
+        "penetration_total_pct": 48.04,
+        "insurance_revenue_mtd": 33905.2,
+        "avg_premium_per_insured_unit": 5.79,
+        "coverage_in_force_est": 14592500,
         "base_tier": 2500,
         "split_mtd": {
           "storelocal": 0.0,
@@ -664,15 +664,15 @@
         }
       },
       "leads_by_channel_mtd": {
-        "web_leads": 51,
+        "web_leads": 54,
         "phone_leads": 25,
         "walk_in_leads": 42,
         "other_leads": 23,
         "channel_share_pct": {
-          "web_leads": 36.17,
-          "phone_leads": 17.73,
-          "walk_in_leads": 29.79,
-          "other_leads": 16.31
+          "web_leads": 37.5,
+          "phone_leads": 17.36,
+          "walk_in_leads": 29.17,
+          "other_leads": 15.97
         }
       },
       "campaign_efficiency_month": [
@@ -857,18 +857,18 @@
       },
       "move_activity_mtd": {
         "move_ins": 1,
-        "move_outs": 9,
-        "net_move_ins": -8
+        "move_outs": 10,
+        "net_move_ins": -9
       },
       "revenue_mtd": {
         "revenue_authoritative": 154353.75
       },
       "revenue_yoy": {
         "current": 154353.75,
-        "prior": 144165.77,
-        "delta": 10187.98,
-        "as_of": "2026-12-11",
-        "prior_as_of": "2025-12-11",
+        "prior": 146596.57,
+        "delta": 7757.18,
+        "as_of": "2026-12-12",
+        "prior_as_of": "2025-12-12",
         "facilities_included": 1,
         "facilities_excluded": []
       },
@@ -897,7 +897,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 10,
-            "amount": 2717.9
+            "amount": 3917.9
           },
           {
             "bucket": "90",
@@ -941,14 +941,14 @@
           }
         ],
         "gt30_units": 12,
-        "gt30_amount": 4191.44,
+        "gt30_amount": 5391.44,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 60,
-        "delinquent_amount_all": 14294.02,
+        "delinquent_amount_all": 15944.02,
         "rent_roll": 161818.47,
         "occupied_units": 763,
-        "delinquency_pct_dollars": 8.83,
+        "delinquency_pct_dollars": 9.85,
         "delinquency_pct_units": 7.86
       },
       "protection": {
@@ -1003,11 +1003,11 @@
       "rent_per_sqft": 0.49,
       "leads_mtd": 1,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 0,
-      "move_outs_mtd": 1,
-      "net_move_ins_mtd": -1,
+      "move_ins_mtd": 1,
+      "move_outs_mtd": 3,
+      "net_move_ins_mtd": -2,
       "net_move_ins_ytd": 8.0,
-      "delinquency_pct": 11.95,
+      "delinquency_pct": 14.77,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1016,8 +1016,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 1,
-            "amount": 416.0
+            "units": 2,
+            "amount": 695.0
           },
           {
             "bucket": "90",
@@ -1060,20 +1060,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 2,
-        "gt30_amount": 776.0,
+        "gt30_units": 3,
+        "gt30_amount": 1055.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 19,
-        "delinquent_amount_all": 3579.0
+        "delinquent_units_all": 23,
+        "delinquent_amount_all": 4423.0
       },
       "protection": {
-        "insured_units": 180,
+        "insured_units": 179,
         "occupied_units": 231,
-        "penetration_occ_pct": 77.92,
-        "collected_premiums_mtd": 978.0
+        "penetration_occ_pct": 77.49,
+        "collected_premiums_mtd": 1002.0
       },
-      "revenue_net_mtd": 13895.4,
+      "revenue_net_mtd": 14263.4,
       "roas_standard": null
     },
     {
@@ -1084,13 +1084,13 @@
       "occupancy_sqft_pct": 87.78,
       "occupancy_units_pct": 82.55,
       "rent_per_sqft": 1.84,
-      "leads_mtd": 4,
-      "conversion_pct": 100.0,
-      "move_ins_mtd": 2,
-      "move_outs_mtd": 6,
-      "net_move_ins_mtd": -4,
+      "leads_mtd": 6,
+      "conversion_pct": 66.67,
+      "move_ins_mtd": 4,
+      "move_outs_mtd": 7,
+      "net_move_ins_mtd": -3,
       "net_move_ins_ytd": -10.0,
-      "delinquency_pct": 2.83,
+      "delinquency_pct": 3.08,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1099,8 +1099,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 1,
-            "amount": 446.64
+            "units": 2,
+            "amount": 635.82
           },
           {
             "bucket": "90",
@@ -1143,20 +1143,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 2,
-        "gt30_amount": 1712.6,
+        "gt30_units": 3,
+        "gt30_amount": 1901.78,
         "beyond_90_units": 1,
         "beyond_90_amount": 1265.96,
-        "delinquent_units_all": 7,
-        "delinquent_amount_all": 2877.69
+        "delinquent_units_all": 8,
+        "delinquent_amount_all": 3137.2
       },
       "protection": {
-        "insured_units": 361,
+        "insured_units": 360,
         "occupied_units": 525,
-        "penetration_occ_pct": 68.76,
-        "collected_premiums_mtd": 1994.73
+        "penetration_occ_pct": 68.57,
+        "collected_premiums_mtd": 2054.73
       },
-      "revenue_net_mtd": 43786.62,
+      "revenue_net_mtd": 45405.93,
       "roas_standard": null
     },
     {
@@ -1169,11 +1169,11 @@
       "rent_per_sqft": 1.1,
       "leads_mtd": 7,
       "conversion_pct": 85.71,
-      "move_ins_mtd": 5,
+      "move_ins_mtd": 8,
       "move_outs_mtd": 10,
-      "net_move_ins_mtd": -5,
+      "net_move_ins_mtd": -2,
       "net_move_ins_ytd": 29.0,
-      "delinquency_pct": 13.81,
+      "delinquency_pct": 14.42,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1182,8 +1182,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 4,
-            "amount": 1918.0
+            "units": 5,
+            "amount": 2408.0
           },
           {
             "bucket": "90",
@@ -1226,20 +1226,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 6,
-        "gt30_amount": 3548.5,
+        "gt30_units": 7,
+        "gt30_amount": 4038.5,
         "beyond_90_units": 1,
         "beyond_90_amount": 1246.5,
-        "delinquent_units_all": 33,
-        "delinquent_amount_all": 7984.2
+        "delinquent_units_all": 34,
+        "delinquent_amount_all": 8337.95
       },
       "protection": {
         "insured_units": 296,
         "occupied_units": 364,
         "penetration_occ_pct": 81.32,
-        "collected_premiums_mtd": 1869.0
+        "collected_premiums_mtd": 1899.0
       },
-      "revenue_net_mtd": 29676.73,
+      "revenue_net_mtd": 30228.23,
       "roas_standard": null
     },
     {
@@ -1252,11 +1252,11 @@
       "rent_per_sqft": 0.98,
       "leads_mtd": 5,
       "conversion_pct": 80.0,
-      "move_ins_mtd": 2,
+      "move_ins_mtd": 4,
       "move_outs_mtd": 1,
-      "net_move_ins_mtd": 1,
+      "net_move_ins_mtd": 3,
       "net_move_ins_ytd": -5.0,
-      "delinquency_pct": 14.85,
+      "delinquency_pct": 15.17,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1313,16 +1313,16 @@
         "gt30_amount": 5322.9,
         "beyond_90_units": 2,
         "beyond_90_amount": 1560.0,
-        "delinquent_units_all": 41,
-        "delinquent_amount_all": 10061.4
+        "delinquent_units_all": 43,
+        "delinquent_amount_all": 10278.8
       },
       "protection": {
         "insured_units": 366,
         "occupied_units": 471,
         "penetration_occ_pct": 77.71,
-        "collected_premiums_mtd": 2583.0
+        "collected_premiums_mtd": 2607.0
       },
-      "revenue_net_mtd": 63219.65,
+      "revenue_net_mtd": 63565.01,
       "roas_standard": 5.21
     },
     {
@@ -1339,7 +1339,7 @@
       "move_outs_mtd": 6,
       "net_move_ins_mtd": -6,
       "net_move_ins_ytd": 20.0,
-      "delinquency_pct": 19.12,
+      "delinquency_pct": 19.82,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1348,8 +1348,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 4,
-            "amount": 1209.0
+            "units": 6,
+            "amount": 1676.0
           },
           {
             "bucket": "90",
@@ -1392,20 +1392,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 8,
-        "gt30_amount": 3461.0,
+        "gt30_units": 10,
+        "gt30_amount": 3928.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 33,
-        "delinquent_amount_all": 6668.2
+        "delinquent_amount_all": 6911.2
       },
       "protection": {
         "insured_units": 244,
         "occupied_units": 309,
         "penetration_occ_pct": 78.96,
-        "collected_premiums_mtd": 1717.0
+        "collected_premiums_mtd": 1765.0
       },
-      "revenue_net_mtd": 23398.02,
+      "revenue_net_mtd": 24033.02,
       "roas_standard": null
     },
     {
@@ -1422,7 +1422,7 @@
       "move_outs_mtd": 9,
       "net_move_ins_mtd": -3,
       "net_move_ins_ytd": 2.0,
-      "delinquency_pct": 19.0,
+      "delinquency_pct": 19.17,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1431,8 +1431,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 9,
-            "amount": 2919.0
+            "units": 10,
+            "amount": 3146.0
           },
           {
             "bucket": "90",
@@ -1440,7 +1440,7 @@
             "days_min": 61,
             "days_max": 90,
             "units": 5,
-            "amount": 2322.0
+            "amount": 2424.0
           },
           {
             "bucket": "120",
@@ -1475,12 +1475,12 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 14,
-        "gt30_amount": 5241.0,
+        "gt30_units": 15,
+        "gt30_amount": 5570.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 47,
-        "delinquent_amount_all": 10241.4
+        "delinquent_amount_all": 10333.5
       },
       "protection": {
         "insured_units": 374,
@@ -1488,7 +1488,7 @@
         "penetration_occ_pct": 92.57,
         "collected_premiums_mtd": 2687.26
       },
-      "revenue_net_mtd": 35425.76,
+      "revenue_net_mtd": 35520.76,
       "roas_standard": null
     },
     {
@@ -1501,11 +1501,11 @@
       "rent_per_sqft": 0.94,
       "leads_mtd": 12,
       "conversion_pct": 100.0,
-      "move_ins_mtd": 10,
+      "move_ins_mtd": 13,
       "move_outs_mtd": 14,
-      "net_move_ins_mtd": -4,
+      "net_move_ins_mtd": -1,
       "net_move_ins_ytd": 52.0,
-      "delinquency_pct": 15.89,
+      "delinquency_pct": 18.17,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1514,8 +1514,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 11,
-            "amount": 3769.4
+            "units": 12,
+            "amount": 4212.4
           },
           {
             "bucket": "90",
@@ -1558,20 +1558,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 12,
-        "gt30_amount": 4696.4,
+        "gt30_units": 13,
+        "gt30_amount": 5139.4,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 48,
-        "delinquent_amount_all": 10485.1
+        "delinquent_units_all": 55,
+        "delinquent_amount_all": 11993.95
       },
       "protection": {
         "insured_units": 433,
         "occupied_units": 470,
         "penetration_occ_pct": 92.13,
-        "collected_premiums_mtd": 1926.0
+        "collected_premiums_mtd": 1962.0
       },
-      "revenue_net_mtd": 27271.33,
+      "revenue_net_mtd": 27585.33,
       "roas_standard": null
     },
     {
@@ -1588,7 +1588,7 @@
       "move_outs_mtd": 6,
       "net_move_ins_mtd": -4,
       "net_move_ins_ytd": 0.0,
-      "delinquency_pct": 5.42,
+      "delinquency_pct": 6.5,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1598,7 +1598,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 1,
-            "amount": 125.1
+            "amount": 145.1
           },
           {
             "bucket": "90",
@@ -1642,19 +1642,19 @@
           }
         ],
         "gt30_units": 1,
-        "gt30_amount": 125.1,
+        "gt30_amount": 145.1,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 13,
-        "delinquent_amount_all": 2077.55
+        "delinquent_units_all": 15,
+        "delinquent_amount_all": 2490.48
       },
       "protection": {
         "insured_units": 176,
         "occupied_units": 263,
         "penetration_occ_pct": 66.92,
-        "collected_premiums_mtd": 843.54
+        "collected_premiums_mtd": 855.54
       },
-      "revenue_net_mtd": 16653.09,
+      "revenue_net_mtd": 17719.31,
       "roas_standard": 5.14
     },
     {
@@ -1667,11 +1667,11 @@
       "rent_per_sqft": 1.04,
       "leads_mtd": 15,
       "conversion_pct": 73.33,
-      "move_ins_mtd": 10,
-      "move_outs_mtd": 11,
-      "net_move_ins_mtd": -1,
+      "move_ins_mtd": 12,
+      "move_outs_mtd": 12,
+      "net_move_ins_mtd": 0,
       "net_move_ins_ytd": 125.0,
-      "delinquency_pct": 2.65,
+      "delinquency_pct": 3.15,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1681,7 +1681,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 1,
-            "amount": 94.62
+            "amount": 114.62
           },
           {
             "bucket": "90",
@@ -1725,19 +1725,19 @@
           }
         ],
         "gt30_units": 1,
-        "gt30_amount": 94.62,
+        "gt30_amount": 114.62,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 15,
-        "delinquent_amount_all": 1497.48
+        "delinquent_units_all": 16,
+        "delinquent_amount_all": 1775.2
       },
       "protection": {
-        "insured_units": 332,
+        "insured_units": 331,
         "occupied_units": 489,
-        "penetration_occ_pct": 67.89,
-        "collected_premiums_mtd": 1741.25
+        "penetration_occ_pct": 67.69,
+        "collected_premiums_mtd": 1867.25
       },
-      "revenue_net_mtd": 25720.2,
+      "revenue_net_mtd": 27191.79,
       "roas_standard": 5.27
     },
     {
@@ -1751,10 +1751,10 @@
       "leads_mtd": 8,
       "conversion_pct": 12.5,
       "move_ins_mtd": 1,
-      "move_outs_mtd": 9,
-      "net_move_ins_mtd": -8,
+      "move_outs_mtd": 10,
+      "net_move_ins_mtd": -9,
       "net_move_ins_ytd": 11.0,
-      "delinquency_pct": 8.83,
+      "delinquency_pct": 9.85,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1764,7 +1764,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 10,
-            "amount": 2717.9
+            "amount": 3917.9
           },
           {
             "bucket": "90",
@@ -1808,11 +1808,11 @@
           }
         ],
         "gt30_units": 12,
-        "gt30_amount": 4191.44,
+        "gt30_amount": 5391.44,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 60,
-        "delinquent_amount_all": 14294.02
+        "delinquent_amount_all": 15944.02
       },
       "protection": {
         "insured_units": 581,
@@ -1833,11 +1833,11 @@
       "rent_per_sqft": 0.91,
       "leads_mtd": 5,
       "conversion_pct": 80.0,
-      "move_ins_mtd": 3,
-      "move_outs_mtd": 5,
+      "move_ins_mtd": 4,
+      "move_outs_mtd": 6,
       "net_move_ins_mtd": -2,
       "net_move_ins_ytd": 48.0,
-      "delinquency_pct": 5.83,
+      "delinquency_pct": 5.46,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1895,15 +1895,15 @@
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 19,
-        "delinquent_amount_all": 2306.47
+        "delinquent_amount_all": 2161.67
       },
       "protection": {
-        "insured_units": 212,
+        "insured_units": 211,
         "occupied_units": 296,
-        "penetration_occ_pct": 71.62,
-        "collected_premiums_mtd": 1206.0
+        "penetration_occ_pct": 71.28,
+        "collected_premiums_mtd": 1320.0
       },
-      "revenue_net_mtd": 18868.93,
+      "revenue_net_mtd": 20313.98,
       "roas_standard": 16.12
     },
     {
@@ -1916,11 +1916,11 @@
       "rent_per_sqft": 0.87,
       "leads_mtd": 4,
       "conversion_pct": 75.0,
-      "move_ins_mtd": 2,
+      "move_ins_mtd": 3,
       "move_outs_mtd": 0,
-      "net_move_ins_mtd": 2,
+      "net_move_ins_mtd": 3,
       "net_move_ins_ytd": 44.0,
-      "delinquency_pct": 9.56,
+      "delinquency_pct": 10.55,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -1930,7 +1930,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 2,
-            "amount": 479.68
+            "amount": 544.68
           },
           {
             "bucket": "90",
@@ -1974,19 +1974,19 @@
           }
         ],
         "gt30_units": 2,
-        "gt30_amount": 479.68,
+        "gt30_amount": 544.68,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 26,
-        "delinquent_amount_all": 3887.53
+        "delinquent_units_all": 30,
+        "delinquent_amount_all": 4292.69
       },
       "protection": {
         "insured_units": 258,
         "occupied_units": 305,
         "penetration_occ_pct": 84.59,
-        "collected_premiums_mtd": 1456.0
+        "collected_premiums_mtd": 1540.0
       },
-      "revenue_net_mtd": 19259.26,
+      "revenue_net_mtd": 20204.15,
       "roas_standard": 14.01
     },
     {
@@ -2003,7 +2003,7 @@
       "move_outs_mtd": 9,
       "net_move_ins_mtd": -6,
       "net_move_ins_ytd": -24.0,
-      "delinquency_pct": 7.33,
+      "delinquency_pct": 8.12,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2013,7 +2013,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 9,
-            "amount": 2786.6
+            "amount": 2851.6
           },
           {
             "bucket": "90",
@@ -2057,19 +2057,19 @@
           }
         ],
         "gt30_units": 9,
-        "gt30_amount": 2786.6,
+        "gt30_amount": 2851.6,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 31,
-        "delinquent_amount_all": 6518.62
+        "delinquent_units_all": 37,
+        "delinquent_amount_all": 7214.63
       },
       "protection": {
         "insured_units": 439,
         "occupied_units": 639,
         "penetration_occ_pct": 68.7,
-        "collected_premiums_mtd": 2224.22
+        "collected_premiums_mtd": 2308.22
       },
-      "revenue_net_mtd": 41427.3,
+      "revenue_net_mtd": 42709.32,
       "roas_standard": 6.9
     },
     {
@@ -2086,7 +2086,7 @@
       "move_outs_mtd": 7,
       "net_move_ins_mtd": -4,
       "net_move_ins_ytd": -5.0,
-      "delinquency_pct": 4.03,
+      "delinquency_pct": 5.12,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2095,8 +2095,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 0,
-            "amount": 0.0
+            "units": 1,
+            "amount": 219.02
           },
           {
             "bucket": "90",
@@ -2139,20 +2139,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 0,
-        "gt30_amount": 0.0,
+        "gt30_units": 1,
+        "gt30_amount": 219.02,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 14,
-        "delinquent_amount_all": 1902.85
+        "delinquent_units_all": 16,
+        "delinquent_amount_all": 2418.27
       },
       "protection": {
         "insured_units": 234,
         "occupied_units": 353,
         "penetration_occ_pct": 66.29,
-        "collected_premiums_mtd": 1368.0
+        "collected_premiums_mtd": 1404.0
       },
-      "revenue_net_mtd": 25304.65,
+      "revenue_net_mtd": 26406.69,
       "roas_standard": 8.2
     },
     {
@@ -2165,11 +2165,11 @@
       "rent_per_sqft": 1.09,
       "leads_mtd": 12,
       "conversion_pct": 83.33,
-      "move_ins_mtd": 8,
-      "move_outs_mtd": 5,
-      "net_move_ins_mtd": 3,
+      "move_ins_mtd": 10,
+      "move_outs_mtd": 6,
+      "net_move_ins_mtd": 4,
       "net_move_ins_ytd": 32.0,
-      "delinquency_pct": 2.51,
+      "delinquency_pct": 2.77,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2226,16 +2226,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 9,
-        "delinquent_amount_all": 1745.71
+        "delinquent_units_all": 10,
+        "delinquent_amount_all": 1920.52
       },
       "protection": {
         "insured_units": 312,
         "occupied_units": 453,
         "penetration_occ_pct": 68.87,
-        "collected_premiums_mtd": 1704.0
+        "collected_premiums_mtd": 1830.0
       },
-      "revenue_net_mtd": 34003.91,
+      "revenue_net_mtd": 36625.37,
       "roas_standard": 19.43
     },
     {
@@ -2248,11 +2248,11 @@
       "rent_per_sqft": 1.06,
       "leads_mtd": 11,
       "conversion_pct": 54.55,
-      "move_ins_mtd": 4,
-      "move_outs_mtd": 5,
+      "move_ins_mtd": 6,
+      "move_outs_mtd": 7,
       "net_move_ins_mtd": -1,
       "net_move_ins_ytd": -63.0,
-      "delinquency_pct": 7.35,
+      "delinquency_pct": 8.13,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2309,16 +2309,16 @@
         "gt30_amount": 631.96,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 31,
-        "delinquent_amount_all": 6751.58
+        "delinquent_units_all": 35,
+        "delinquent_amount_all": 7468.61
       },
       "protection": {
-        "insured_units": 383,
+        "insured_units": 382,
         "occupied_units": 540,
-        "penetration_occ_pct": 70.93,
-        "collected_premiums_mtd": 2130.77
+        "penetration_occ_pct": 70.74,
+        "collected_premiums_mtd": 2202.77
       },
-      "revenue_net_mtd": 44367.56,
+      "revenue_net_mtd": 45691.81,
       "roas_standard": 19.41
     },
     {
@@ -2331,11 +2331,11 @@
       "rent_per_sqft": 1.01,
       "leads_mtd": 2,
       "conversion_pct": 0.0,
-      "move_ins_mtd": 0,
-      "move_outs_mtd": 5,
+      "move_ins_mtd": 1,
+      "move_outs_mtd": 6,
       "net_move_ins_mtd": -5,
       "net_move_ins_ytd": 4.0,
-      "delinquency_pct": 8.21,
+      "delinquency_pct": 8.98,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2392,16 +2392,16 @@
         "gt30_amount": 752.49,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 29,
-        "delinquent_amount_all": 5578.53
+        "delinquent_units_all": 32,
+        "delinquent_amount_all": 6100.88
       },
       "protection": {
-        "insured_units": 293,
+        "insured_units": 292,
         "occupied_units": 412,
-        "penetration_occ_pct": 71.12,
-        "collected_premiums_mtd": 1503.0
+        "penetration_occ_pct": 70.87,
+        "collected_premiums_mtd": 1611.0
       },
-      "revenue_net_mtd": 33666.88,
+      "revenue_net_mtd": 35008.96,
       "roas_standard": 35.26
     },
     {
@@ -2414,11 +2414,11 @@
       "rent_per_sqft": 1.1,
       "leads_mtd": 5,
       "conversion_pct": 80.0,
-      "move_ins_mtd": 3,
+      "move_ins_mtd": 4,
       "move_outs_mtd": 1,
-      "net_move_ins_mtd": 2,
+      "net_move_ins_mtd": 3,
       "net_move_ins_ytd": 1.0,
-      "delinquency_pct": 9.33,
+      "delinquency_pct": 9.51,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2427,8 +2427,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 2,
-            "amount": 1276.08
+            "units": 3,
+            "amount": 1501.68
           },
           {
             "bucket": "90",
@@ -2471,20 +2471,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 2,
-        "gt30_amount": 1276.08,
+        "gt30_units": 3,
+        "gt30_amount": 1501.68,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
         "delinquent_units_all": 23,
-        "delinquent_amount_all": 5391.25
+        "delinquent_amount_all": 5496.98
       },
       "protection": {
         "insured_units": 277,
         "occupied_units": 344,
         "penetration_occ_pct": 80.52,
-        "collected_premiums_mtd": 1740.6
+        "collected_premiums_mtd": 1812.6
       },
-      "revenue_net_mtd": 30458.49,
+      "revenue_net_mtd": 31659.71,
       "roas_standard": 24.58
     },
     {
@@ -2497,9 +2497,9 @@
       "rent_per_sqft": 1.07,
       "leads_mtd": 10,
       "conversion_pct": 70.0,
-      "move_ins_mtd": 6,
+      "move_ins_mtd": 7,
       "move_outs_mtd": 1,
-      "net_move_ins_mtd": 5,
+      "net_move_ins_mtd": 6,
       "net_move_ins_ytd": 26.0,
       "delinquency_pct": 7.05,
       "delinquency_aging": {
@@ -2565,9 +2565,9 @@
         "insured_units": 106,
         "occupied_units": 202,
         "penetration_occ_pct": 52.48,
-        "collected_premiums_mtd": 567.0
+        "collected_premiums_mtd": 615.0
       },
-      "revenue_net_mtd": 13572.36,
+      "revenue_net_mtd": 14222.37,
       "roas_standard": 2.19
     },
     {
@@ -2580,11 +2580,11 @@
       "rent_per_sqft": 0.96,
       "leads_mtd": 11,
       "conversion_pct": 81.82,
-      "move_ins_mtd": 7,
+      "move_ins_mtd": 9,
       "move_outs_mtd": 2,
-      "net_move_ins_mtd": 5,
+      "net_move_ins_mtd": 7,
       "net_move_ins_ytd": 21.0,
-      "delinquency_pct": 8.94,
+      "delinquency_pct": 9.81,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2641,16 +2641,16 @@
         "gt30_amount": 1650.72,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 37,
-        "delinquent_amount_all": 6803.92
+        "delinquent_units_all": 43,
+        "delinquent_amount_all": 7461.72
       },
       "protection": {
         "insured_units": 445,
         "occupied_units": 535,
         "penetration_occ_pct": 83.18,
-        "collected_premiums_mtd": 2640.0
+        "collected_premiums_mtd": 2700.0
       },
-      "revenue_net_mtd": 43412.25,
+      "revenue_net_mtd": 44467.27,
       "roas_standard": 13.93
     },
     {
@@ -2663,11 +2663,11 @@
       "rent_per_sqft": 1.17,
       "leads_mtd": 13,
       "conversion_pct": 61.54,
-      "move_ins_mtd": 7,
+      "move_ins_mtd": 8,
       "move_outs_mtd": 8,
-      "net_move_ins_mtd": -1,
+      "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -15.0,
-      "delinquency_pct": 5.12,
+      "delinquency_pct": 5.37,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2724,16 +2724,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 20,
-        "delinquent_amount_all": 3141.06
+        "delinquent_units_all": 21,
+        "delinquent_amount_all": 3295.76
       },
       "protection": {
         "insured_units": 290,
         "occupied_units": 418,
         "penetration_occ_pct": 69.38,
-        "collected_premiums_mtd": 1443.0
+        "collected_premiums_mtd": 1527.0
       },
-      "revenue_net_mtd": 27597.27,
+      "revenue_net_mtd": 29712.41,
       "roas_standard": 43.38
     },
     {
@@ -2750,7 +2750,7 @@
       "move_outs_mtd": 6,
       "net_move_ins_mtd": -5,
       "net_move_ins_ytd": -18.0,
-      "delinquency_pct": 11.17,
+      "delinquency_pct": 12.02,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2760,7 +2760,7 @@
             "days_min": 31,
             "days_max": 60,
             "units": 5,
-            "amount": 1974.34
+            "amount": 1989.34
           },
           {
             "bucket": "90",
@@ -2804,19 +2804,19 @@
           }
         ],
         "gt30_units": 5,
-        "gt30_amount": 1974.34,
+        "gt30_amount": 1989.34,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 38,
-        "delinquent_amount_all": 7199.99
+        "delinquent_units_all": 42,
+        "delinquent_amount_all": 7746.54
       },
       "protection": {
         "insured_units": 355,
         "occupied_units": 450,
         "penetration_occ_pct": 78.89,
-        "collected_premiums_mtd": 1941.0
+        "collected_premiums_mtd": 2076.0
       },
-      "revenue_net_mtd": 33365.44,
+      "revenue_net_mtd": 36485.2,
       "roas_standard": 20.08
     },
     {
@@ -2829,11 +2829,11 @@
       "rent_per_sqft": 1.01,
       "leads_mtd": 9,
       "conversion_pct": 88.89,
-      "move_ins_mtd": 7,
-      "move_outs_mtd": 7,
+      "move_ins_mtd": 8,
+      "move_outs_mtd": 8,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -13.0,
-      "delinquency_pct": 5.52,
+      "delinquency_pct": 6.03,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2890,16 +2890,16 @@
         "gt30_amount": 930.84,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 21,
-        "delinquent_amount_all": 5361.06
+        "delinquent_units_all": 24,
+        "delinquent_amount_all": 5856.79
       },
       "protection": {
-        "insured_units": 364,
+        "insured_units": 362,
         "occupied_units": 620,
-        "penetration_occ_pct": 58.71,
-        "collected_premiums_mtd": 1987.44
+        "penetration_occ_pct": 58.39,
+        "collected_premiums_mtd": 2035.44
       },
-      "revenue_net_mtd": 49731.84,
+      "revenue_net_mtd": 51854.22,
       "roas_standard": 32.07
     },
     {
@@ -2907,16 +2907,16 @@
       "facility_name": "A Family Storage - Tanque Verde",
       "brand": "AFAM",
       "units_total": 499,
-      "occupancy_sqft_pct": 83.13,
-      "occupancy_units_pct": 79.56,
+      "occupancy_sqft_pct": 83.34,
+      "occupancy_units_pct": 79.76,
       "rent_per_sqft": 1.07,
-      "leads_mtd": 7,
-      "conversion_pct": 42.86,
+      "leads_mtd": 9,
+      "conversion_pct": 44.44,
       "move_ins_mtd": 4,
-      "move_outs_mtd": 5,
-      "net_move_ins_mtd": -1,
-      "net_move_ins_ytd": 3.0,
-      "delinquency_pct": 3.24,
+      "move_outs_mtd": 6,
+      "net_move_ins_mtd": -2,
+      "net_move_ins_ytd": 4.0,
+      "delinquency_pct": 3.73,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -2973,16 +2973,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 14,
-        "delinquent_amount_all": 2021.9
+        "delinquent_units_all": 16,
+        "delinquent_amount_all": 2335.47
       },
       "protection": {
-        "insured_units": 225,
-        "occupied_units": 397,
-        "penetration_occ_pct": 56.68,
-        "collected_premiums_mtd": 1158.0
+        "insured_units": 226,
+        "occupied_units": 398,
+        "penetration_occ_pct": 56.78,
+        "collected_premiums_mtd": 1206.0
       },
-      "revenue_net_mtd": 28541.95,
+      "revenue_net_mtd": 29901.65,
       "roas_standard": 23.21
     },
     {
@@ -2993,13 +2993,13 @@
       "occupancy_sqft_pct": 83.07,
       "occupancy_units_pct": 78.22,
       "rent_per_sqft": 0.97,
-      "leads_mtd": 10,
-      "conversion_pct": 60.0,
+      "leads_mtd": 11,
+      "conversion_pct": 54.55,
       "move_ins_mtd": 6,
       "move_outs_mtd": 4,
       "net_move_ins_mtd": 2,
       "net_move_ins_ytd": 24.0,
-      "delinquency_pct": 12.35,
+      "delinquency_pct": 13.05,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -3008,8 +3008,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 3,
-            "amount": 890.34
+            "units": 4,
+            "amount": 1248.54
           },
           {
             "bucket": "90",
@@ -3052,20 +3052,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 3,
-        "gt30_amount": 890.34,
+        "gt30_units": 4,
+        "gt30_amount": 1248.54,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 50,
-        "delinquent_amount_all": 7761.86
+        "delinquent_units_all": 53,
+        "delinquent_amount_all": 8202.06
       },
       "protection": {
         "insured_units": 439,
         "occupied_units": 528,
         "penetration_occ_pct": 83.14,
-        "collected_premiums_mtd": 2371.65
+        "collected_premiums_mtd": 2470.65
       },
-      "revenue_net_mtd": 32284.83,
+      "revenue_net_mtd": 33729.86,
       "roas_standard": 7.9
     },
     {
@@ -3079,10 +3079,10 @@
       "leads_mtd": 7,
       "conversion_pct": 85.71,
       "move_ins_mtd": 6,
-      "move_outs_mtd": 4,
-      "net_move_ins_mtd": 2,
+      "move_outs_mtd": 5,
+      "net_move_ins_mtd": 1,
       "net_move_ins_ytd": 18.0,
-      "delinquency_pct": 8.09,
+      "delinquency_pct": 10.29,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -3139,16 +3139,16 @@
         "gt30_amount": 0.0,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 21,
-        "delinquent_amount_all": 3325.16
+        "delinquent_units_all": 24,
+        "delinquent_amount_all": 4232.36
       },
       "protection": {
-        "insured_units": 222,
+        "insured_units": 221,
         "occupied_units": 288,
-        "penetration_occ_pct": 77.08,
-        "collected_premiums_mtd": 948.0
+        "penetration_occ_pct": 76.74,
+        "collected_premiums_mtd": 1032.0
       },
-      "revenue_net_mtd": 18106.39,
+      "revenue_net_mtd": 20363.75,
       "roas_standard": 11.74
     },
     {
@@ -3165,7 +3165,7 @@
       "move_outs_mtd": 16,
       "net_move_ins_mtd": -5,
       "net_move_ins_ytd": -1.0,
-      "delinquency_pct": 4.23,
+      "delinquency_pct": 4.8,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -3174,8 +3174,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 1,
-            "amount": 989.16
+            "units": 2,
+            "amount": 1236.42
           },
           {
             "bucket": "90",
@@ -3218,20 +3218,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 1,
-        "gt30_amount": 989.16,
+        "gt30_units": 2,
+        "gt30_amount": 1236.42,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 17,
-        "delinquent_amount_all": 3429.09
+        "delinquent_units_all": 20,
+        "delinquent_amount_all": 3894.35
       },
       "protection": {
-        "insured_units": 390,
+        "insured_units": 389,
         "occupied_units": 528,
-        "penetration_occ_pct": 73.86,
-        "collected_premiums_mtd": 2210.4
+        "penetration_occ_pct": 73.67,
+        "collected_premiums_mtd": 2330.4
       },
-      "revenue_net_mtd": 41376.11,
+      "revenue_net_mtd": 43878.1,
       "roas_standard": 40.83
     },
     {
@@ -3245,10 +3245,10 @@
       "leads_mtd": 8,
       "conversion_pct": 62.5,
       "move_ins_mtd": 6,
-      "move_outs_mtd": 8,
-      "net_move_ins_mtd": -2,
+      "move_outs_mtd": 10,
+      "net_move_ins_mtd": -4,
       "net_move_ins_ytd": -29.0,
-      "delinquency_pct": 4.35,
+      "delinquency_pct": 4.56,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -3257,8 +3257,8 @@
             "label": "31\u201360",
             "days_min": 31,
             "days_max": 60,
-            "units": 0,
-            "amount": 0.0
+            "units": 1,
+            "amount": 210.14
           },
           {
             "bucket": "90",
@@ -3301,20 +3301,20 @@
             "amount": 0.0
           }
         ],
-        "gt30_units": 1,
-        "gt30_amount": 520.73,
+        "gt30_units": 2,
+        "gt30_amount": 730.87,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 17,
-        "delinquent_amount_all": 3847.38
+        "delinquent_units_all": 18,
+        "delinquent_amount_all": 4029.12
       },
       "protection": {
-        "insured_units": 324,
+        "insured_units": 323,
         "occupied_units": 585,
-        "penetration_occ_pct": 55.38,
-        "collected_premiums_mtd": 2185.0
+        "penetration_occ_pct": 55.21,
+        "collected_premiums_mtd": 2221.0
       },
-      "revenue_net_mtd": 55853.52,
+      "revenue_net_mtd": 57196.84,
       "roas_standard": 9.99
     },
     {
@@ -3331,7 +3331,7 @@
       "move_outs_mtd": 4,
       "net_move_ins_mtd": 0,
       "net_move_ins_ytd": -18.0,
-      "delinquency_pct": 9.11,
+      "delinquency_pct": 10.27,
       "delinquency_aging": {
         "basis": "delinquent_leases",
         "buckets": [
@@ -3388,25 +3388,25 @@
         "gt30_amount": 1390.2,
         "beyond_90_units": 0,
         "beyond_90_amount": 0.0,
-        "delinquent_units_all": 31,
-        "delinquent_amount_all": 6719.55
+        "delinquent_units_all": 35,
+        "delinquent_amount_all": 7573.72
       },
       "protection": {
         "insured_units": 276,
         "occupied_units": 443,
         "penetration_occ_pct": 62.3,
-        "collected_premiums_mtd": 1470.0
+        "collected_premiums_mtd": 1542.0
       },
-      "revenue_net_mtd": 36526.61,
+      "revenue_net_mtd": 37929.07,
       "roas_standard": 11.71
     }
   ],
   "data_notes": {
     "roas": "REAL as of 2026-07-11 (previously null \u2014 store had no LTV data). roas_standard/roas_conservative computed from facility_day's MSR-native LTV/leads/conversion columns + real ad_spend, same formula as nectar/roas.py (validated: matches the already-confirmed live-pull June ROAS figures exactly). Reflects 2026-11 (the latest month with real ad_spend) for 23 ad-running facilities; the other 6 run no ads and correctly show roas_standard=null, not a fabricated 0.",
-    "revenue_yoy": "FIXED 2026-07-18 (inflated-YoY bug): current vs. the SAME CALENDAR DATE last year, SAME-STORE ONLY, EXACT-DATE match on both sides (portfolio_query.revenue_yoy() \u2014 no 'nearest prior snapshot' fallback). Previously the 2026-07-11 one-time backfill froze AFAM/NSS/SL Reno's prior-year side at 2025-07-11 while the current side kept growing daily, silently comparing an 11-day MTD to a 17+-day MTD and inflating YoY (AFAM read +39.5% vs a true roughly-flat figure). Every export now self-heals: it live-pulls the exact prior-year same-date MSR (nectar_ingest.ingest_date) for any facility missing it before computing YoY, so the comparison can no longer silently drift out of alignment. FIXED 2026-07-19 (flat-KPI bug + partial-day pin): the current side is taken at mtd_as_of = the freshest COMPLETE MTD snapshot on/before the export date (latest facility_day date with revenue_mtd_msr, EXCLUDING the in-progress current day), not the raw export date \u2014 so (a) when the export runs ahead of / without today's ingest the exact-date match no longer finds an empty current side and collapses every scope's delta to null (which the site rendered as a misleading 'flat vs / $0' Revenue-vs-LY KPI), and (b) an intraday snapshot never pits a partial current day against a complete prior-year day. prior_date is that same effective date's own same-date-prior-year, so current and prior stay calendar-aligned. Same source and same-store method as the MTD PDF's KPI strip (net_revenue.revenue_mtd), so the values match. This export's mtd_as_of = 2026-12-11, prior = 2025-12-11. All 29 facilities had an exact same-date match on both sides \u2014 none excluded.",
+    "revenue_yoy": "FIXED 2026-07-18 (inflated-YoY bug): current vs. the SAME CALENDAR DATE last year, SAME-STORE ONLY, EXACT-DATE match on both sides (portfolio_query.revenue_yoy() \u2014 no 'nearest prior snapshot' fallback). Previously the 2026-07-11 one-time backfill froze AFAM/NSS/SL Reno's prior-year side at 2025-07-11 while the current side kept growing daily, silently comparing an 11-day MTD to a 17+-day MTD and inflating YoY (AFAM read +39.5% vs a true roughly-flat figure). Every export now self-heals: it live-pulls the exact prior-year same-date MSR (nectar_ingest.ingest_date) for any facility missing it before computing YoY, so the comparison can no longer silently drift out of alignment. FIXED 2026-07-19 (flat-KPI bug + partial-day pin): the current side is taken at mtd_as_of = the freshest COMPLETE MTD snapshot on/before the export date (latest facility_day date with revenue_mtd_msr, EXCLUDING the in-progress current day), not the raw export date \u2014 so (a) when the export runs ahead of / without today's ingest the exact-date match no longer finds an empty current side and collapses every scope's delta to null (which the site rendered as a misleading 'flat vs / $0' Revenue-vs-LY KPI), and (b) an intraday snapshot never pits a partial current day against a complete prior-year day. prior_date is that same effective date's own same-date-prior-year, so current and prior stay calendar-aligned. Same source and same-store method as the MTD PDF's KPI strip (net_revenue.revenue_mtd), so the values match. This export's mtd_as_of = 2026-12-12, prior = 2025-12-12. All 29 facilities had an exact same-date match on both sides \u2014 none excluded.",
     "revenue_mtd_accuracy": "FIXED 2026-07-11: revenue_authoritative now reads net_revenue.revenue_mtd verbatim off each facility's latest MSR snapshot (facility_day.revenue_mtd_msr), replacing the SUM(revenue_net)-over-days proxy that overstated MTD by ~15-27% (see README.md).",
     "net_move_ins_mtd": "RECONCILED 2026-07-19 (Travis-approved): move_activity_mtd.{move_ins,move_outs,net_move_ins} and facilities[].{move_ins_mtd,move_outs_mtd,net_move_ins_mtd} now read Nectar's OWN MTD counters (facility_day.move_ins_mtd_msr / move_outs_mtd_msr, written verbatim off rental_metrics.*.mtd by nectar_ingest) via portfolio_query.move_activity_mtd_msr() \u2014 the SAME source the weekly MTD PDF's KPI strip uses \u2014 instead of the daily-sum of the move_ins/move_outs columns, which ran a few units low (portfolio 16 vs the PDF's 20). Any facility whose MSR-native column isn't populated yet falls back to its daily sum, so the total is never silently undercounted.",
-    "leads_by_channel_mtd": "real per-channel counts, but facility_day_leadsource only started 2026-07-09 \u2014 as of 2026-12-12 it covers a partial window, not the full MTD leads_total figure; fills out day by day. (Unrelated to this pass's fixes \u2014 still gapped.)",
+    "leads_by_channel_mtd": "real per-channel counts, but facility_day_leadsource only started 2026-07-09 \u2014 as of 2026-12-13 it covers a partial window, not the full MTD leads_total figure; fills out day by day. (Unrelated to this pass's fixes \u2014 still gapped.)",
     "ad_spend_month": "reflects 2026-11, the latest CLOSED month \u2014 ad spend refreshes monthly at month-close, not on this twice-daily cadence. roas above uses the SAME month so spend and leads/LTV are period-coherent.",
     "rent_per_sqft": "FIXED 2026-07-11: now reads space_metrics.average_rent_area.occupied verbatim (Travis's \"economic occupancy $/sqft\") off each facility's latest MSR snapshot \u2014 captured on every ingest, no derived/summed proxy.",
     "units_total_and_net_move_ins_ytd": "ADDED 2026-07-11 for the facility map hover cards. facilities[].units_total is the latest facility_day snapshot (store-native, no extra API call). facilities[].net_move_ins_ytd is read verbatim from a live MSR pull's own rental_metrics.net_count_movein_moveout.ytd field (same reasoning as nectar/sil1_daily_card.py) because facility_day's daily move_ins/move_outs only cover 2026-07-01 onward, too short a window to sum a full-year YTD locally. All 29 facilities returned a real YTD figure.",
