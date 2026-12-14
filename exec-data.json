@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-13T19:05:44-07:00",
- "as_of_date": "2026-12-13",
+ "generated_at": "2026-12-14T12:06:40-07:00",
+ "as_of_date": "2026-12-14",
  "auction_watch": {
   "portfolio": {
    "tail_units": 4,
-   "tail_amount": 4072.46,
+   "tail_amount": 4087.46,
    "min_days": 90,
    "buckets": [
     {
      "bucket": "120",
      "label": "91–120",
      "units": 2,
-     "amount": 1560.0
+     "amount": 1575.0
     },
     {
      "bucket": "180",
@@ -32,8 +32,8 @@
      "amount": 0.0
     }
    ],
-   "gt30_units": 121,
-   "gt30_amount": 48458.58,
+   "gt30_units": 127,
+   "gt30_amount": 50585.27,
    "goal_tail_units": 2,
    "gap_units": 2
   },
@@ -782,6 +782,11 @@
     "date": "2026-12-13",
     "tail_units": 4,
     "tail_amount": 4072.46
+   },
+   {
+    "date": "2026-12-14",
+    "tail_units": 4,
+    "tail_amount": 4087.46
    }
   ],
   "facilities": [
@@ -820,7 +825,7 @@
     "facility_code": "DEM1",
     "facility_name": "Little Vineyard Self Storage (Deming)",
     "brand": "NSS",
-    "delinquency_pct": 14.29,
+    "delinquency_pct": 15.15,
     "trend": [
      {
       "date": "2026-07-18",
@@ -1566,6 +1571,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -1600,11 +1610,11 @@
      }
     ],
     "gt30_units": 3,
-    "gt30_amount": 1901.78,
+    "gt30_amount": 1921.78,
     "facility_code": "DOV1",
     "facility_name": "National Self Storage - Dove Mountain",
     "brand": "NSS",
-    "delinquency_pct": 1.71,
+    "delinquency_pct": 2.1,
     "trend": [
      {
       "date": "2026-07-18",
@@ -2350,6 +2360,11 @@
       "date": "2026-12-13",
       "units": 1,
       "amount": 1265.96
+     },
+     {
+      "date": "2026-12-14",
+      "units": 1,
+      "amount": 1265.96
      }
     ]
    },
@@ -2383,12 +2398,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 7,
-    "gt30_amount": 4038.5,
+    "gt30_units": 8,
+    "gt30_amount": 4539.5,
     "facility_code": "ELP5",
     "facility_name": "National Self Storage - Kenazo (Horizon City)",
     "brand": "NSS",
-    "delinquency_pct": 10.16,
+    "delinquency_pct": 9.89,
     "trend": [
      {
       "date": "2026-07-18",
@@ -3134,19 +3149,24 @@
       "date": "2026-12-13",
       "units": 1,
       "amount": 1246.5
+     },
+     {
+      "date": "2026-12-14",
+      "units": 1,
+      "amount": 1246.5
      }
     ]
    },
    {
     "tail_units": 2,
-    "tail_amount": 1560.0,
+    "tail_amount": 1575.0,
     "min_days": 90,
     "buckets": [
      {
       "bucket": "120",
       "label": "91–120",
       "units": 2,
-      "amount": 1560.0
+      "amount": 1575.0
      },
      {
       "bucket": "180",
@@ -3168,11 +3188,11 @@
      }
     ],
     "gt30_units": 14,
-    "gt30_amount": 5322.9,
+    "gt30_amount": 5412.9,
     "facility_code": "ELP6",
     "facility_name": "National Self Storage - Joe Battle",
     "brand": "NSS",
-    "delinquency_pct": 10.83,
+    "delinquency_pct": 9.96,
     "trend": [
      {
       "date": "2026-07-18",
@@ -3918,6 +3938,11 @@
       "date": "2026-12-13",
       "units": 2,
       "amount": 1560.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 2,
+      "amount": 1575.0
      }
     ]
    },
@@ -3956,7 +3981,7 @@
     "facility_code": "ELP7",
     "facility_name": "National Self Storage - Trevino Drive",
     "brand": "NSS",
-    "delinquency_pct": 11.0,
+    "delinquency_pct": 11.65,
     "trend": [
      {
       "date": "2026-07-18",
@@ -4700,6 +4725,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -5486,6 +5516,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -5520,11 +5555,11 @@
      }
     ],
     "gt30_units": 13,
-    "gt30_amount": 5139.4,
+    "gt30_amount": 5141.4,
     "facility_code": "ELP9",
     "facility_name": "National Self Storage - 10560 N Loop",
     "brand": "NSS",
-    "delinquency_pct": 13.4,
+    "delinquency_pct": 14.47,
     "trend": [
      {
       "date": "2026-07-18",
@@ -6268,6 +6303,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -6308,7 +6348,7 @@
     "facility_code": "GRN1",
     "facility_name": "National Self Storage - Green Valley",
     "brand": "NSS",
-    "delinquency_pct": 6.84,
+    "delinquency_pct": 6.46,
     "trend": [
      {
       "date": "2026-07-18",
@@ -7052,6 +7092,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -7092,7 +7137,7 @@
     "facility_code": "SIL1",
     "facility_name": "National Self Storage - SIL1 (Continental Reserve)",
     "brand": "NSS",
-    "delinquency_pct": 3.68,
+    "delinquency_pct": 4.5,
     "trend": [
      {
       "date": "2026-07-18",
@@ -7838,6 +7883,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -7876,7 +7926,7 @@
     "facility_code": "RNO1",
     "facility_name": "Storelocal Reno",
     "brand": "SL Reno",
-    "delinquency_pct": 7.86,
+    "delinquency_pct": 7.87,
     "trend": [
      {
       "date": "2026-07-18",
@@ -8622,6 +8672,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -8660,7 +8715,7 @@
     "facility_code": "301",
     "facility_name": "A Family Storage - I-10",
     "brand": "AFAM",
-    "delinquency_pct": 7.09,
+    "delinquency_pct": 8.14,
     "trend": [
      {
       "date": "2026-07-18",
@@ -9406,6 +9461,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -9439,12 +9499,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 2,
-    "gt30_amount": 544.68,
+    "gt30_units": 3,
+    "gt30_amount": 723.79,
     "facility_code": "304",
     "facility_name": "A Family Storage - Romero",
     "brand": "AFAM",
-    "delinquency_pct": 14.1,
+    "delinquency_pct": 14.8,
     "trend": [
      {
       "date": "2026-07-18",
@@ -10190,6 +10250,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -10228,7 +10293,7 @@
     "facility_code": "305",
     "facility_name": "A Family Storage - Speedway (305)",
     "brand": "AFAM",
-    "delinquency_pct": 7.51,
+    "delinquency_pct": 8.29,
     "trend": [
      {
       "date": "2026-07-18",
@@ -10972,6 +11037,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -11008,11 +11078,11 @@
      }
     ],
     "gt30_units": 1,
-    "gt30_amount": 219.02,
+    "gt30_amount": 284.02,
     "facility_code": "306",
     "facility_name": "A Family Storage - 22nd",
     "brand": "AFAM",
-    "delinquency_pct": 4.82,
+    "delinquency_pct": 7.37,
     "trend": [
      {
       "date": "2026-07-18",
@@ -11756,6 +11826,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -11796,7 +11871,7 @@
     "facility_code": "309",
     "facility_name": "A Family Storage - New Magee",
     "brand": "AFAM",
-    "delinquency_pct": 2.65,
+    "delinquency_pct": 3.09,
     "trend": [
      {
       "date": "2026-07-18",
@@ -12540,6 +12615,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -12575,12 +12655,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 2,
-    "gt30_amount": 631.96,
+    "gt30_units": 3,
+    "gt30_amount": 1015.88,
     "facility_code": "311",
     "facility_name": "A Family Storage - Golf Links",
     "brand": "AFAM",
-    "delinquency_pct": 8.33,
+    "delinquency_pct": 8.16,
     "trend": [
      {
       "date": "2026-07-18",
@@ -13324,6 +13404,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -13364,7 +13449,7 @@
     "facility_code": "314",
     "facility_name": "A Family Storage - Orange Grove",
     "brand": "AFAM",
-    "delinquency_pct": 8.01,
+    "delinquency_pct": 8.03,
     "trend": [
      {
       "date": "2026-07-18",
@@ -14110,6 +14195,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -14144,7 +14234,7 @@
      }
     ],
     "gt30_units": 3,
-    "gt30_amount": 1501.68,
+    "gt30_amount": 1521.68,
     "facility_code": "316",
     "facility_name": "A Family Storage - Ina",
     "brand": "AFAM",
@@ -14892,6 +14982,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -15678,6 +15773,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -15716,7 +15816,7 @@
     "facility_code": "323",
     "facility_name": "A Family Storage - Oracle",
     "brand": "AFAM",
-    "delinquency_pct": 9.16,
+    "delinquency_pct": 9.7,
     "trend": [
      {
       "date": "2026-07-18",
@@ -16462,6 +16562,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -16500,7 +16605,7 @@
     "facility_code": "325",
     "facility_name": "A Family Storage - Old Magee",
     "brand": "AFAM",
-    "delinquency_pct": 5.98,
+    "delinquency_pct": 5.25,
     "trend": [
      {
       "date": "2026-07-18",
@@ -17246,6 +17351,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -17284,7 +17394,7 @@
     "facility_code": "326",
     "facility_name": "A Family Storage - Kolb",
     "brand": "AFAM",
-    "delinquency_pct": 10.44,
+    "delinquency_pct": 11.11,
     "trend": [
      {
       "date": "2026-07-18",
@@ -18030,6 +18140,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -18068,7 +18183,7 @@
     "facility_code": "328",
     "facility_name": "A Family Storage - Rita Ranch",
     "brand": "AFAM",
-    "delinquency_pct": 4.35,
+    "delinquency_pct": 3.87,
     "trend": [
      {
       "date": "2026-07-18",
@@ -18812,6 +18927,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -18852,7 +18972,7 @@
     "facility_code": "329",
     "facility_name": "A Family Storage - Tanque Verde",
     "brand": "AFAM",
-    "delinquency_pct": 5.03,
+    "delinquency_pct": 4.27,
     "trend": [
      {
       "date": "2026-07-18",
@@ -19596,6 +19716,11 @@
      },
      {
       "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -19632,11 +19757,11 @@
      }
     ],
     "gt30_units": 4,
-    "gt30_amount": 1248.54,
+    "gt30_amount": 1313.54,
     "facility_code": "333",
     "facility_name": "A Family Storage - Country Club",
     "brand": "AFAM",
-    "delinquency_pct": 12.31,
+    "delinquency_pct": 12.69,
     "trend": [
      {
       "date": "2026-07-18",
@@ -20382,6 +20507,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -20415,12 +20545,12 @@
       "amount": 0.0
      }
     ],
-    "gt30_units": 0,
-    "gt30_amount": 0.0,
+    "gt30_units": 1,
+    "gt30_amount": 182.4,
     "facility_code": "338",
     "facility_name": "A Family Storage - Swan",
     "brand": "AFAM",
-    "delinquency_pct": 9.72,
+    "delinquency_pct": 11.11,
     "trend": [
      {
       "date": "2026-07-18",
@@ -21166,6 +21296,11 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    },
@@ -21200,11 +21335,11 @@
      }
     ],
     "gt30_units": 2,
-    "gt30_amount": 1236.42,
+    "gt30_amount": 1301.42,
     "facility_code": "339",
     "facility_name": "A Family Storage - Broadway",
     "brand": "AFAM",
-    "delinquency_pct": 4.36,
+    "delinquency_pct": 5.09,
     "trend": [
      {
       "date": "2026-07-18",
@@ -21950,788 +22085,9 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
-     }
-    ]
-   },
-   {
-    "tail_units": 0,
-    "tail_amount": 0.0,
-    "min_days": 90,
-    "buckets": [
-     {
-      "bucket": "120",
-      "label": "91–120",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "bucket": "180",
-      "label": "121–180",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "bucket": "360",
-      "label": "181–360",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "bucket": "gt_360",
-      "label": "361+",
-      "units": 0,
-      "amount": 0.0
-     }
-    ],
-    "gt30_units": 2,
-    "gt30_amount": 730.87,
-    "facility_code": "341",
-    "facility_name": "A Family Storage - Valencia",
-    "brand": "AFAM",
-    "delinquency_pct": 3.42,
-    "trend": [
-     {
-      "date": "2026-07-18",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-19",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-20",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-21",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-22",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-23",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-24",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-25",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-26",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-27",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-28",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-29",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-30",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-07-31",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-01",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-02",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-03",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-04",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-05",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-06",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-07",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-08",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-09",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-10",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-11",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-12",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-13",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-14",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-15",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-16",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-17",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-18",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-19",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-20",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-21",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-22",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-23",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-24",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-25",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-26",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-27",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-28",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-29",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-30",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-08-31",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-01",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-02",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-03",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-04",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-05",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-06",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-07",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-08",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-09",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-10",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-11",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-12",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-13",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-14",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-15",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-16",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-17",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-18",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-19",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-20",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-21",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-22",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-23",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-24",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-25",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-26",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-27",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-28",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-29",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-09-30",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-01",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-02",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-03",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-04",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-05",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-06",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-07",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-08",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-09",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-10",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-11",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-12",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-13",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-14",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-15",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-16",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-17",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-18",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-19",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-20",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-21",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-22",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-23",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-24",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-25",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-26",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-27",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-28",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-29",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-30",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-10-31",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-01",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-02",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-03",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-04",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-05",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-06",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-07",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-08",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-09",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-10",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-11",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-12",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-13",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-14",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-15",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-16",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-17",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-18",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-19",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-20",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-21",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-22",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-23",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-24",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-25",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-26",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-27",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-28",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-29",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-11-30",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-01",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-02",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-03",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-04",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-05",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-06",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-07",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-08",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-09",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-10",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-11",
-      "units": 0,
-      "amount": 0.0
-     },
-     {
-      "date": "2026-12-12",
-      "units": 0,
-      "amount": 0.0
      },
      {
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "units": 0,
       "amount": 0.0
      }
@@ -22768,11 +22124,11 @@
      }
     ],
     "gt30_units": 3,
-    "gt30_amount": 1390.2,
-    "facility_code": "343",
-    "facility_name": "A Family Storage - Speedway (343)",
+    "gt30_amount": 996.45,
+    "facility_code": "341",
+    "facility_name": "A Family Storage - Valencia",
     "brand": "AFAM",
-    "delinquency_pct": 9.48,
+    "delinquency_pct": 3.76,
     "trend": [
      {
       "date": "2026-07-18",
@@ -23518,6 +22874,800 @@
       "date": "2026-12-13",
       "units": 0,
       "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
+     }
+    ]
+   },
+   {
+    "tail_units": 0,
+    "tail_amount": 0.0,
+    "min_days": 90,
+    "buckets": [
+     {
+      "bucket": "120",
+      "label": "91–120",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "bucket": "180",
+      "label": "121–180",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "bucket": "360",
+      "label": "181–360",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "bucket": "gt_360",
+      "label": "361+",
+      "units": 0,
+      "amount": 0.0
+     }
+    ],
+    "gt30_units": 4,
+    "gt30_amount": 1677.88,
+    "facility_code": "343",
+    "facility_name": "A Family Storage - Speedway (343)",
+    "brand": "AFAM",
+    "delinquency_pct": 10.14,
+    "trend": [
+     {
+      "date": "2026-07-18",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-19",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-20",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-21",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-22",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-23",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-24",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-25",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-26",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-27",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-28",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-29",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-30",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-07-31",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-01",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-03",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-04",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-05",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-06",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-07",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-08",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-09",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-10",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-11",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-12",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-14",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-15",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-16",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-17",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-18",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-19",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-20",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-21",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-22",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-23",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-24",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-25",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-26",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-27",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-28",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-29",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-30",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-08-31",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-01",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-03",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-04",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-05",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-06",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-07",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-08",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-09",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-10",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-11",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-12",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-14",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-15",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-16",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-17",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-18",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-19",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-20",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-21",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-22",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-23",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-24",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-25",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-26",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-27",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-28",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-29",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-09-30",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-01",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-03",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-04",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-05",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-06",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-07",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-08",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-09",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-10",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-11",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-12",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-14",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-15",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-16",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-17",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-18",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-19",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-20",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-21",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-22",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-23",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-24",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-25",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-26",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-27",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-28",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-29",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-30",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-10-31",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-01",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-03",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-04",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-05",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-06",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-07",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-08",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-09",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-10",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-11",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-12",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-14",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-15",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-16",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-17",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-18",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-19",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-20",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-21",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-22",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-23",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-24",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-25",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "units": 0,
+      "amount": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "units": 0,
+      "amount": 0.0
      }
     ]
    }
@@ -23525,13 +23675,13 @@
  },
  "protection": {
   "portfolio": {
-   "insured_units": 9177,
-   "units_occupied": 12626,
+   "insured_units": 9186,
+   "units_occupied": 12627,
    "units_total": 17203,
-   "penetration_occ_pct": 72.68,
-   "penetration_total_pct": 53.35,
-   "collected_mtd": 57184.5,
-   "coverage_in_force_est": 22942500,
+   "penetration_occ_pct": 72.75,
+   "penetration_total_pct": 53.4,
+   "collected_mtd": 59410.5,
+   "coverage_in_force_est": 22965000,
    "base_tier": 2500
   },
   "facilities": [
@@ -23540,203 +23690,203 @@
     "insured_units": 179,
     "units_occupied": 231,
     "penetration_occ_pct": 77.49,
-    "collected_mtd": 1002.0
+    "collected_mtd": 1050.0
    },
    {
     "facility_code": "DOV1",
     "insured_units": 360,
     "units_occupied": 525,
     "penetration_occ_pct": 68.57,
-    "collected_mtd": 2054.73
+    "collected_mtd": 2234.73
    },
    {
     "facility_code": "ELP5",
     "insured_units": 296,
     "units_occupied": 364,
     "penetration_occ_pct": 81.32,
-    "collected_mtd": 1911.0
+    "collected_mtd": 1971.0
    },
    {
     "facility_code": "ELP6",
     "insured_units": 366,
-    "units_occupied": 471,
-    "penetration_occ_pct": 77.71,
-    "collected_mtd": 2607.0
+    "units_occupied": 472,
+    "penetration_occ_pct": 77.54,
+    "collected_mtd": 2763.0
    },
    {
     "facility_code": "ELP7",
     "insured_units": 244,
     "units_occupied": 309,
     "penetration_occ_pct": 78.96,
-    "collected_mtd": 1765.0
+    "collected_mtd": 1801.0
    },
    {
     "facility_code": "ELP8",
     "insured_units": 374,
     "units_occupied": 404,
     "penetration_occ_pct": 92.57,
-    "collected_mtd": 2702.26
+    "collected_mtd": 2750.26
    },
    {
     "facility_code": "ELP9",
-    "insured_units": 433,
+    "insured_units": 435,
     "units_occupied": 470,
-    "penetration_occ_pct": 92.13,
-    "collected_mtd": 1974.0
+    "penetration_occ_pct": 92.55,
+    "collected_mtd": 2112.0
    },
    {
     "facility_code": "GRN1",
     "insured_units": 176,
     "units_occupied": 263,
     "penetration_occ_pct": 66.92,
-    "collected_mtd": 855.54
+    "collected_mtd": 885.54
    },
    {
     "facility_code": "SIL1",
     "insured_units": 331,
     "units_occupied": 489,
     "penetration_occ_pct": 67.69,
-    "collected_mtd": 1867.25
+    "collected_mtd": 1993.25
    },
    {
     "facility_code": "RNO1",
-    "insured_units": 581,
-    "units_occupied": 763,
-    "penetration_occ_pct": 76.15,
+    "insured_units": 582,
+    "units_occupied": 762,
+    "penetration_occ_pct": 76.38,
     "collected_mtd": 6553.64
    },
    {
     "facility_code": "301",
     "insured_units": 211,
-    "units_occupied": 296,
-    "penetration_occ_pct": 71.28,
-    "collected_mtd": 1344.0
+    "units_occupied": 295,
+    "penetration_occ_pct": 71.53,
+    "collected_mtd": 1380.0
    },
    {
     "facility_code": "304",
     "insured_units": 258,
-    "units_occupied": 305,
-    "penetration_occ_pct": 84.59,
-    "collected_mtd": 1540.0
+    "units_occupied": 304,
+    "penetration_occ_pct": 84.87,
+    "collected_mtd": 1588.0
    },
    {
     "facility_code": "305",
     "insured_units": 439,
     "units_occupied": 639,
     "penetration_occ_pct": 68.7,
-    "collected_mtd": 2320.22
+    "collected_mtd": 2392.22
    },
    {
     "facility_code": "306",
     "insured_units": 234,
     "units_occupied": 353,
     "penetration_occ_pct": 66.29,
-    "collected_mtd": 1428.0
+    "collected_mtd": 1500.0
    },
    {
     "facility_code": "309",
-    "insured_units": 312,
+    "insured_units": 313,
     "units_occupied": 453,
-    "penetration_occ_pct": 68.87,
-    "collected_mtd": 1830.0
+    "penetration_occ_pct": 69.09,
+    "collected_mtd": 1878.0
    },
    {
     "facility_code": "311",
     "insured_units": 382,
-    "units_occupied": 540,
-    "penetration_occ_pct": 70.74,
-    "collected_mtd": 2202.77
+    "units_occupied": 539,
+    "penetration_occ_pct": 70.87,
+    "collected_mtd": 2298.77
    },
    {
     "facility_code": "314",
     "insured_units": 292,
-    "units_occupied": 412,
-    "penetration_occ_pct": 70.87,
-    "collected_mtd": 1611.0
+    "units_occupied": 411,
+    "penetration_occ_pct": 71.05,
+    "collected_mtd": 1695.0
    },
    {
     "facility_code": "316",
     "insured_units": 277,
     "units_occupied": 344,
     "penetration_occ_pct": 80.52,
-    "collected_mtd": 1812.6
+    "collected_mtd": 1890.6
    },
    {
     "facility_code": "319",
     "insured_units": 106,
     "units_occupied": 202,
     "penetration_occ_pct": 52.48,
-    "collected_mtd": 615.0
+    "collected_mtd": 627.0
    },
    {
     "facility_code": "323",
-    "insured_units": 445,
-    "units_occupied": 535,
-    "penetration_occ_pct": 83.18,
-    "collected_mtd": 2700.0
+    "insured_units": 446,
+    "units_occupied": 536,
+    "penetration_occ_pct": 83.21,
+    "collected_mtd": 2784.0
    },
    {
     "facility_code": "325",
-    "insured_units": 290,
-    "units_occupied": 418,
-    "penetration_occ_pct": 69.38,
-    "collected_mtd": 1527.0
+    "insured_units": 291,
+    "units_occupied": 419,
+    "penetration_occ_pct": 69.45,
+    "collected_mtd": 1653.0
    },
    {
     "facility_code": "326",
     "insured_units": 355,
     "units_occupied": 450,
     "penetration_occ_pct": 78.89,
-    "collected_mtd": 2088.0
+    "collected_mtd": 2148.0
    },
    {
     "facility_code": "328",
     "insured_units": 362,
     "units_occupied": 620,
     "penetration_occ_pct": 58.39,
-    "collected_mtd": 2047.44
+    "collected_mtd": 2131.44
    },
    {
     "facility_code": "329",
     "insured_units": 226,
     "units_occupied": 398,
     "penetration_occ_pct": 56.78,
-    "collected_mtd": 1206.0
+    "collected_mtd": 1326.0
    },
    {
     "facility_code": "333",
     "insured_units": 439,
     "units_occupied": 528,
     "penetration_occ_pct": 83.14,
-    "collected_mtd": 2482.65
+    "collected_mtd": 2530.65
    },
    {
     "facility_code": "338",
     "insured_units": 221,
     "units_occupied": 288,
     "penetration_occ_pct": 76.74,
-    "collected_mtd": 1032.0
+    "collected_mtd": 1080.0
    },
    {
     "facility_code": "339",
-    "insured_units": 389,
-    "units_occupied": 528,
-    "penetration_occ_pct": 73.67,
-    "collected_mtd": 2330.4
+    "insured_units": 391,
+    "units_occupied": 530,
+    "penetration_occ_pct": 73.77,
+    "collected_mtd": 2510.4
    },
    {
     "facility_code": "341",
     "insured_units": 323,
     "units_occupied": 585,
     "penetration_occ_pct": 55.21,
-    "collected_mtd": 2233.0
+    "collected_mtd": 2305.0
    },
    {
     "facility_code": "343",
-    "insured_units": 276,
-    "units_occupied": 443,
-    "penetration_occ_pct": 62.3,
-    "collected_mtd": 1542.0
+    "insured_units": 277,
+    "units_occupied": 444,
+    "penetration_occ_pct": 62.39,
+    "collected_mtd": 1578.0
    }
   ]
  },
@@ -24200,16 +24350,16 @@
    {
     "month": "2026-12",
     "partial": true,
-    "as_of": "2026-12-12",
+    "as_of": "2026-12-13",
     "has_data": true,
-    "occupancy_units_pct": 73.39,
-    "occupancy_sqft_pct": 78.63,
-    "move_ins": 155,
+    "occupancy_units_pct": 73.4,
+    "occupancy_sqft_pct": 78.62,
+    "move_ins": 156,
     "move_outs": 190,
-    "net_move_ins": -35,
-    "delinquency_pct": 7.76,
-    "protection_penetration_occ_pct": 72.68,
-    "revenue_mtd": 1100869.31,
+    "net_move_ins": -34,
+    "delinquency_pct": 8.09,
+    "protection_penetration_occ_pct": 72.75,
+    "revenue_mtd": 1181962.84,
     "facilities": 29
    }
   ],
@@ -24442,16 +24592,16 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 86.87,
-     "occupancy_sqft_pct": 91.04,
+     "occupancy_units_pct": 86.89,
+     "occupancy_sqft_pct": 91.05,
      "move_ins": 50,
      "move_outs": 68,
      "net_move_ins": -18,
-     "delinquency_pct": 8.93,
-     "protection_penetration_occ_pct": 78.25,
-     "revenue_mtd": 285958.78,
+     "delinquency_pct": 9.19,
+     "protection_penetration_occ_pct": 78.28,
+     "revenue_mtd": 301014.33,
      "facilities": 9
     }
    ],
@@ -24683,16 +24833,16 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 68.61,
-     "occupancy_sqft_pct": 73.93,
-     "move_ins": 104,
+     "occupancy_units_pct": 68.62,
+     "occupancy_sqft_pct": 73.94,
+     "move_ins": 105,
      "move_outs": 112,
-     "net_move_ins": -8,
-     "delinquency_pct": 7.26,
-     "protection_penetration_occ_pct": 70.01,
-     "revenue_mtd": 660556.78,
+     "net_move_ins": -7,
+     "delinquency_pct": 7.64,
+     "protection_penetration_occ_pct": 70.08,
+     "revenue_mtd": 726594.76,
      "facilities": 19
     }
    ],
@@ -24924,15 +25074,15 @@
     {
      "month": "2026-12",
      "partial": true,
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 76.84,
-     "occupancy_sqft_pct": 87.32,
+     "occupancy_units_pct": 76.74,
+     "occupancy_sqft_pct": 87.05,
      "move_ins": 1,
      "move_outs": 10,
      "net_move_ins": -9,
-     "delinquency_pct": 7.86,
-     "protection_penetration_occ_pct": 76.15,
+     "delinquency_pct": 7.87,
+     "protection_penetration_occ_pct": 76.38,
      "revenue_mtd": 154353.75,
      "facilities": 1
     }
@@ -25068,11 +25218,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 73.1,
      "net_move_ins": -2,
-     "delinquency_pct": 14.29,
+     "delinquency_pct": 15.15,
      "partial": true
     }
    ],
@@ -25205,11 +25355,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 82.55,
      "net_move_ins": -3,
-     "delinquency_pct": 1.71,
+     "delinquency_pct": 2.1,
      "partial": true
     }
    ],
@@ -25342,11 +25492,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 97.07,
      "net_move_ins": -2,
-     "delinquency_pct": 10.16,
+     "delinquency_pct": 9.89,
      "partial": true
     }
    ],
@@ -25479,11 +25629,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 89.71,
+     "occupancy_units_pct": 89.9,
      "net_move_ins": 3,
-     "delinquency_pct": 10.83,
+     "delinquency_pct": 9.96,
      "partial": true
     }
    ],
@@ -25616,11 +25766,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 90.09,
      "net_move_ins": -6,
-     "delinquency_pct": 11.0,
+     "delinquency_pct": 11.65,
      "partial": true
     }
    ],
@@ -25753,7 +25903,7 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 88.4,
      "net_move_ins": -3,
@@ -25890,11 +26040,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 91.98,
      "net_move_ins": -1,
-     "delinquency_pct": 13.4,
+     "delinquency_pct": 14.47,
      "partial": true
     }
    ],
@@ -26027,11 +26177,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 85.39,
      "net_move_ins": -4,
-     "delinquency_pct": 6.84,
+     "delinquency_pct": 6.46,
      "partial": true
     }
    ],
@@ -26164,11 +26314,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 83.16,
      "net_move_ins": 0,
-     "delinquency_pct": 3.68,
+     "delinquency_pct": 4.5,
      "partial": true
     }
    ],
@@ -26301,11 +26451,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 76.84,
+     "occupancy_units_pct": 76.74,
      "net_move_ins": -9,
-     "delinquency_pct": 7.86,
+     "delinquency_pct": 7.87,
      "partial": true
     }
    ],
@@ -26438,11 +26588,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 91.93,
+     "occupancy_units_pct": 91.61,
      "net_move_ins": -2,
-     "delinquency_pct": 7.09,
+     "delinquency_pct": 8.14,
      "partial": true
     }
    ],
@@ -26575,11 +26725,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 57.12,
+     "occupancy_units_pct": 56.93,
      "net_move_ins": 3,
-     "delinquency_pct": 14.1,
+     "delinquency_pct": 14.8,
      "partial": true
     }
    ],
@@ -26712,11 +26862,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 71.48,
      "net_move_ins": -6,
-     "delinquency_pct": 7.51,
+     "delinquency_pct": 8.29,
      "partial": true
     }
    ],
@@ -26849,11 +26999,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 79.86,
      "net_move_ins": -4,
-     "delinquency_pct": 4.82,
+     "delinquency_pct": 7.37,
      "partial": true
     }
    ],
@@ -26986,11 +27136,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 82.21,
      "net_move_ins": 4,
-     "delinquency_pct": 2.65,
+     "delinquency_pct": 3.09,
      "partial": true
     }
    ],
@@ -27123,11 +27273,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 82.19,
+     "occupancy_units_pct": 82.04,
      "net_move_ins": -1,
-     "delinquency_pct": 8.33,
+     "delinquency_pct": 8.16,
      "partial": true
     }
    ],
@@ -27260,11 +27410,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 79.08,
+     "occupancy_units_pct": 78.89,
      "net_move_ins": -5,
-     "delinquency_pct": 8.01,
+     "delinquency_pct": 8.03,
      "partial": true
     }
    ],
@@ -27397,7 +27547,7 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 65.03,
      "net_move_ins": 3,
@@ -27534,7 +27684,7 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 42.08,
      "net_move_ins": 6,
@@ -27671,11 +27821,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 70.21,
+     "occupancy_units_pct": 70.34,
      "net_move_ins": 7,
-     "delinquency_pct": 9.16,
+     "delinquency_pct": 9.7,
      "partial": true
     }
    ],
@@ -27808,11 +27958,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 65.21,
+     "occupancy_units_pct": 65.37,
      "net_move_ins": 0,
-     "delinquency_pct": 5.98,
+     "delinquency_pct": 5.25,
      "partial": true
     }
    ],
@@ -27945,11 +28095,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 70.75,
      "net_move_ins": -5,
-     "delinquency_pct": 10.44,
+     "delinquency_pct": 11.11,
      "partial": true
     }
    ],
@@ -28082,11 +28232,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 56.06,
      "net_move_ins": 0,
-     "delinquency_pct": 4.35,
+     "delinquency_pct": 3.87,
      "partial": true
     }
    ],
@@ -28219,11 +28369,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 79.76,
-     "net_move_ins": -2,
-     "delinquency_pct": 5.03,
+     "net_move_ins": -1,
+     "delinquency_pct": 4.27,
      "partial": true
     }
    ],
@@ -28356,11 +28506,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 78.22,
      "net_move_ins": 2,
-     "delinquency_pct": 12.31,
+     "delinquency_pct": 12.69,
      "partial": true
     }
    ],
@@ -28493,11 +28643,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 77.42,
      "net_move_ins": 1,
-     "delinquency_pct": 9.72,
+     "delinquency_pct": 11.11,
      "partial": true
     }
    ],
@@ -28630,11 +28780,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 76.63,
+     "occupancy_units_pct": 76.92,
      "net_move_ins": -5,
-     "delinquency_pct": 4.36,
+     "delinquency_pct": 5.09,
      "partial": true
     }
    ],
@@ -28767,11 +28917,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
      "occupancy_units_pct": 44.52,
      "net_move_ins": -4,
-     "delinquency_pct": 3.42,
+     "delinquency_pct": 3.76,
      "partial": true
     }
    ],
@@ -28904,11 +29054,11 @@
     },
     {
      "month": "2026-12",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "has_data": true,
-     "occupancy_units_pct": 84.06,
+     "occupancy_units_pct": 84.25,
      "net_move_ins": 0,
-     "delinquency_pct": 9.48,
+     "delinquency_pct": 10.14,
      "partial": true
     }
    ]
@@ -28925,7 +29075,7 @@
    "net_move_ins_mtd": -2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 14.29,
+   "delinquency_pct": 15.15,
    "penetration_occ_pct": 77.49,
    "roas_standard": null
   },
@@ -28939,7 +29089,7 @@
    "net_move_ins_mtd": -3,
    "tail_units": 1,
    "tail_amount": 1265.96,
-   "delinquency_pct": 1.71,
+   "delinquency_pct": 2.1,
    "penetration_occ_pct": 68.57,
    "roas_standard": null
   },
@@ -28953,7 +29103,7 @@
    "net_move_ins_mtd": -2,
    "tail_units": 1,
    "tail_amount": 1246.5,
-   "delinquency_pct": 10.16,
+   "delinquency_pct": 9.89,
    "penetration_occ_pct": 81.32,
    "roas_standard": null
   },
@@ -28962,13 +29112,13 @@
    "facility_name": "National Self Storage - Joe Battle",
    "brand": "NSS",
    "units_total": 525,
-   "occupancy_units_pct": 89.71,
-   "occupancy_sqft_pct": 91.31,
+   "occupancy_units_pct": 89.9,
+   "occupancy_sqft_pct": 91.44,
    "net_move_ins_mtd": 3,
    "tail_units": 2,
-   "tail_amount": 1560.0,
-   "delinquency_pct": 10.83,
-   "penetration_occ_pct": 77.71,
+   "tail_amount": 1575.0,
+   "delinquency_pct": 9.96,
+   "penetration_occ_pct": 77.54,
    "roas_standard": 5.21
   },
   {
@@ -28981,7 +29131,7 @@
    "net_move_ins_mtd": -6,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 11.0,
+   "delinquency_pct": 11.65,
    "penetration_occ_pct": 78.96,
    "roas_standard": null
   },
@@ -29005,12 +29155,12 @@
    "brand": "NSS",
    "units_total": 511,
    "occupancy_units_pct": 91.98,
-   "occupancy_sqft_pct": 97.2,
+   "occupancy_sqft_pct": 97.17,
    "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 13.4,
-   "penetration_occ_pct": 92.13,
+   "delinquency_pct": 14.47,
+   "penetration_occ_pct": 92.55,
    "roas_standard": null
   },
   {
@@ -29023,7 +29173,7 @@
    "net_move_ins_mtd": -4,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 6.84,
+   "delinquency_pct": 6.46,
    "penetration_occ_pct": 66.92,
    "roas_standard": 5.14
   },
@@ -29037,7 +29187,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 3.68,
+   "delinquency_pct": 4.5,
    "penetration_occ_pct": 67.69,
    "roas_standard": 5.27
   },
@@ -29046,13 +29196,13 @@
    "facility_name": "Storelocal Reno",
    "brand": "SL Reno",
    "units_total": 993,
-   "occupancy_units_pct": 76.84,
-   "occupancy_sqft_pct": 87.32,
+   "occupancy_units_pct": 76.74,
+   "occupancy_sqft_pct": 87.05,
    "net_move_ins_mtd": -9,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.86,
-   "penetration_occ_pct": 76.15,
+   "delinquency_pct": 7.87,
+   "penetration_occ_pct": 76.38,
    "roas_standard": 7.03
   },
   {
@@ -29060,13 +29210,13 @@
    "facility_name": "A Family Storage - I-10",
    "brand": "AFAM",
    "units_total": 322,
-   "occupancy_units_pct": 91.93,
-   "occupancy_sqft_pct": 92.69,
+   "occupancy_units_pct": 91.61,
+   "occupancy_sqft_pct": 92.63,
    "net_move_ins_mtd": -2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.09,
-   "penetration_occ_pct": 71.28,
+   "delinquency_pct": 8.14,
+   "penetration_occ_pct": 71.53,
    "roas_standard": 16.12
   },
   {
@@ -29074,13 +29224,13 @@
    "facility_name": "A Family Storage - Romero",
    "brand": "AFAM",
    "units_total": 534,
-   "occupancy_units_pct": 57.12,
-   "occupancy_sqft_pct": 65.85,
+   "occupancy_units_pct": 56.93,
+   "occupancy_sqft_pct": 65.71,
    "net_move_ins_mtd": 3,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 14.1,
-   "penetration_occ_pct": 84.59,
+   "delinquency_pct": 14.8,
+   "penetration_occ_pct": 84.87,
    "roas_standard": 14.01
   },
   {
@@ -29093,7 +29243,7 @@
    "net_move_ins_mtd": -6,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 7.51,
+   "delinquency_pct": 8.29,
    "penetration_occ_pct": 68.7,
    "roas_standard": 6.9
   },
@@ -29107,7 +29257,7 @@
    "net_move_ins_mtd": -4,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.82,
+   "delinquency_pct": 7.37,
    "penetration_occ_pct": 66.29,
    "roas_standard": 8.2
   },
@@ -29117,12 +29267,12 @@
    "brand": "AFAM",
    "units_total": 551,
    "occupancy_units_pct": 82.21,
-   "occupancy_sqft_pct": 82.78,
+   "occupancy_sqft_pct": 82.65,
    "net_move_ins_mtd": 4,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 2.65,
-   "penetration_occ_pct": 68.87,
+   "delinquency_pct": 3.09,
+   "penetration_occ_pct": 69.09,
    "roas_standard": 19.43
   },
   {
@@ -29130,13 +29280,13 @@
    "facility_name": "A Family Storage - Golf Links",
    "brand": "AFAM",
    "units_total": 657,
-   "occupancy_units_pct": 82.19,
-   "occupancy_sqft_pct": 82.91,
+   "occupancy_units_pct": 82.04,
+   "occupancy_sqft_pct": 82.82,
    "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 8.33,
-   "penetration_occ_pct": 70.74,
+   "delinquency_pct": 8.16,
+   "penetration_occ_pct": 70.87,
    "roas_standard": 19.41
   },
   {
@@ -29144,13 +29294,13 @@
    "facility_name": "A Family Storage - Orange Grove",
    "brand": "AFAM",
    "units_total": 521,
-   "occupancy_units_pct": 79.08,
-   "occupancy_sqft_pct": 79.95,
+   "occupancy_units_pct": 78.89,
+   "occupancy_sqft_pct": 79.83,
    "net_move_ins_mtd": -5,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 8.01,
-   "penetration_occ_pct": 70.87,
+   "delinquency_pct": 8.03,
+   "penetration_occ_pct": 71.05,
    "roas_standard": 35.26
   },
   {
@@ -29186,13 +29336,13 @@
    "facility_name": "A Family Storage - Oracle",
    "brand": "AFAM",
    "units_total": 762,
-   "occupancy_units_pct": 70.21,
-   "occupancy_sqft_pct": 76.53,
+   "occupancy_units_pct": 70.34,
+   "occupancy_sqft_pct": 76.58,
    "net_move_ins_mtd": 7,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.16,
-   "penetration_occ_pct": 83.18,
+   "delinquency_pct": 9.7,
+   "penetration_occ_pct": 83.21,
    "roas_standard": 13.93
   },
   {
@@ -29200,13 +29350,13 @@
    "facility_name": "A Family Storage - Old Magee",
    "brand": "AFAM",
    "units_total": 641,
-   "occupancy_units_pct": 65.21,
-   "occupancy_sqft_pct": 70.53,
+   "occupancy_units_pct": 65.37,
+   "occupancy_sqft_pct": 70.6,
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 5.98,
-   "penetration_occ_pct": 69.38,
+   "delinquency_pct": 5.25,
+   "penetration_occ_pct": 69.45,
    "roas_standard": 43.38
   },
   {
@@ -29219,7 +29369,7 @@
    "net_move_ins_mtd": -5,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 10.44,
+   "delinquency_pct": 11.11,
    "penetration_occ_pct": 78.89,
    "roas_standard": 20.08
   },
@@ -29233,7 +29383,7 @@
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.35,
+   "delinquency_pct": 3.87,
    "penetration_occ_pct": 58.39,
    "roas_standard": 32.07
   },
@@ -29244,10 +29394,10 @@
    "units_total": 499,
    "occupancy_units_pct": 79.76,
    "occupancy_sqft_pct": 83.34,
-   "net_move_ins_mtd": -2,
+   "net_move_ins_mtd": -1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 5.03,
+   "delinquency_pct": 4.27,
    "penetration_occ_pct": 56.78,
    "roas_standard": 23.21
   },
@@ -29261,7 +29411,7 @@
    "net_move_ins_mtd": 2,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 12.31,
+   "delinquency_pct": 12.69,
    "penetration_occ_pct": 83.14,
    "roas_standard": 7.9
   },
@@ -29275,7 +29425,7 @@
    "net_move_ins_mtd": 1,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.72,
+   "delinquency_pct": 11.11,
    "penetration_occ_pct": 76.74,
    "roas_standard": 11.74
   },
@@ -29284,13 +29434,13 @@
    "facility_name": "A Family Storage - Broadway",
    "brand": "AFAM",
    "units_total": 689,
-   "occupancy_units_pct": 76.63,
-   "occupancy_sqft_pct": 79.54,
+   "occupancy_units_pct": 76.92,
+   "occupancy_sqft_pct": 79.68,
    "net_move_ins_mtd": -5,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 4.36,
-   "penetration_occ_pct": 73.67,
+   "delinquency_pct": 5.09,
+   "penetration_occ_pct": 73.77,
    "roas_standard": 40.83
   },
   {
@@ -29303,7 +29453,7 @@
    "net_move_ins_mtd": -4,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 3.42,
+   "delinquency_pct": 3.76,
    "penetration_occ_pct": 55.21,
    "roas_standard": 9.99
   },
@@ -29312,13 +29462,13 @@
    "facility_name": "A Family Storage - Speedway (343)",
    "brand": "AFAM",
    "units_total": 527,
-   "occupancy_units_pct": 84.06,
-   "occupancy_sqft_pct": 89.21,
+   "occupancy_units_pct": 84.25,
+   "occupancy_sqft_pct": 89.57,
    "net_move_ins_mtd": 0,
    "tail_units": 0,
    "tail_amount": 0.0,
-   "delinquency_pct": 9.48,
-   "penetration_occ_pct": 62.3,
+   "delinquency_pct": 10.14,
+   "penetration_occ_pct": 62.39,
    "roas_standard": 11.71
   }
  ],
