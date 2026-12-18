@@ -54,8 +54,8 @@ will say so and redirect to what it *can* help with.
 ## The memory map — full public node inventory
 
 The interactive memory map at /memory-map.html (password-gated page) renders
-160 nodes and 274 connections — every system, workflow, and
-automation in Taylor's operation, as of Living History v1.29. The full
+177 nodes and 307 connections — every system, workflow, and
+automation in Taylor's operation, as of Living History v1.30. The full
 node inventory below is exactly what the map itself displays (labels, status,
 and the same descriptions shown on its hover cards). Statuses: LIVE (running),
 LIMITED (partial/gated), PLANNED, SEASONAL, DONE (completed).
@@ -73,11 +73,11 @@ details, say the map only shows what exists, not private specifics.
 
 ### Access surfaces (ways to reach Taylor)
 
-- **Phone Dispatch** (LIVE, since v1.3) — The mobile app's window into the same home-Mac Taylor — message a task from anywhere and the home Mac runs it.
-- **Laptop Taylor** (LIVE, since v1.3) — A one-tap project that boots from a local log, works locally, and writes back — folded into the main memory every couple hours.
-- **Chat Claude** (LIVE, since v1.3) — A third access point sharing the same portable memory as Dispatch and the home Mac.
+- **Laptop Taylor project** (LIVE, since v1.30) — The Laptop's Taylor project is now one of the two front doors, with its own lane threads for MSM, finance, insurance, graphic design and builds. It shares the private store and the work queue with the Studio project.
+- **Chat Claude** (LIVE, since v1.30) — A third access point sharing the same portable memory as the two Taylor projects and the home Mac.
 - **VisionClaude (Ray-Ban voice)** (LIMITED, since v1.13) — A voice surface on Meta Ray-Ban glasses: Travis can talk to Taylor hands-free, and the voice round-trip works when it works. The honest limit, measured rather than guessed: roughly three attempts in five hang, and nothing yet restarts it automatically. The surface is real and usable; the reliability is not there.
-- **Grok (GBT) — fourth surface** (LIVE, since v1.20) — Grok now writes into the shared Dropbox memory lane as a fourth synced surface alongside Dispatch, Laptop, and Chat — confirmed live 8/30, with a surface-attribution and date-prefix defect fixed by class across 1,957 fragments (1,472 corrected, 0 regressions).
+- **Grok (GBT) — fourth surface** (LIVE, since v1.30) — Grok writes into the shared memory lane as a fourth surface, and since December it also has its own read door into the private store, confirmed by Travis.
+- **Studio Taylor project** (LIVE, since v1.30) — The front door on the home Mac: a Taylor project with a lane thread for each area of the work, from the storage business to Wingman, the platform and memory. It replaced the phone Dispatch window, which is kept only as a fallback.
 
 ### Home bases
 
@@ -114,8 +114,11 @@ details, say the map only shows what exists, not private specifics.
 - **Scheduled tasks** (LIVE, since v1.0) — Time-based automation running on the home Mac — the clockwork behind daily and monthly reports.
 - **On-demand thread reader** (PENDING, since v1.12) — A read-only tool that lets any session pull recent messages from a configured group thread on request, closing a blind spot where some threads could only be answered from a stale cache. Built and staged; awaiting confirmation it's loaded and has produced one real read before it's recorded live.
 - **New Relic (read-only)** (LIVE, since v1.25) — Dashboards, metrics, logs and alert history from the Tenant account, including per-call telemetry. Taylor may query it and never changes anything in it, on any surface.
-- **Wingman tester connector** (LIVE, since v1.27) — An invite-only hosted connector that gives a person's own Claude a home base and working rules. It went live on two web addresses (one per world), with founder-issued invites, a click-through agreement on finalized tester terms, and a first family tester; three more testers have been invited and had not yet signed in at last reading.
+- **Wingman tester connector** (LIVE, since v1.30) — An invite-only hosted connector that gives a person's own Claude a home base and working rules. Releases through December added a tester mailbox, opt-in nudges, team notes delivered inline, text messages with consent, and a ten-question tester survey sent to the opted-in testers.
 - **NSS Data connector** (LIVE, since v1.27) — A separate read-only connector, with its own app, storage and invite codes, that answers portfolio questions (occupancy, leads, move-ins, delinquency totals, ad spend, budget vs. actual) from a nightly aggregates-only export. Financials answer only for closed months, and any export with tenant-level data is refused.
+- **DualEntry connector** (LIVE, since v1.30) — An accounting connector reaching 32 companies, live in both Taylor projects and read-only unless Travis says go.
+- **Ad Orbit connector** (LIVE, since v1.30) — A custom connector into the ad sales and production system behind MSM, with write tools allowed only under the standing deny floor.
+- **taylor-mail** (LIVE, since v1.30) — Read-only mail search across the business accounts and Taylor's own, now on both machines, with attachments saved locally. It can draft and label but never send.
 
 ### Memory & state
 
@@ -127,10 +130,9 @@ details, say the map only shows what exists, not private specifics.
 - **Project backlog** (LIVE, since v1.8) — A living project tracker kept in sync between a human-facing spreadsheet and a machine-readable file.
 - **Portfolio Datastore** (LIVE, since v1.9) — A local analytics database (facilities, daily metrics, budgets, ad spend) built beside the live pipeline and validated to the penny — a queryable spine under the portfolio reports, added without disturbing the existing CSV/API path.
 - **CEO Knowledgebase (1:1 only)** (LIMITED, since v1.9) — A private knowledgebase of company briefs (Tenant, StoreLocal, SLP, MSM, Storelocal Storage). Taylor answers strictly from the briefs and never fabricates — reachable ONLY from Travis's personal 1:1, fail-closed across three independent gates so it can never surface in a group thread.
-- **Agent Memory Layer** (LIVE, since v1.19) — A second memory system alongside the Dropbox lane — one store per machine (Home, Laptop), each publishing and mirroring into a single browsable map so judgment and preferences carry across sessions and machines.
 - **Datastore nightly backup** (LIVE, since v1.27) — A verified online backup of the portfolio store every night -- integrity check, row counts and checksums re-checked on the Dropbox copy, 14 dailies kept -- followed by the aggregates-only export. Fired and verified through launchd; the first scheduled fire was still due at last reading.
-- **HYPERPATH private store** (LIVE, since v1.29) — A private store that cut over to live on the Home machine and was then connected to the Laptop, so both machines run the same build. Reinstalled from a reviewed copy on Travis's go, with a backup taken first.
-- **Verified standing rules** (LIVE, since v1.29) — The standing rules file was republished through four versions, each one verified, and the private store's rules read now returns the verified rules.
+- **HYPERPATH private store** (LIVE, since v1.30) — The private store now reaches both Taylor projects: a local door, a mirror on each machine, the journal fragments imported into it, and a read path for Grok. Search was tuned until a 30-question recall test came back 30 of 30.
+- **Verified standing rules** (LIVE, since v1.30) — The standing rules file went through four more verified versions: the project chats became the front door, after-hours installs need review, a test and a rollback, and every deck or document built for Travis now gets a content record in the store.
 
 ### Delivery channels (where output lands)
 
@@ -146,8 +148,12 @@ details, say the map only shows what exists, not private specifics.
 - **iMessage — NSS team** (LIVE, since v1.11) — A live NSS operations-team thread with full owner-group parity — financials, actual-vs-budget, operational, and delinquency lanes. Its weekly per-facility MTD report and tenant-level delinquency lookups are proven live; a third standing auto-send (a Monday delinquency PDF) is scheduled but not yet confirmed by a real Monday firing.
 - **Tenant-level delinquency lookup** (LIVE, since v1.12) — On-demand, per-lease delinquency lookup for the NSS Team thread and Travis's 1:1 — ask who's delinquent at a facility and get name, unit, days-late, and balance, worst-first, reconciling exactly to the Monday report's source. Scoped by district/regional manager too.
 - **Data Store network viz** (LIVE, since v1.12) — A ‘living network’ page on travismorrow.com visualizing the Portfolio Datastore itself — stores, the real data points behind them, and what those points feed — refreshed on a weekly-plus-on-demand cadence, built with an exporter that strips tenant/staff detail by construction. A nav door on the homepage and portfolio/exec headers links to it.
-- **Call Taylor phone line** (LIMITED, since v1.25) — A phone line that answers as Taylor: approved callers get calendar answers and can ask for a text, anyone else reaches voicemail, and anything involving money or sends is only confirmed, never done. A show-safe demo mode answers general questions in short replies, and notes spoken on a call become work items. Installed and tested, but later changes are not yet confirmed on a live call.
+- **Call Taylor phone line** (LIMITED, since v1.30) — A phone line that answers as Taylor: approved callers get calendar answers and can ask for a text, anyone else reaches voicemail, and anything involving money or sends is only confirmed, never done. Caller notes now flow into the project, and questions like dinner near a place or a stock price are answered from the web without inventing places. Some changes are still not confirmed on a live call.
 - **Wingman group thread** (LIVE, since v1.27) — A small iMessage group that Taylor answers in compose-only mode: Wingman and business topics only, web search as its only tool, no hand-offs and no actions. A real round trip was proven against the live message database.
+- **TAYLOR BOARD** (LIVE, since v1.30) — A shared board of everything moving, with Go and No buttons, aging marks, a Today strip, lane health dots and a phone layout. A feed turns lane reports into board items every minute and stays in step with the written board.
+- **Speakerphone room mode** (LIVE, since v1.30) — When Taylor is on speaker in a room, answers are filtered for who is listening and room lines come from an approved list. Anything private is texted to Travis instead of said aloud.
+- **Zoom Taylor work rooms** (LIMITED, since v1.30) — Taylor can join a Zoom work room and answer questions there. The narrowing and answers fixes are installed and pass harness tests, but a retest on a real meeting is still owed.
+- **Wingman texts** (LIVE, since v1.30) — Wingman can reach testers by text through an approved messaging campaign with a consent flow, proven end to end.
 
 ### Engineered workarounds & infrastructure
 
@@ -201,9 +207,15 @@ details, say the map only shows what exists, not private specifics.
 - **Janus invoice guard** (LIVE, since v1.28) — A read-only hourly check compares MSM's own ad invoices against the agreed media plan and lets Travis know only when something doesn't match.
 - **Gated installer + attended launcher** (LIVE, since v1.28) — A reviewed-package installer and launcher on the Laptop, proven with one real install and one deliberate rollback that restored the original file exactly.
 - **Alarm rerouting (Home)** (LIVE, since v1.29) — Alarm rerouting was installed on the Home machine and proven by real firings, with backups kept of the files it replaced.
-- **Dispatch tick (Laptop)** (LIVE, since v1.29) — A scheduled tick on the Laptop that produces heartbeats; a lane completed end to end from it. The matching job on the Home machine is installed but deliberately stopped.
+- **Work queue tick (both machines)** (LIVE, since v1.30) — A shared work queue kept in the private store, read every minute by both the Studio and the Laptop, so work handed from one project to the other is picked up in seconds. Closing a lane is final, and a waker nudges a chat only when work is parked on its side.
 - **Nightly NSS Data push** (LIVE, since v1.29) — A nightly push to the NSS Data connector, installed and proven by a real scheduled firing with the upload verified.
 - **Wingman privacy statement** (LIVE, since v1.29) — Wingman now carries a privacy statement: a kit rule, a statement at the first setup step, and a reworded terms clause, verified on both doors.
+- **Lane threads** (LIVE, since v1.30) — Each business area gets its own expert thread inside a Taylor project, with a lane card that says what it owns. Work moves between lanes and machines through the shared queue instead of through Travis.
+- **Wingman mailbox and notes** (LIVE, since v1.30) — Each opted-in tester's Wingman has a mailbox: team notes arrive inline in the next reply, once and for information only, with opt-in nudges and a safety net around consent.
+- **Wingman testers panel and survey** (LIVE, since v1.30) — A control-room panel shows one row per tester, turning amber after three quiet days and red after seven. A ten-question survey went to every opted-in tester.
+- **One-voice 1:1 door** (LIVE, since v1.30) — Travis's 1:1 now speaks in one voice with no machine names, and acknowledgements or stand-downs no longer open new work. A replay of 547 replies found none off-voice.
+- **Wi-Fi fallback alert** (LIVE, since v1.30) — If the home Mac stays on its backup network for two hours, one alert is raised. The operating system will not rejoin the main network on its own, so the alert replaces an automatic return.
+- **Outbox-auth executor** (LIMITED, since v1.30) — A new executor that checks authorization before anything leaves the outbox. Installed with Travis's go; its first real job is still to be confirmed.
 
 ### Business workstreams
 
@@ -225,10 +237,15 @@ details, say the map only shows what exists, not private specifics.
 - **SNS tracking-number testing** (LIVE, since v1.25) — Stop N Stor's CallRail trial numbers were built and tested end to end into Hummingbird (10 of 10 passed), then a Twilio-based call tester placed after-hours test calls (10 of 10 completed) and attribution passed on every clean call. Test numbers are bought only at test time and released after.
 - **Keynote pipeline** (LIMITED, since v1.25) — A repeatable build for the THE Show keynote: deck, script, confidence-monitor beats, click-sync, watch video, lean beats and a practice page. Version 14 is built; the earlier version stays on the projection machine until Travis approves.
 - **Chipper Simulator** (LIVE, since v1.25) — A voice-agent simulator that plays a booth-visitor persona from a persona-brief knowledge base, published 9/30 and moved to a cloned voice on 10/31.
-- **Website AEO** (LIVE, since v1.25) — Answer-engine optimization across the three brand sites: facility FAQ entries live on NSS and AFAM pages, a cost-FAQ workaround on Stop N Stor, and the Messenger archive's citations live on MSM pages through a custom module. A 30-citation audit came back all correct.
+- **Website AEO** (LIVE, since v1.30) — Answer-engine optimization across the brand sites: facility FAQ entries, a cost-FAQ workaround, archive citations on MSM pages, and now facts pages for every NSS and AFAM facility plus a machine-readable site summary on both sites, all checked live.
 - **Emma keynote voice agent** (LIVE, since v1.25) — The outbound voice agent for the THE Show keynote push went live 10/22 with a call-screener rule and the $899 price script; older text agents were switched off.
 - **THE Show 2026 photo pages** (LIVE, since v1.26) — Public photo pages for THE Show 2026 (GWCC) went live in stages on Travis's go -- a landing page plus Days 1, 2 and 3 (985 photos on Day 3 alone) -- each read back as published and live, with Dropbox download links wired into all three.
 - **THE Show recordings & program archive** (LIVE, since v1.26) — Nine conference session recordings were transcribed into a searchable index and installed as the canonical set, and the nine-file program camera feed was copied into Dropbox and verified file by file against its own checksums.
+- **MSM workflow cut-over** (LIVE, since v1.30) — All seven MSM subscription workflows moved off Zapier onto replacements, and the old automations were switched off rather than deleted.
+- **MSM failed-payment retries** (LIVE, since v1.30) — Failed subscription payments now retry automatically instead of lapsing quietly.
+- **MSM call agent** (LIMITED, since v1.30) — A phone agent for MSM subscribers that looks up orders and subscriptions and runs a guarded cancel. It passes its simulations but stays on a test line until a watcher and per-call review are in place.
+- **2027 offsite decks** (DONE, since v1.30) — Two strategy decks for the 2027 leadership offsite, built with Travis and handed to senior leadership, each with a content record that tracks its versions.
+- **NSS Bills and AP project** (LIVE, since v1.30) — A shared Claude project for the bills and payables team, with its own instructions and knowledge files, running as a pilot.
 
 ### Personal workstreams
 
